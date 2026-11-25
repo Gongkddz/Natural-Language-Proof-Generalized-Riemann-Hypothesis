@@ -1,0 +1,2395 @@
+\section{Net gains at finite places and von Mangoldt class sums}\label{net-gains-at-finite-places-and-von-mangoldt-class-sums}
+\label{app-k}
+
+Fix a family, its exponent \(0<\varepsilon<1/52\) and its selected nonnegative constants \(K\). Index levels by \(1\le j\le m\). For the same admissible weights \(a_s,b_s\) and a place \(w\mid p\), let \(W_{j,s,e}\)
+be the weight of the partner of \(s\) for \(p^e\) at stage \(j\).
+On the chosen set \(T_w\) of marked vertices put
+\[
+ V_{js}(p)=\sum_{\substack{e\ge1\\ e\ {\rm odd}}}
+                (a_s/p^e-W_{j,s,e})_+.
+\]
+The quantities \(\ell_p^{\mathrm{tot}}\) and \(F_p^{\mathrm{tot}}\)
+are the uniform allowances for the loss per vertex and for the
+determinant and initial-lattice losses, respectively.
+We prove
+
+\begin{equation}
+\sum_{j=1}^m\sum_{s\in T_w}\big(V_{js}(p)-\ell_p^{\mathrm{tot}}\big)
+          -m\,F_p^{\mathrm{tot}}\le\sum_{j=1}^mG_j-\tau_p,
+ \qquad 0\le G_j\le4|T|a/p.\label{eq-K-1}
+\end{equation}
+
+Here \(G_j\) and \(\tau_p\) are the quantities from the actual generated lattice. Identifying parameters requires the choice of orbits, their partner weights, and the normalized lengths of the local quotients. The family inputs concern orbit density, the scale bounds and the initial-lattice comparison. The realization by integral operators is proved in \secref{integral-gain-and-the-common-denominator}.
+
+\subsection{The normalized good model at the inert place}
+\label{integral-gain-good-cm}
+
+\paragraph*{The normalized CM curve at an inert place.}
+Let \(K_0=\mathbb Q(\sqrt{-d})\) be the quadratic host,
+\(\mathfrak a\subset\mathcal O_{K_0}\) the ideal of the prescribed
+elliptic datum, and \(\Lambda=\delta\,\mathfrak a\) its complex
+lattice in the specified embedding. Here \(\delta^{12}\) is the
+Weierstrass discriminant of the ideal lattice, so
+\(g_2(\Lambda)^3-27g_3(\Lambda)^2=1\). Fix the given coefficient
+embedding into \(\mathbb C_p\) at an inert \(p\ge5\).
+If \(\mathfrak a=(p)^j\mathfrak a_0\), use the pair
+\((\mathfrak a_0,p^j\delta)\). The remaining ideal has norm
+prime to \(p\), since \((p)\) is the only prime of \(K_0\) over
+\(p\). The discriminant of a lattice scales by the inverse
+twelfth power. This is therefore another presentation of
+the very same normalized lattice, with no change of any
+torsion label as a point of \(\mathbb C/\Lambda\).
+
+Let \(H\) be the Hilbert class field of \(K_0\). The
+\(j\)-invariant of \(\Lambda\) is the conjugate of
+\(j(\mathcal O_{K_0})\) given by the ideal class action on \(H\)
+\cite[Chapter~II, Theorem~4.3]{silverman-advanced}. In particular
+it is algebraic. The equations
+\[
+ g_2(\Lambda)^3=j(\Lambda)/1728,\qquad
+ 27g_3(\Lambda)^2=g_2(\Lambda)^3-1
+\]
+put both normalized invariants in the fixed algebraic closure.
+The prescribed \(d\) is prime, \(d>3\), with discriminant
+\(-d\) for \(K_0\). The global minimal model of Gross's curve
+\cite[Proposition~3.2]{gross-cm-minimal} has discriminant
+\(-d^3\). Base change to \(H\) and take the conjugate just
+specified. At the given embedding \(H\) lies in the unramified
+extension at \(p\), because \(p\) is unramified in \(K_0\) and
+\(H/K_0\) is unramified. The discriminant stays a unit. Since
+\(p\ge5\), completing the square and the cube gives a short
+integral equation with invariants \(\tilde g_2,\tilde g_3\).
+Its \(j\)-invariant equals the image of \(j(\Lambda)\).
+
+Write \(a_2,a_3\) for the images of \(g_2(\Lambda),g_3(\Lambda)\).
+Here \(j\ne0,1728\) since the maximal order has only the two
+units \(1,-1\). Equality of \(j\) gives
+\((\tilde g_2/a_2)^3=(\tilde g_3/a_3)^2\). Choosing \(b\) with
+\(b^2=(\tilde g_3/a_3)/(\tilde g_2/a_2)\) gives
+\(\tilde g_2=b^4a_2\) and \(\tilde g_3=b^6a_3\).
+In the convention \(Y^2=4X^3-a_2X-a_3\) the isomorphism
+has coordinates \((b^2X,b^3Y)\). It sends the original
+\(\wp,\wp'\) at the labeled torsion points to those same
+points in the good equation and sends the differential
+\(dX/Y\) to the scale \(b^{-1}\) under pullback. In particular
+\(b^{12}=\tilde g_2^3-27\tilde g_3^2\), so \(b\) is a unit
+for the comparison valuation. This also records the unit
+change of the formal parameter \(-2X/Y\). The model has
+unramified coefficients independently of the field used
+to make the isomorphism or the torsion markings.
+
+\paragraph*{The integral parameter.}
+The transported CM action is defined over \(H\). Indeed its
+derivative in the chosen generic differential lies in \(K_0\),
+and the derivative map on endomorphisms is injective in
+characteristic zero. Conjugation over \(H\) thus fixes the
+endomorphisms. They extend over the ring of integers of the
+good model by the N\'eron mapping property. Use the completion
+\(W\) of the maximal unramified integer ring at the specified
+embedding, with residue field \(\overline{\mathbb F}_p\).
+The formal group at zero is a one-dimensional formal
+\(\mathcal O_{K_{0,p}}\)-module for the CM action on the tangent.
+Its \(p\)-height is at most two because the elliptic
+\(p\)-divisible group has height two. If the first nonzero
+degree of \([p]\) on the special formal group is \(p^h\),
+commutation with \([a]\) shows that
+\(\bar a^{p^h}=\bar a\) for all \(\bar a\in\mathbb F_{p^2}\).
+Thus \(h=2\), or relative height one.
+
+For \(q=p^2\), the series
+\[
+       L_p(Z)=\sum_{r\ge0}p^{-r}Z^{q^r}
+       \quad\text{satisfies}\quad
+       L_p(Z)-p^{-1}L_p(Z^q)=Z .
+\]
+It defines a Lubin--Tate \(\mathcal O_{K_{0,p}}\)-module for
+\(p\), by the functional equation lemma
+\cite[Section~5, equations (5.2)--(5.4)]{hazewinkel-functional-equation}.
+Its special fiber is of relative height one. The two special
+formal modules are isomorphic by the classification over the
+algebraically closed residue field. Fix such an identification.
+Their deformations over \(W\) are isomorphic because the
+height-one deformation ring is \(W\)
+\cite[Propositions~1.7 and~4.2]{drinfeld-elliptic-modules}.
+In the good Weierstrass parameter \(t=-2X/Y\) an isomorphism
+is \(t=\exp_{\widehat{\mathcal E}}(\epsilon_w L_p(Z))\)
+where \(\epsilon_w\in W^\times\) is its derivative; this
+follows by applying the formal logarithm in characteristic
+zero and comparing linear terms. The inverse also has
+coefficients in \(W\). Thus the factor \(\epsilon_w\) used
+to transport the good formal coordinate is a unit, and
+the formal logarithm has exactly the step \(p^2\) in its
+exponents and the denominator \(p^r\) at the \(r\)th step.
+For the inverse coordinate \(\theta(t)\) this identity reads
+\(L_p(\theta(t))=\epsilon_w^{-1}\log_{\widehat{\mathcal E}}t\).
+Thus the scale from the good model to the standard logarithm
+is the inverse of the scale in the transported phase.
+
+\subsection{Integral pair series and determinant bounds}
+\label{integral-gain-pair-series}
+
+\begin{result}{Lemma}{The normalized CM phase and its orbit average}
+\label{itemone-gain-cm-phase}
+Use the normalized marked elliptic curve at an inert \(p\ge5\)
+and its integral Lubin--Tate parameter \(X\) over \(W\). Write
+\(L_p(X)=\sum_{n\ge0}p^{-n}X^{p^{2n}}\), \(F\) for the formal
+addition, and \(\epsilon\in W^\times\) for the derivative
+in the good Weierstrass parameter. Let \(d_0\) be the
+positive absolute discriminant of the quadratic host, so
+\(p\nmid d_0\).
+On the homothetic lattice of the good equation, let \(s_2\)
+be the complex-linear coefficient of the quasi-period map,
+and let \(\sigma_*(z)=\sigma(z)\exp(-s_2z^2/2)\) be the
+reduced sigma function. Define the \(p\)-adic phase and its
+polarization by
+\[
+ \phi(X)=-\log\!\left(\frac{\sigma_*(\epsilon L_p(X))}
+                                  {\epsilon X}\right),\qquad
+ B(X,Y)=\phi(F(X,Y))-\phi(X)-\phi(Y).
+\]
+The coefficients are taken at the fixed embedding of the
+algebraic coefficients of the good model. Then \(s_2\in W\).
+Modulo series whose exponentials have integral coefficients
+and constant coefficient one, \(B\) is biadditive for \(F\)
+and satisfies \(B([\alpha]X,Y)=B(X,[\bar\alpha]Y)\) for every
+\(\alpha\in\mathcal O_{\mathbf Q_{p^2}}\).
+
+For an even orbit length \(d\), let \(\varsigma\) denote
+arithmetic Frobenius on \(W\), and use an integral trace-dual
+pair \((\omega_k,\omega_k^\vee)\) for the unramified extension
+of degree \(d\) over \(\mathbf Q_p\), relative to its
+quadratic subfield. For additive variables \(Z_s\),
+\(s\in\mathbf Z/d\), put
+\[
+ \begin{aligned}
+ E_k(Z)&=\sum_{s\ {\rm even}}\varsigma^s(\omega_k^\vee)Z_s,
+ &O_k(Z)&=\sum_{s\ {\rm odd}}\varsigma^s(\omega_k)Z_s,\\
+ \widetilde b(Z)&=\sum_k B\bigl(L_p^{-1}(E_k(Z)),
+                                   L_p^{-1}(O_k(Z))\bigr),\\
+ b(Z)&=\frac{1}{p^d-1}\sum_{u^{p^d-1}=1}
+           \widetilde b((u^{(-1)^sp^s}Z_s)_s),\qquad
+ \mathcal L_s=\sum_{n\ge0}p^{-n}X_{s-2n}^{p^{2n}} .
+ \end{aligned}
+\]
+Then \(b(\mathcal L)\) and \(\widetilde b(\mathcal L)\) differ
+by a series with integral exponential of constant coefficient
+one. The series \(b\) is invariant under the displayed torus,
+has neither an axis term nor a term of bidegree \((1,1)\) in
+the two parity classes, and its two partial additive defects
+have integral exponentials of constant coefficient one after
+the letter logarithm substitution in the independent variables.
+\end{result}
+
+\begin{proof}
+Write \(\beta(z)=\sigma_*(z)/z\), so \(\beta(0)=1\).
+For a nonzero integral CM endomorphism \(\alpha\) of degree
+\(N_\alpha=\alpha\bar\alpha\), the kernel product is
+\begin{equation}
+ \frac{\sigma_*(\alpha z)^2}
+      {\alpha^2\sigma_*(z)^{2N_\alpha}}
+   =\prod_{\substack{P\in\ker\alpha\\P\ne0}}
+          \bigl(\wp(z)-\wp(P)\bigr).
+ \label{eq:itemone-gain-sigma-norm}
+\end{equation}
+Indeed the two sigma powers on the left have matching
+automorphy, since the reduced quasi-periods are conjugate-linear
+and \(\alpha\bar\alpha=N_\alpha\).
+Each nonzero kernel point contributes twice to the divisor
+on both sides, including its multiplicity when \(P=-P\).
+The powers at zero and their leading coefficients also agree.
+This proves the identity as a meromorphic function.
+Comparing the quadratic coefficient after canceling
+\(z^{2-2N_\alpha}\) gives
+\[
+ s_2\,\alpha(\alpha-\bar\alpha)
+            =\sum_{\substack{P\in\ker\alpha\\P\ne0}}\wp(P).
+\]
+Apply this to \(\alpha=\sqrt{-d_0}\). Every such \(P\) has order
+prime to \(p\), is unramified by finite \'etale good reduction,
+and retains nonzero reduction. Its affine coordinates in the
+good equation are integral. Thus \(-2d_0s_2\in W\), and \(-2d_0\)
+is a unit. This also identifies the scalar in the original
+sigma phase after the unit homothety of the good equation.
+
+For \(p\nmid N_\alpha\) substitute \(z=\epsilon L_p(X)\) in
+\eqref{eq:itemone-gain-sigma-norm}. It gives
+\[
+ \exp\bigl(-2(\phi([\alpha]X)-N_\alpha\phi(X))\bigr)
+ =\left(\frac{\alpha X}{[\alpha]X}\right)^2
+     \prod_{P\ne0}\epsilon^2X^2
+                 \bigl(\wp(\epsilon L_p(X))-\wp(P)\bigr).
+\]
+The factors on the right are units with constant coefficient
+one. For the product use \(t(X)\in W[[X]]\) with derivative
+\(\epsilon\), \(t^2\wp(z(t))\in1+tW[[t]]\), and the integral
+torsion coordinates just proved. The binomial square root
+and inversion preserve \(1+XW[[X]]\). Thus, writing \(\sim\)
+for equality modulo the integral-exponential condition,
+\(\phi([\alpha]X)\sim N_\alpha\phi(X)\).
+Coefficientwise continuity and density of the prime-to-\(p\)
+CM integers in \(\mathcal O_{\mathbf Q_{p^2}}^\times\) extend
+this identity to all such local units.
+
+For biadditivity first use the good parameter \(t\). The phase
+there is \(-\log(\sigma_*(z(t))/t)\). Its third alternating
+additive difference is the logarithmic ratio given by the
+theorem of the cube for \(L=\mathcal O([0])\) on the good
+elliptic scheme, rigidified using \(t\). In detail, write
+\(z_I=\sum_{i\in I}z_i\) and \(t_I=t(z_I)\).
+In the cube, the ratio of the theta sections is
+\[
+ \frac{\sigma_*(z_{123})\sigma_*(z_1)\sigma_*(z_2)\sigma_*(z_3)}
+      {\sigma_*(z_{12})\sigma_*(z_{13})\sigma_*(z_{23})}.
+\]
+Its automorphy cancels in each variable. It is the generic
+section in the cube trivialization, with the scalar fixed by
+the rigidified axes. In the integral trivializations at zero,
+the section of \(\mathcal O([0])\) has divisor \(t=0\).
+The actual cube isomorphism over \(W\) therefore makes the
+displayed ratio times \(t_{12}t_{13}t_{23}/(t_{123}t_1t_2t_3)\)
+a formal integral unit. Its constant coefficient is one, as
+seen on the axes. This is exactly the exponential of the
+negative third difference. Pulling back along \(X\mapsto t(X)\)
+and multiplying by the unit \(\epsilon X/t(X)\) gives the
+same assertion for \(\phi\). Hence both defects of \(B\)
+have integral exponentials.
+
+The relation \(\sim\) is preserved by integral substitutions
+and multiplication by \(\mathbf Z_p\), using integral binomial
+coefficients. By biadditivity and continuity this also lets
+one move \([n]\), \(n\in\mathbf Z_p\), between arguments
+of \(B\). Polarize the norm identity for a unit \(\alpha\)
+and replace \(Y\) by \([\alpha]^{-1}Y\). The result is
+\(B([\alpha]X,Y)\sim B(X,[\bar\alpha]Y)\).
+Any nonunit is \(1+(\alpha-1)\), a sum of two units, so
+biadditivity gives the same relation there. Since \(\phi\)
+is even, substituting \(Y=[-1]X\) also gives
+\(2\phi(X)\sim B(X,X)\).
+
+The trace-dual bases exist over the integers because the
+extension is unramified. For any coefficients
+\(a_s\in W\) with \(a_s=\varsigma^2(a_{s-2})\), put
+\(G=\sum_s a_s\mathcal L_s\). Then
+\[
+          G-p^{-1}\varsigma^2(G)(X^{p^2})=\sum_s a_sX_s .
+\]
+The Lubin--Tate functional equation lemma implies that
+\(L_p^{-1}(G)\) has integral coefficients. This applies
+to both the even and the odd trace-dual readings, and also
+to their torus transforms. Indeed under the torus substitution
+\(\mathcal L_s\) transforms by \(u^{(-1)^s p^s}\) because
+the powers \(p^{2n}\) send the lifted coefficient at \(s-2n\)
+to that coefficient at \(s\).
+
+In the even and odd readings this replaces \(\omega_k^\vee\)
+by \(u\omega_k^\vee\) and \(\omega_k\) by \(u^{-1}\omega_k\).
+Write \(A\) and \(C\) for their multiplication matrices in the
+two bases, using rows for the transformed basis vectors.
+Trace duality gives \(A^{\mathsf t}C=1\). Thus the formal
+argument lists of \(B\) change by \(A,\bar C\), since
+\(\varsigma^s\) acts as conjugation on the quadratic subfield
+for odd \(s\). By biadditivity and adjointness their total
+pairing is unchanged modulo \(\sim\):
+\[
+ \sum_{i,j,k} B(X_j,[\bar A_{ij}\bar C_{ik}]Y_k)
+             \ \sim\ \sum_j B(X_j,Y_j).
+\]
+All the formal arguments here are integral. Averaging preserves
+the relation since \((p^d-1)^{-1}\in\mathbf Z_p\).
+The same proof works when the letter logarithms are replaced
+by sums of two independent copies. On each parity this is
+formal addition of the corresponding integral readings.
+Biadditivity therefore proves the two integral partial
+defects for \(b\). Neither axis occurs since \(B(X,0)=B(0,Y)=0\).
+For even \(s\) and odd \(t\), \(p^s-p^t\not\equiv0\bmod
+p^d-1\), so the torus average kills every monomial of
+bidegree \((1,1)\).
+\end{proof}
+
+\begin{result}{Lemma}{Factorization after the integral theta reading}
+\label{itemone-gain-host-phase-transport}
+For each orbit and pair of matrix indices, let the additive
+even and odd readings be those of
+\lemref{itemone-gain-cm-phase}. Suppose the kernel \(\Theta\)
+in the original orthonormal tangent coordinates has integral
+series
+\[
+  S=\exp\!\left(\sum_i\phi(X_i)\right)
+       \Theta((L_p(X_i))_i).
+\]
+Suppose its standard-basis reading, with the one prescribed
+unit tangent scale, is the substitution by the hyperbolic
+pairs of linear forms with coefficients \(f_{ki},f'_{ki}\) in
+\(\mathcal O_{\mathbf Q_{p^2}}\). Here \(k\) includes the orbit
+and matrix indices. Their Hermitian Gram matrices are
+\(f\bar f^{\mathsf t}=f'\bar f'^{\mathsf t}=0\) and
+\(f\bar f'^{\mathsf t}=1\), with the equivalent conjugate
+convention for the Gram pairing. Then, in the same standard
+reading, the kernel after letter logarithm substitution is
+\[
+             U(X)\exp\!\left(-\sum_{r,a,b}b(\mathcal L_{r,a,b})\right),
+             \qquad U(X)\ \text{coefficientwise integral}.
+\]
+The statement holds for every full set of representatives of
+the fixed Frobenius orbits.
+\end{result}
+
+\begin{proof}
+Write \(x_k,y_k\) for the integral formal arguments with
+logarithms \(E_k(\mathcal L),O_k(\mathcal L)\), respectively.
+Substitute \(X_i=\sum_{k,F}[f_{ki}]x_k+_F[f'_{ki}]y_k\)
+in the integral series \(S\). Each substitution is integral
+with zero constant term. Use \(2\phi(X_i)\sim B(X_i,X_i)\)
+from \lemref{itemone-gain-cm-phase}, then expand by biadditivity
+and adjointness. The two pure Gram blocks vanish. The two
+mixed blocks coincide, each giving \(\sum_k B(x_k,y_k)\).
+Since \(2\) is a unit, the total phase \(\sum_i\phi(X_i)\)
+is therefore equivalent to \(\sum_k B(x_k,y_k)\).
+The trace-dual torus calculation replaces this by the sum of
+\(b(\mathcal L)\) over the disjoint orbit and matrix variables.
+Absorb the exponential of the difference into the substituted
+integral series. This gives the negative sign in the formula.
+Each orbit representative only labels the \(d\) letters in
+that orbit, so the calculation applies to every full system
+of representatives.
+\end{proof}
+
+\begin{result}{Lemma}{The integral phase of a marked rank-one translation}
+\label{itemone-gain-rank-one-translate}
+Use the elliptic model and the phase in
+\lemref{itemone-gain-cm-phase}. Let \(h\) be the original nonzero
+half-period modulo the elliptic lattice and write
+\(\theta_0=U_h\sigma_*/(U_h\sigma_*)(0)\). Here \(U_d\) is the
+Weyl translation
+\[
+ (U_df)(z)=
+ \exp\!\left(-\pi H(z,d)-\tfrac{\pi}{2}H(d,d)\right)f(z+d)
+\]
+for the Hermitian form of the elliptic theta line. For every
+prime-to-\(p\) torsion label \(d\), the series
+\[
+     \exp(\phi(X))\,(U_d\theta_0)(\epsilon L_p(X))
+\]
+has integral coefficients and its first nonzero coefficient is a unit.
+The leading degree is one when \(d+h=0\) on the elliptic curve and
+zero otherwise.
+\end{result}
+
+\begin{proof}
+The square of \(\theta_0/\sigma_*\) is elliptic since the two
+semicharacters differ by the character of the half-period. It has
+divisor \(2[h]-2[0]\) and has leading coefficient one at its double
+pole at zero. Hence
+\[
+            \theta_0(z)^2=\sigma_*(z)^2(\wp(z)-\wp(h)).
+\]
+Write \(t=t(X)\) for the integral Weierstrass parameter, with
+\(t/(\epsilon X)\) an integral unit. The point \(h\) has nonzero
+reduction on the good model, since its order is prime to \(p\).
+Consequently \(\epsilon^2X^2(\wp(\epsilon L_p(X))-\wp(h))\)
+is an integral unit with constant coefficient one. This is the square
+of \(\exp(\phi(X))\theta_0(\epsilon L_p(X))\). Taking the square root with
+constant coefficient one proves the required frame comparison at
+zero. This use of the square also identifies the Taylor coefficients
+of the specified normalized complex section algebraically.
+
+On the good integral model let \(\mathscr L_h\) be the line of the
+horizontal torsion divisor \([h]\). Its defining section is a
+generator in the completed neighborhood of zero. Choose \(N>0\)
+prime to \(p\) with \(Nd\) in the period lattice. Then translation by
+\(d\) preserves \(\mathscr L_h^N\) up to isomorphism, by the degree-one
+polarization and \(Nd=0\) on the curve. The same theta-group
+calculation as in \lemref{itemone-m2-01g} gives the lift over the
+integral base. More explicitly, the relative Picard class of
+\(t_d^*\mathscr L_h^N\otimes\mathscr L_h^{-N}\) is zero, so the line comes
+from the base and is trivial over the local ring. The \(N\)th power
+of a lift is a scalar unit by properness and connectedness. After a
+finite unramified extension if needed, rescale it by an \(N\)th root
+of the inverse unit. Its \(N\)th power is then one.
+
+In the complex reading, raising the Weyl operator to level \(N\)
+multiplies the exponent by \(N\). This gives a lift over \(d\), since
+the extra period multiplier is
+\(\exp(2\pi i N\operatorname{Im}H(\lambda,d))=1\).
+Its \(N\)-fold composition is the periodic operator at \(Nd\), with
+scalar \(\chi_h(Nd)^N\in\{1,-1\}\), where \(\chi_h\) is the
+semicharacter of \(\mathscr L_h\). Thus the analytic and algebraic
+lifts on the same line differ by a root of unity. On the \(N\)th
+power section the analytic lift has reading \((U_d\theta_0)^N\).
+In the integral frame given by the \(N\)th power of the defining
+section of \([h]\), its integral reading is a unit times \(t^{N j}\),
+with \(j=1\) if \(h-d=0\) and \(j=0\) otherwise. This follows because
+the translated divisor is \(N[h-d]\) and the reduction map is
+injective on the prime-to-\(p\) torsion. The conditions \(h-d=0\) and
+\(h+d=0\) agree because \(2h=0\).
+
+Multiplying by the integral frame comparison and the root of unity
+therefore shows that \((\exp(\phi(X))U_d\theta_0(\epsilon L_p(X)))^N\)
+equals \(X^{Nj}\) times an integral unit. The algebraic \(N\)th power of its
+first nonzero coefficient has norm one. Divide by
+this leading coefficient and the monomial and extract the unique
+\(N\)th root with constant coefficient one. The coefficients are
+integral since \(N\in W^\times\). This proves the asserted bounds
+in the original reading, also when the constant coefficient is zero.
+\end{proof}
+
+\begin{result}{Lemma}{Changing the fourth-power theta frame}
+\label{itemone-gain-fourth-frame}
+Let \(\mathscr L_0,\mathscr L_1,\mathscr L_2\) be commensurable
+self-dual lattices for the imaginary part \(E_H=\operatorname{Im}H\)
+of a positive Hermitian form. Use symmetric semicharacters
+\(\beta\) which agree on pairwise intersections. Write
+\(I_{ab}\) for the Weyl sum from the theta line of \(\mathscr L_a\)
+to that of \(\mathscr L_b\), divided by the square root of the index
+\(n_{ab}=[\mathscr L_b:\mathscr L_a\cap\mathscr L_b]\).
+For three such lattices, \(I_{12}I_{01}=\mu I_{02}\) with
+\(\mu^8=1\). If \(u\mathscr L_1=\mathscr L_2\), \(u\) is unitary,
+\(u-1\) is invertible and \(\beta(ux)=\beta(x)\) on \(\mathscr L_1\),
+then \(f(u^{-1}z)=c_u(I_{12}f)(z)\) with \(c_u^8=\det_{\mathbb C}(u)^4\).
+\end{result}
+
+\begin{proof}
+The Weyl law is \(U_xU_y=e^{-\pi i E_H(x,y)}U_{x+y}\). This makes
+each normalized sum an intertwiner, independent of the
+representatives. For the Gaussian norm on a fundamental domain of
+\(\mathscr L_a\cap\mathscr L_b\), the summands are orthogonal.
+In fact they are eigenvectors for the translations by \(\mathscr L_a\),
+and the quotient of two of their characters is
+\(x\mapsto e^{-2\pi i E_H(x,d)}\) with
+\(d\notin\mathscr L_a\). It is nontrivial by self-duality.
+Each translate has the same norm. The two lattices have equal
+covolume in a symplectic volume, and consequently the normalized
+sum is an isometry for the Gaussian norms on the two theta lines.
+
+For the composition put \(y\in\mathscr L_1\) and \(z\in\mathscr L_2\).
+The projection to the first theta line kills the terms with
+\(y+z\notin\mathscr L_0\), by averaging the same nontrivial
+translation characters. For the other terms the Weyl law gives
+\[
+ \mu=\frac{\sqrt{n_{02}}}{\sqrt{n_{01}n_{12}}}
+    \sum_{\substack{y\bmod\mathscr L_0\cap\mathscr L_1,\,
+                    z\bmod\mathscr L_1\cap\mathscr L_2\\
+                    y+z\in\mathscr L_0}}
+       \beta(y)\beta(z)\beta(y+z)e^{-\pi i E_H(z,y)}.
+\]
+In this sum \(z\) is reduced first, adjusting \(y\) by the opposite
+change before reducing \(y\). The index group is
+\(\{(y,z):y+z\in\mathscr L_0\}\), with \(y,z\) in the indicated
+lattices, modulo the shifts \((a,0)\) for
+\(a\in\mathscr L_0\cap\mathscr L_1\) and \((-b,b)\) for
+\(b\in\mathscr L_1\cap\mathscr L_2\).
+The summand is invariant under these shifts, since the changes
+of exponent reduce to \(2\pi i E_H(y,a)\) and \(2\pi i E_H(z,b)\).
+The semicharacter law gives the polarized character
+\(e^{2\pi i E_H(y,z')}\) on \((y,z),(y',z')\), and gives
+\(q(kx)=q(x)^{k^2}\) for the summand \(q\).
+
+For any finite homogeneous quadratic character \(q\) with
+nonzero sum, translation by the radical of its polarized
+character shows that \(q\) is one there. Quotient by the radical.
+For the resulting nondegenerate form let \(M\) annihilate the group.
+On its fourfold product choose the endomorphism \(T\) given by
+quaternion multiplication by integers whose squared sum is
+\(M^2-1\). The four-square theorem supplies those integers.
+The orthogonality and equal squared lengths of the quaternion
+columns give \(Q(Tx)=Q(x)^{-1}\) for \(Q=q^{\boxtimes4}\), since
+\(q(x)^{M^2}=1\). The map \(T\) is invertible modulo the group
+exponent. In the identity
+\(\sum_y Q(y+Tx)=\sum_y Q(y)\), expand \(Q(y+Tx)\) and
+multiply by \(Q(x)\). Summing over \(x\) and using character
+orthogonality gives \((\sum Q)^2=|\operatorname{dom}Q|\).
+The normalized sum of \(q\) is therefore an eighth root of
+unity. As \(|\mu|=1\) by the isometries, the positive index
+normalization in its formula gives precisely this normalized
+sum.
+
+For the unitary pullback write \(\Lambda=\mathscr L_1\),
+\(C=\Lambda\cap u\Lambda\), \(A=1-u^{-1}\), \(n=[\Lambda:C]\), and
+\(v_\Lambda=\operatorname{vol}(\mathbb C^g/\Lambda)\).
+Use the periodized Gaussian reproducing kernel
+\[
+ P_\Lambda(z,w)=\sum_{x\in\Lambda}\beta(x)U_x
+                                    \big(e^{\pi H(\,\cdot\,,w)}\big)(z).
+\]
+The sum is locally normally convergent by Gaussian decay in \(x\).
+It lies in the theta line as a function of \(z\). The diagonal
+integral on a fundamental domain of \(C\), with density
+\(e^{-\pi H(z,z)}dz\), of
+\(\beta(y)U_y P_\Lambda(z,w)|_{w=z}\) is zero for
+\(y\in u\Lambda\setminus\Lambda\), and equals \(nv_\Lambda\)
+for a representative \(y=0\) of the trivial coset. Indeed its
+terms have character \(e^{2\pi i E_H(y+x,z)}\) on the quotient
+by \(C\), and only \(x+y=0\) contributes.
+In particular the kernel is nonzero. The self-dual covolume
+in these measures equals \(\int e^{-\pi H(z,z)}dz\). This can
+also be seen in an \(H\)-orthonormal frame where
+\(\operatorname{Im}H\) has unimodular standard matrix.
+
+The diagonal integral of \(P_\Lambda(u^{-1}z,z)\) is thus
+\(c_u\sqrt n\,v_\Lambda\) with the same Gaussian density.
+For the term \(x\), complete the square inside this integral:
+\[
+ \begin{split}
+ &\beta(x)\,U_x(e^{\pi H(\,\cdot\,,z)})(u^{-1}z)
+                       e^{-\pi H(z,z)}\\
+ &\qquad=q_A(x)e^{-\pi H(A(z-A^{-1}x),\,z-A^{-1}x)},\\
+ &q_A(x)=\beta(x)\exp[-\pi H((A^{-1}-\tfrac12)x,x)].
+ \end{split}
+\]
+Here \(A^{-1}+(A^{-1})^*=1\). The polarization of \(q_A\)
+on \(\Lambda\) is \(e^{-2\pi i E_H(A^{-1}x,y)}\), using
+integrality of \(E_H\) on \(\Lambda\).
+Its radical is \(AC\), since \(A^{-1}x\in\Lambda\) and
+\(x\in\Lambda\) are then equivalent to \(A^{-1}x\in C\).
+Also \(q_A\) is one there. For \(x=Auw=uw-w\), \(w,uw\in\Lambda\),
+the semicharacter identity and \(\beta(uw)=\beta(w)\) give
+\(\beta(x)=e^{\pi i E_H(w,uw)}\), which cancels the exponential
+in \(q_A(x)\). Homogeneity follows from the quadratic exponent.
+Unfold the Gaussian over \(C\). Absolute integrability follows
+from
+\(\operatorname{Re}H(Av,v)=H(Av,Av)/2\).
+Each coset \(x\bmod AC\) supplies the integral over the whole
+space, equal to \(v_\Lambda/\det_{\mathbb C}A\) by diagonalizing \(u\)
+and integrating each complex Gaussian. Since
+\([\Lambda:AC]=n|\det_{\mathbb C}A|^2\), comparison with the diagonal
+integral gives
+\[
+ c_u=\frac{|\det A|}{\det A}\,
+       \frac{\sum_{x\bmod AC}q_A(x)}{\sqrt{[\Lambda:AC]}} .
+\]
+Finally \(\overline{\det A}=(-1)^g\det(u)\det A\).
+The eighth power of the Gauss factor is one, giving
+\(c_u^8=\det(u)^4\).
+\end{proof}
+
+\paragraph*{The integral phase for the actual pair series.}
+We use the inverse half-different \(\mathfrak a_0\) of the host
+extension \(E/K_0\). At an orbit prime this ideal is locally the
+unit ideal, since the host is unramified there. For an admitted
+pair \(L,L'\) the period lattice is
+\[
+ \mathscr L(L,L')
+    =\Lambda\cdot\operatorname{emb}\bigl(
+                       \mathfrak a_0\operatorname{Hom}_{\mathcal O_E}(L,L')\bigr).
+\]
+Here the dot denotes the span of all products and \(\operatorname{emb}\)
+uses the specified embeddings over \(K_0\). The form on the
+rational Hom space is
+\(h(X,Y)=\operatorname{Tr}_{E/K_0}\operatorname{tr}(XY^*)\).
+Its complex reading is divided by the area of \(\Lambda\) in the
+period theta form \(H\). Self-duality of \(L,L'\) makes the Hom
+lattices mutual trace duals in complementary frames. The
+half-different supplies the trace dual in \(E/K_0\).
+The elliptic area then identifies the alternating dual of
+\(\mathscr L(L,L')\) with itself.
+These are the lattices and symmetric semicharacters in the
+original normalized theta kernels. The semicharacter on a
+period \(x\) is \(\exp(\pi i(\sqrt{d_0}/2)H(x,x))\).
+It is intrinsic to the form and hence agrees on each common
+period lattice. To check its sign, take
+\(a=(1+i\sqrt{d_0})/2\) acting on the period lattice. The quadratic
+integer in the sign is \(-E_H(x,ax)\), and its polarization
+agrees modulo two with \(E_H(x,y)\), since
+\(2E_H(ax,y)=E_H(x,y)+\sqrt{d_0}\operatorname{Re}H(x,y)\).
+On the elliptic lattice modulo two, the two idempotents
+\(a,\bar a\) give the two isotropic lines because \(d_0\equiv7\bmod8\).
+The two components of the marked half-period are both nonzero.
+Translating the odd sigma characteristic by it changes the
+quadratic refinement to the one zero on both isotropic lines.
+This is exactly the refinement \(-E_H(x,ax)\), and so it
+agrees with the product vacuum character on the product lattice.
+
+Write \(\vartheta\) for the original one-copy theta function on
+\(\mathscr L(\mathcal O_E,\mathcal O_E)\) and \(g_{\rm ref}\) for its fixed rational
+fourfold isometry to the elliptic product. Its defining
+normalization is the equality
+\[
+ \vartheta^{\boxtimes4}=\kappa\,(I_{0,g_{\rm ref}\mathscr L^4}\theta_0^{\boxtimes4})
+                                                    \circ g_{\rm ref} .
+\]
+On the right, the subscript \(0\) of \(I\) is the elliptic product
+lattice and \(\mathscr L=\mathscr L(\mathcal O_E,\mathcal O_E)\).
+The fourth-power character is the product character, since the
+form is block diagonal.
+
+\paragraph*{The normalized fourth power at every finite place.}
+Let \(A\) denote the elliptic product period lattice in the
+four-copy space of \(\vartheta\), and let
+\(A_{\mathrm{ref}}=g_{\mathrm{ref}}\mathscr L^4\).
+Write \(v_p(p)=1\) at the prescribed coefficient embedding.
+Both lattices are stable under \(\mathcal O_{K_0}\) and self-dual
+for the alternating pairing. Locally divide them by a generator
+of the elliptic period module over
+\(\mathcal O_{K_0}\otimes\mathbf Z_p\). On the standard product
+the trace coefficient for the alternating form then generates the
+inverse different, by self-duality of that product. On any
+\(\mathcal O_{K_0}\)-stable lattice, testing the trace pairing
+against all multiples by \(\mathcal O_{K_0}\otimes\mathbf Z_p\)
+identifies the alternating dual with the Hermitian dual.
+Thus \(A\) and \(A_{\mathrm{ref}}\) give unimodular Hermitian
+lattices in the standard local Hermitian space.
+
+At split \(p\) the two idempotents give a lattice in one factor
+and its ordinary dual in the other. A linear map carrying the
+first lattice to the standard one and its inverse transpose on
+the second factor give the required isometry. This includes
+\(p=2\). In the unramified quadratic case the residual form has
+a vector of unit norm, and the unit norm map rescales it to
+one. Split off that line and repeat. At \(p=d_0\) the residual
+form is nondegenerate symmetric in odd characteristic. In
+dimension at least two it represents one, since a nondegenerate
+binary form over the residue field represents every nonzero
+value. Lift such a vector and rescale it using the square root
+of its norm in \(1+p\mathbf Z_p\). After removing these
+orthogonal lines, the last unit norm coefficient is a norm
+because the determinant of the ambient Hermitian form is one.
+The element giving this norm is a unit. This yields the
+isometry also at \(d_0\).
+
+The condition of carrying \(A_{\mathrm{ref},p}\) to \(A_p\)
+is open in the local unitary group. Choose the isometry with
+no fixed vector by a local norm-one scalar perturbation.
+Its Cayley transform is skew-Hermitian. Approximating that
+matrix in the rational skew-Hermitian space and applying the
+inverse Cayley map gives a \(K_0\)-rational unitary \(u\) with the
+same two properties. Thus the two indices between
+\(g_p\mathscr L^4\) and \(A\), where \(g_p=u g_{\mathrm{ref}}\),
+are prime to \(p\). By the fourth-power frame comparison the
+multiplier relative to the original normalization is
+\(\kappa c\), where \(c^8=\det_{\mathbf C}(u)^4\).
+
+For every split rational prime \(q\) use the fixed isometry
+\(\gamma_q\) which is standard at \(q\), its chosen prime
+\(\mathfrak q\) of \(K_0\), and the generator
+\((\pi_{\mathfrak q})=\mathfrak q^{h_{K_0}}\). Write \(\gamma_{\mathrm{ref}}\) for the rational isometry
+with complex reading \(g_{\mathrm{ref}}\). Then
+the original scalar is
+\[
+ \kappa=\prod_{q\ {\rm split}}\rho_q^{-y_q},\qquad
+ \rho_q^{2h_{K_0}}=\pi_{\mathfrak q}/\bar\pi_{\mathfrak q},
+ \qquad y_q=\operatorname{ord}_{\mathfrak q}
+                  \det(\gamma_q\gamma_{\mathrm{ref}}^{-1}).
+\]
+For \(q\ne p\) each factor is a \(p\)-unit. If \(p\) is split,
+write \(\epsilon=1\) or \(-1\) according as the prescribed
+embedding selects \(\mathfrak p\) or \(\bar{\mathfrak p}\).
+Then \(v_p(\rho_p)=\epsilon/2\). Moreover
+\(u(\gamma_p\gamma_{\mathrm{ref}}^{-1})^{-1}\) stabilizes the
+completed product period lattice, so
+\(v_p(\det u)=\epsilon y_p\). Here the two valuations of
+\(\det(\gamma_p\gamma_{\mathrm{ref}}^{-1})\) are opposite by
+the norm-one identity. It follows that
+\(v_p(\kappa)=-\epsilon y_p/2\) and \(v_p(c)=\epsilon y_p/2\).
+At nonsplit \(p\) the norm-one determinant has valuation zero
+at the unique prime and all factors of \(\kappa\) are units.
+In every case \(|\kappa c|_p=1\).
+
+For source and target lattices \(M,M'\) which are standard
+at \(p\), tensor the base normalization in the \(N_0N_1\)
+matrix slots. The two Weyl sums to the period lattices for
+\((M,\mathcal O_E^{N_1})\) and \((M,M')\) have prime-to-\(p\)
+indices. Their translates are therefore prime to \(p\), and
+their square-root index factors are units. The relative
+determinant ideals have norm one and are trivial at every
+place over \(p\). For such an ideal
+\(\mathfrak b/\bar{\mathfrak b}\), principalize \(\mathfrak b\)
+by a power. The principal formula for \(\chi\) shows that its
+value and hence the character factor
+\[
+ \chi_f(M,M')=
+ \chi\bigl(\det(\mathcal O_E^{N_0},M)\bigr)^{N_1/2}
+ \chi\bigl(\det(\mathcal O_E^{N_1},M')\bigr)^{-N_0/2}
+\]
+are units. This transports the normalized fourth power to the
+standard-at-\(p\) pair. Each translated fourth power remains
+a sum of products of marked rank-one translates with
+prime-to-\(p\) denominators and coefficients of norm at most
+one. The Weyl phases use the alternating pairing on rational
+multiples of periods and are roots of unity.
+
+For arbitrary original \(L,L'\), choose rational unitary
+\(\gamma,\gamma'\) with \(M=\gamma^{-1}L\) and
+\(M'=(\gamma')^{-1}L'\) standard at \(p\). The same local
+classification works for the split and unramified factors of
+the host group, since \(E/E^+\) is unramified at finite places.
+The Cayley approximation can be imposed at all places above
+\(p\). On the Hom space
+put \(T(Z)=(\gamma')^*Z\gamma\), which is a Hermitian isometry
+from the pair \(L,L'\) to the pair \(M,M'\). It carries the
+period lattice and all translated labels with their Weyl
+phases.
+
+To compute the valuation in this pullback, combine the two Weyl
+sums for a pair into the single sum from the standard period
+lattice, up to an eighth root of unity. After pulling back
+through \(T\) the initial theta section is the standard section
+pulled through \(T\). Its comparison with the Weyl sum from
+the standard lattice to its inverse image under \(T\) has
+eighth power \(\det_{\mathbf C}(T)^{-4}\), by the frame
+comparison for \(u=T^{-1}\). For fixed vectors factor
+\(T^{-1}\) using a norm-one scalar outside the finitely many
+forbidden eigenvalues and compose the Weyl sums. The exact
+principal determinant law gives
+\[
+   \left(\frac{\chi_f(M,M')}{\chi_f(L,L')}\right)^2
+       =\det_{\mathbf C}(T).
+\]
+The character factors and the Weyl sums therefore give
+\(e_\chi(L,L')=\zeta\,e_\chi(M,M')\circ T\) with
+\(\zeta^8=1\). Thus the preceding four-copy frame composed with
+\(T^{\oplus4}\) gives the original pair series, with the same
+image period lattice and a scalar of norm one. For an integral
+direction at the original pair, the pullback to the product
+frame has a prime-to-\(p\) clearing integer by the two index
+conditions. The inverse clearing integer is a \(p\)-unit.
+The same index argument applies to a torsion translate of
+order prime to \(p\). These are the original directions and
+torsion labels read in the product frame.
+
+At an inert place work in integral orthonormal coordinates over \(\mathcal O_{K_{0,p}}\).
+A change between two such bases acts by the formal group law
+with integral coefficients. The equality \(2\phi(X)\sim B(X,X)\)
+and the adjoint relation of \lemref{itemone-gain-cm-phase} give
+\(\sum_i\phi((UX)_i)\sim\sum_i\phi(X_i)\) for such a change \(U\),
+where the arguments on the left use \(F\). Thus the integral
+phase condition is independent of this basis. In the normalized product frame the rank-one translation
+calculation preserves this integral phase condition in all
+four copies. To recover one copy with a given translation, use that same
+translation in all four sets of independent variables. For every
+multi-index \(J\) the coefficient in degree \((J,J,J,J)\) is
+the fourth power of the one-copy coefficient. The norm bound
+therefore descends without a specialization at the origin.
+
+For the actual coefficient put \(S=\{T_u,g_0,g_1\}\cup Q_p(\mu)\)
+and \(c=c_Ac_B\), the product of its two finite test depths.
+In the same period space let \(A_+,A_-\) be the two lattices obtained
+by twisting \(\mathscr L\) at the prescribed places over \(S\) by
+opposite powers \(c^{\pm1}\), with the inverse powers at the
+conjugate places. Write \(S_X,S_A,S_B\) for representatives of
+\(A_+/(A_+\cap\mathscr L)\),
+\((\mathscr L\cap A_+)/(\mathscr L\cap A_+\cap A_-)\), and
+\(A_-/(\mathscr L\cap A_-)\), respectively. On the lattice of
+arguments the framed finite row is \(\Xi\), extended by zero on
+other arguments. The finite Weyl transform reads
+\[
+ \begin{split}
+ \Theta&=\sum_{x\in S_X,\,y\in S_B} r_{xy}\,
+       \operatorname{Taylor}_0(U_{x+y}e_\chi(L,L')),\\
+ r_{xy}&=\frac{\beta(x)\beta(y)e^{-\pi i E_H(x,y)}}{|S_A|}
+                \sum_{s\in S_A}\Xi(s-x)e^{2\pi i E_H(s,y)} .
+ \end{split}
+\]
+Here, for a rational multiple of a period, \(\beta\) is evaluated
+by its quadratic exponential. The volume in this transform is
+one, with the relative determinant volumes already built into
+\(\Xi\). Multiplication by \(c\) carries both half-period lattices
+into \(\mathscr L\), and \(c\mathscr L\subset A_-\).
+It follows that the shifts are \(c\)-torsion and \(|S_A|\) has
+prime support in \(S\).
+
+To see the off-level valuation of \(\Xi\) in this formula, use its
+three original finite readings. In an intermediate column the
+normalizing volumes and Fourier averaging denominators are powers
+of the residue cardinalities \(q_P\) and their square roots at the
+test places. Each matrix indicator is zero or a product of finite
+unit characters and additive characters. In the moved reading there
+are also the two inverse determinant-character factors. At a marking
+place the two moving matrices stabilize their specified lattices, so
+these factors use unit characters. At a tuple place a uniformizer
+value of the compatible Hecke character, raised to a principalizing
+power of \(P\), is the product of the prescribed integer powers of
+conjugates of the generator of that power of \(P\), up to unit
+characters. These are units away from the rational prime below \(P\).
+The same holds after the finite tuple twist. The added preceding-step
+column uses the same moved evaluation with its identity target
+matrix. In the last column the complementary row representatives
+are integral after multiplication by \(q_P\) at a marking place and
+by \(q_P^M\) at a tuple place. The additive character argument is
+therefore integral after the chosen conductor power, using
+\(D_P=1\) and \(D_P\ge2M\), respectively, in the two finite test
+normalizations. Its value is a root of unity, and the prefactor is
+a power of \(q_P\). The terminal matrix test itself again has
+finite character values or zero. This proves integrality of
+\(\Xi\) at every \(p\notin S\) on the original three readings,
+including the final representatives.
+
+Thus \(|r_{xy}|_p\le1\) and every translation in the actual series
+is prime to \(p\) for the same pair. At the inert places
+with their fixed formal group parameter, the linearity of
+substitution now gives the integral reading
+\(\exp(\sum_i\phi(X_i))\Theta((\epsilon L_p(X_i))_i)\) in its
+orthonormal coordinates. In this expression \(\epsilon\) is read
+in the good equation. In the original differential frame the scale
+is \(b\epsilon\) under the comparison
+\((X,Y)\mapsto(b^2X,b^3Y)\). It is a unit and is fixed by the place
+before the choice of word, tuple, stage or pair.
+
+At the signal places and the nonzero even-order inert places the
+series in the actual standard frames admits the following common
+factorization. Fix the place \(w\) over \(p\), and write
+\(\varsigma\) for arithmetic Frobenius on \(W\). On the letter
+labels \(z\) write \(Fz\) for the successor in the prescribed orbit.
+Thus the embedding \(\rho_z\) of the host field satisfies
+\(\varsigma\rho_z(x)=\rho_{Fz}(\bar x)\). For a source and target
+class pair let \(P_z,P'_z\) denote their original adapted standard
+frames, with \(P_{Fz}^{*}P_z=1\) and \((P'_{Fz})^{*}P'_z=1\).
+For an orthonormal basis \(b_i\) of the localized Hom lattice
+used above put
+\[
+\begin{split}
+ h_{z,a,b,i}&=
+ [\,\rho_z(P'_z)^{-1}\rho_z(b_i)\rho_z(P_z)\,]_{b,a},\\
+ g_{z,a,b,i}&=
+ [\,\rho_z(P_z)^{-1}\rho_z(b_i^*)\rho_z(P'_z)\,]_{a,b}.
+\end{split}
+\]
+Here \(a,b\) index the source and target, respectively. Over the fraction field of \(W\), the trace pairing is the sum of the
+ordinary matrix trace pairings in the embeddings. The coordinates
+of the orthonormal basis and its Hermitian dual in these factors
+therefore satisfy
+\[
+ \sum_i h_{z,a,b,i}g_{z',a',b',i}=\delta_{zz'}\delta_{aa'}\delta_{bb'}.
+\]
+Indeed, before applying \(P_z,P'_z\) this is the dual-basis identity
+in the sum of the matrix spaces. In a fixed factor the two changes
+of basis are inverse transposes for the trace pairing. Moreover
+\(\varsigma g_{z,a,b,i}=h_{Fz,a,b,i}\) and
+\(\varsigma h_{z,a,b,i}=g_{Fz,a,b,i}\), by the displayed frame
+identities. The \(h\) are integral since \(b_i\) maps the localized source
+lattice into the localized target lattice.
+Frobenius then gives the integrality of the \(g\).
+
+Take any full set of orbit representatives \(r\), with length \(d\),
+and write \(F^sr\) for the letter numbered \(s\). With the trace-dual
+bases of \lemref{itemone-gain-cm-phase}, set
+\[
+ \begin{split}
+ f_{r,k,a,b,i}&=\sum_{s\ {\rm even}}\varsigma^s(\omega_k)
+                                  g_{F^s r,a,b,i},\\
+ f'_{r,k,a,b,i}&=\sum_{s\ {\rm odd}}\varsigma^s(\omega_k^\vee)
+                                  g_{F^s r,a,b,i}.
+ \end{split}
+\]
+These coefficients are integral and fixed by \(\varsigma^2\),
+because \(g_{F^{s+2}r}=\varsigma^2g_{F^sr}\). The duality of \(h,g\)
+gives zero for the two same-parity Hermitian Gram blocks. For the
+mixed block it gives, at a fixed \(r,a,b\),
+\(\sum_{s\ {\rm even}}\varsigma^s(\omega_k\omega_{k'}^\vee)
+=\delta_{kk'}\), with all cross terms between distinct triples
+\(r,a,b\) zero. Trace duality also inverts the matrices of the even
+and odd embeddings separately. Applying that inverse at each
+letter gives the exact linear identity
+\[
+ \sum_{z,a,b}g_{z,a,b,i}Z_{z,a,b}
+ =\sum_{r,k,a,b}\bigl(f_{r,k,a,b,i} E_k(Z_{r,a,b})
+                      +f'_{r,k,a,b,i} O_k(Z_{r,a,b})\bigr),
+ \qquad Z_{r,a,b}=(Z_{F^sr,a,b})_s .
+\]
+The left-hand side is precisely the coordinate of the standard
+tangent vector in the original orthonormal basis.
+
+Write \(\Theta\) for the actual standard-frame pair series and
+\(\Theta_*\) for its orthonormal-frame series with
+the differential scale \(\epsilon_w\) included in its arguments.
+Thus \(\Theta(\epsilon_w Z)=\Theta_*((\sum_{z,a,b}g_{z,a,b,i}Z_{z,a,b})_i)\).
+In the good equation \(\epsilon_w\) reads as \(\epsilon\).
+The integral reading of \(\Theta_*\) is the one already proved for
+the finite Weyl transform of this pair. Substitute the exact linear
+identity in \lemref{itemone-gain-host-phase-transport}. This gives
+\[
+ \begin{aligned}
+ \Theta(\epsilon_w\mathcal L(X))
+ &=U(X)\exp\!\left(-\sum_{r,a,b}b_w(\mathcal L_{r,a,b}(X))\right),\\
+ \mathcal L_{z,a,b}&=\sum_{q\ge0}p^{-q}X_{F^{-2q}z,a,b}^{p^{2q}},
+ \qquad |[X^\alpha]U|_p\le1 .
+ \end{aligned}
+\]
+Both \(\epsilon_w\) and \(b_w\) were fixed by \(w\) before the word,
+tuple, stage, pair or representatives. This proves the formula for
+all original entries at the stated places.
+
+\paragraph*{Partition-minor differentials.}
+Call a series \(H(Z)\) integral in divided powers if
+\((\prod_\lambda m_\lambda!)[Z^m]H\) belongs to the valuation ring
+for every \(m\). Multiplication and differentiation preserve this
+condition by the binomial formula. Substitution of series with
+zero constant coefficient also preserves it. Indeed, the
+coefficients in a divided power of such a series count partitions
+of a set of labeled inputs into nonempty unlabeled blocks, with
+the input colors kept fixed. The same formula proves the condition
+for \(\exp H\) and \(\log(1+H)\) when \(H(0)=0\), using the divided
+powers with respective integral factors \(1\) and
+\((-1)^{j-1}(j-1)!\).
+
+The derivative \(L_p'\) has integral coefficients. Consequently
+\(J=L_p^{-1}\) is integral in divided powers by the equation
+\(J'=1/(L_p'\circ J)\), \(J(0)=0\). In divided powers the coefficient
+on the left at order \(m\) is the coefficient of \(J\) at order
+\(m+1\), and the right side involves only the already determined
+orders. If an exponential is integral in the original formal
+parameters, its logarithm after substituting \(J\) is therefore
+integral in divided powers. Put \(B^+(Z,Z')=B(J(Z),J(Z'))\). Its
+two ordinary additive defects are integral in divided powers by
+\lemref{itemone-gain-cm-phase}. Differentiating the first defect
+once in each of its two copies of \(Z\), then setting the second
+copy to zero, proves the condition for \(B^+_{ZZ}\).
+The second defect proves it for \(B^+_{Z'Z'}\). The axes vanish.
+For the remaining mixed coefficient \(ZZ'\), use
+\(B^+(\zeta Z,Z')-B^+(Z,\varsigma(\zeta)Z')\) with
+\(\zeta\) primitive of order \(p^2-1\). Its \(ZZ'\) coefficient
+is integral by CM adjointness, and \(\zeta-\varsigma(\zeta)\) is a
+unit. This proves the condition for all of \(B^+\). The relation
+\(2\phi(X)\sim B(X,X)\) proves it for \(\phi\circ J\).
+
+In the actual theta reading this gives
+\[
+ \Theta_*(Y)=
+ \left(\exp\!\left(\sum_i\phi(X_i)\right)\Theta_*((L_p(X_i))_i)\right)_{X_i=J(Y_i)}
+               \exp\!\left(-\sum_i\phi(J(Y_i))\right)
+\]
+integral in divided powers. The \(g\)-substitution is integral
+and the common scale is a unit, so the same conclusion holds
+for \(\Theta\). For a partition \(\nu_z\) at each letter and every
+increasing column choice \(I_{z,c}\) of length
+\(h_{z,c}=\nu'_z(c)\), the tested polynomial is
+\[
+ P_I(R,Z)=\prod_{z,c}\det\left(
+       \sum_a R_{z,k,a}Z_{z,a,I_{z,c}(j)}\right)_{1\le k,j\le h_{z,c}} .
+\]
+Its reading \([R^\eta]P_I(R,\partial_Z)\Theta(0)\) is a finite
+integer linear combination of \((\prod m_\lambda!)[Z^m]\Theta\).
+Thus each coefficient has norm at most one on each actual pair.
+An arbitrary ordered choice has the same bound by a determinant
+sign, or is zero if a column is repeated.
+
+Suppose an orbit \(O\) has a stronger bound \(p^{-B_O}\) for its
+partition-minor reading on every integral monomial prefactor
+after the same substitution by the inverse letter logarithm. Expand \(U\) in
+monomials and retain only total degrees at most the differential
+degree. The inverse letter logarithm has zero constant term and
+identity linear term, and acts separately on each orbit.
+For each retained monomial the series and differential then
+separate into the orbit factors, so the product of their bounds
+is \(p^{-\sum_O B_O}\). The ultrametric sum gives that same bound
+for each coefficient on the whole actual pair. This also
+applies to any mixture of available orbit bounds and the zero
+bound, provided the latter is used on the orbit series with
+its integral prefactor. To see this last assertion directly,
+\(b_w\) is integral in divided powers by its trace-dual formula
+from \(B^+\) and the prime-to-\(p\) torus average. The inverse letter logarithm
+is integral in divided powers. Indeed, its
+Jacobian is the inverse of the original integral Jacobian
+after inverse substitution, and the same divided-power
+recursion, using a partial derivative for any positive index,
+proves the claim by total degree. Thus each orbit series with
+its monomial prefactor has the zero bound separately.
+
+Put \(B=\sum_O B_O\). The pairwise determinant factor is a unit
+and the stabilizer clearing uses \(D\Gamma_u\) only for \(i>0\).
+The all-chart test in the preceding calculation therefore
+gives, on the original stage and word, the exponent
+\[
+ b_{iw}=\lceil e_w B\rceil
+           -e_w\mathbf1_{i>0}v_p(D\Gamma_u)
+\]
+for \(K_i M_{i,w}\subseteq\mathfrak p_w^{b_{iw}}M_{i+1,w}\).
+A coefficient in the unramified geometric series field with this
+bound belongs to \(p^{\lceil B\rceil}\) times its valuation ring.
+On the geometric form lattice use the valuation normalized by
+\(v(p)=1\). If its coefficient ring has ramification index
+\(E\), an exponent \(B\) in that valuation corresponds to uniformizer
+exponent \(\lceil EB\rceil\). The initial comparison loss
+\(\tau_w\) uses the same selected orbits as \eqref{eq-K-1}.
+
+\paragraph*{Divided-power integrality away from the inert calculation.}
+We use the same elliptic period lattice \(\Lambda\) and normalized
+differential as above. Write \(d_0=|\operatorname{disc}K_0|\) and
+let \(p\) be any rational prime. At \(p\ge5\) the original short
+equation with \(\Delta=1\) has integral coefficients: its
+\(c_4^3\) and \(c_6^2\) are \(j\) and \(j-1728\), which are
+integral. At \(p=2,3\) take the conjugate of Gross's good model
+with discriminant \(-d_0^3\), as in \secref{integral-gain-good-cm},
+and use an integral general Weierstrass equation. The comparison
+between the two discriminants makes the change of invariant
+differential a unit. We may rescale the general equation by that
+unit over a finite extension, so that its differential has the
+original reading. If \(z\) is the additive logarithm and \(t\) the
+good parameter, then
+\[
+ \wp(z)=x(t(z))+b_2/12,\qquad
+ \frac{d}{dz}
+ =(2y+a_1x+a_3)\frac{\partial}{\partial x}
+   +(3x^2+2a_2x+a_4-a_1y)\frac{\partial}{\partial y}
+\]
+on the affine curve. This is the derivation given by the
+invariant differential. At all finite places it is integral on
+the smooth model. Also \(t(z)\) is integral in divided powers,
+by the differential equation \(t'=1/\ell'(t)\) for the formal
+logarithm \(\ell\), with \(\ell'(t)\) an integral unit of
+constant term one.
+
+Let \(h=\lambda a_0/2\) be the original marked half-period,
+where the basis of \(\Lambda\) is
+\(\lambda a_0,\lambda(b_0+\sqrt{-d_0})/2\) with \(a_0\) odd.
+For odd \(p\), \(h\) has nonzero reduction by prime-to-\(p\)
+torsion. At \(2\) put
+\(\omega=(1+\sqrt{-d_0})/2\). Since \(d_0\equiv7\bmod8\),
+the two roots \(\omega,\bar\omega\) have images in
+\(\mathbf Z_2\), one odd and one even.
+Take \(\alpha\) to be the one with odd image at the specified
+place. The CM endomorphism on the good model has unit
+differential. Its kernel is finite \'etale. In the generic
+\(2\)-torsion it kills a subgroup of order two, since
+\(\Lambda/2\Lambda\) is free of rank one over the split
+\(\mathcal O_{K_0}/2\). This subgroup is \'etale in the special
+fiber as well, so the special fiber is ordinary.
+On the formal \(2\)-torsion \(\alpha\) is an automorphism
+of the two-point group, hence fixes it and
+\(\bar\alpha=1-\alpha\) kills it. Neither \(\omega h\) nor
+\(\bar\omega h\) is in \(\Lambda\): comparison of the
+\(\sqrt{-d_0}\) coefficients with the indicated period basis
+would give \(2y=\pm a_0\) for an integer \(y\). Thus \(h\)
+is outside the formal group at \(2\) too. Its reduction at
+\(2\) has exact order two, and no translate by odd-order
+torsion can carry it to the identity of the special fiber.
+
+Write \(\theta_0=U_h\sigma_* /(U_h\sigma_*)(0)\) with the
+normalization of \lemref{itemone-gain-rank-one-translate}.
+It is even, by its square identity and its constant term
+one. Its logarithmic derivative satisfies
+\[
+       -(\log\theta_0(z))''=\wp(z+h)+s_2.
+\]
+The integral affine equation at \(h\) shows that all jets
+of order at least three of \(\log\theta_0\) are integral:
+those of order \(n\) are \(-D^{n-2}x(h)\), where \(D=d/dz\)
+is the displayed invariant derivation. The first jet vanishes.
+For the second jet, the sigma product in
+\eqref{eq:itemone-gain-sigma-norm}, which is an identity on
+the complex curve, gives
+\[
+ \alpha(\alpha-\bar\alpha)(s_2+b_2/12)
+     =\sum_{\substack{P\in\ker\alpha\\P\ne0}}x(P)
+                              +(\alpha^2-1)b_2/12.
+\]
+For \(p\ne2,d_0\) use \(\alpha=\sqrt{-d_0}\).
+Its degree and \(\alpha(\alpha-\bar\alpha)\) are units,
+and its nonzero kernel reduces away from zero, so the
+sum on the right is integral. When \(p=3\), the host
+split bound gives \(d_0\equiv2\bmod3\), and
+\(\alpha^2-1=-d_0-1\) absorbs the denominator of \(b_2/12\).
+At \(2\) use the unit endomorphism just chosen. All its
+nonzero kernel points again reduce away from zero, and
+\(\alpha^2-1\in8\mathbf Z_2\). It follows that
+\(x(h)+s_2+b_2/12\) is integral at each \(p\ne d_0\).
+At \(p=d_0\) take
+\(\alpha=(1+\sqrt{-d_0})/2\) of degree \((1+d_0)/4\), prime
+to \(d_0\). Here \(b_2=0\), \(v_p(\alpha)=0\) and
+\(v_p(\alpha-\bar\alpha)=1/2\). This gives \(v_p(s_2)\ge-1/2\).
+
+Set \(S_p=0\) for \(p\ne d_0\) and \(S_{d_0}=s_2\).
+The preceding jet estimates, including integrality of
+\(x(h)\), show that
+\(\log\theta_0(z)+S_p z^2/2\) is integral in divided powers.
+Its exponential has the same property, by the divided-power
+product formula. Now let \(s\) be a label of order \(N\)
+prime to \(p\). Use the degree-\(N\) theta-group argument in the proof
+of \lemref{itemone-gain-rank-one-translate} on this good
+model, applied to the ratio
+\((U_s\theta_0)^N/\theta_0^N\) in the formal neighborhood of
+the identity. The complex scalar normalization of
+\(\theta_0^N\) cancels in this ratio. Since \(h\) has
+nonzero reduction, the denominator is the reading of an
+integral generating section there. The numerator's divisor
+is \(N[h-s]\). If \(p\) is odd, \(h-s\) reduces to zero
+exactly when \(h-s=0\), by prime-to-\(p\) torsion.
+For \(p=2\) it never reduces to zero. Hence the ratio is an
+integral unit times \(t^{Nj}\), where \(j=1\) in the equality
+case and \(j=0\) otherwise. The comparison scalar is a
+root of unity: the integral lift is scaled to have
+\(N\)-th power one, while the \(N\)-fold composition of
+the Weyl lift has scalar \(\chi_h(Ns)^N\).
+Extract the \(N\)-th root
+of the unit after dividing out its constant coefficient,
+since \(N\) is invertible. Thus \(U_s\theta_0/\theta_0\) has
+an integral series in \(t\). Substitution of \(t(z)\) and
+multiplication give
+\[
+              (U_s\theta_0)(z)=e^{-S_p z^2/2}V_s(z),
+       \qquad V_s\text{ integral in divided powers}.
+\]
+In particular the quadratic factor at \(d_0\) is
+the same for every translated rank-one factor.
+
+\paragraph*{The original pair in its integral directions.}
+At a level-free place the finite Weyl transform is a sum
+with integral coefficients of translates of the normalized
+theta forms for the indicated pairs of lattices. Each
+pair has the same \(p\)-completed source and target as
+the original pair. A shift of prime-to-\(p\) order for
+the original pair still has prime-to-\(p\) order: multiply
+its order by the index of the intersection in the original
+period lattice. We use the locally standard fourth-power
+frame with its unit normalization for each summand.
+
+For that frame let \(g\) be the four-copy isometry and
+\(\gamma=g^{-1}\). If \(v\) is a complex tangent direction
+such that \(\Lambda v\) lies in the pair's period lattice,
+then the four separate copies of \(v\), mapped by \(g\),
+have integral coordinates at \(p\). Indeed each copy
+carries \(\Lambda\) into the product lattice after
+completion. This holds for the embedded elements
+of the allowed half-different multiple of the integral
+Hom lattice. An integral linear combination of these
+directions therefore gives an integral linear substitution
+\(C\) on the four-copy product. The map \(\gamma C\) is
+the specified combination on each original copy. The
+normalized four-copy identity expresses the translates
+in the product as sums of tensors of \(U_s\theta_0\),
+with integral coefficients and \(s\) of order prime to
+\(p\). At \(p\ne d_0\) the rank-one calculation gives
+divided-power integral jets after this substitution.
+The coefficient in degree
+\((\mathbf m,\mathbf m,\mathbf m,\mathbf m)\), multiplied
+by the four multifactorials, is the fourth power of
+the corresponding one-copy jet. It follows that the
+one-copy jet is integral.
+
+For the off-discriminant comparison the original
+local source and target bases give integral rank-one
+matrix units in the Hom space after local scalar
+extension at the chosen embedding. The Hom module
+localizes because both lattices are projective.
+Extending the localized generators to the comparison
+valuation ring expresses each matrix unit as an integral
+linear combination. Clear the rational denominators in
+these generators away from the chosen host prime. Their
+readings stay integral after dividing by the unit
+clearing factors. To isolate the component among the
+complex embeddings,
+use the directional eigenline lattice. Its generator at
+an embedding \(\rho\) is the generator of the
+intersection of the span of the embedded half-different
+with the \(\rho\)-axis over the coefficient integers.
+Thus the vector with entry \(c_D(\rho)\) at \(\rho\)
+and zero elsewhere is an integral linear combination
+of embedded half-different elements. Take products
+with the cleared Hom directions and divide by the
+unit clearing factors. These columns have the factors
+\(c_D(\rho)\) of the original directional chart.
+The coefficient on the eigenline is multiplied by
+the original unit \(c_0(\rho)\). If the eigenline
+generator vanishes, the indicated column is zero.
+This verifies
+the off-discriminant zero bound on every actual pair,
+including \(p=2,3\).
+
+\paragraph*{The original conjugate frames at the discriminant.}
+Put \(p=d_0\) and let \(\varpi\) denote the common
+reading of \(\sqrt{-d_0}\) in the fixed CM type.
+The host extension over \(K_0\) is unramified
+at \(p\), since its other generators belong to
+the cyclotomic field of order \(Q_Sq\), prime to \(d_0\).
+Inertia is the order-two automorphism \(s_0\)
+which acts as conjugation on \(K_0\) and trivially
+on the unramified part. The two prescribed labels
+\(z,\bar z\) of a pair in the CM type are related by
+\(\rho_{\bar z}=\rho_z\circ s_0\circ c_E\), with \(c_E\)
+the host conjugation. The local ring is obtained
+from the unramified one by adjoining \(\varpi\).
+For every integral host element \(a\),
+\[
+                  \rho_{\bar z}(a)\equiv \rho_z(c_Ea)
+                                      \pmod{\varpi}.
+\]
+In particular the congruence applies to the
+half-different, which is the unit ideal at these
+places. With the fixed restriction of the CM type
+to \(K_0\), the \(\rho_z\) are all the \(K_0\)-embeddings
+of the host. The integral evaluation matrix of
+an unramified local basis has unit determinant by
+separability of the residue extension. We can choose
+half-different elements \(a_{z,k}\) and integral
+coefficients \(r_{z,k}\) with
+\[
+           \sum_k r_{z,k}\rho_y(a_{z,k})={\bf1}_{y=z}.
+\]
+Indeed the evaluated half-different spans the product
+of the local integer rings after scalar extension,
+since it is the unit ideal at every prime over \(p\).
+Equivalently the directional generators \(c_D\) have
+unit valuation here.
+
+Write \(P_z,P'_z\) for the adapted standard bases
+of the source and target. Put
+\(E_{z,a,b}=P'_z e_b e_a^{\mathsf t}P_z^{-1}\) over the host.
+Choose \(\lambda_z\) integral and a unit under \(\rho_z\)
+such that \(Y_{z,a,b}=\lambda_z E_{z,a,b}\) belongs
+to the integral Hom lattice. The basis property
+at \(\rho_z\) permits this clearing. It can be made
+for each summand with the same \(p\)-local lattices.
+For the direction \((z,a,b)\) take the combination
+of \(a_{z,k}Y_{z,a,b}\) with coefficients
+\(r_{z,k}/\rho_z(\lambda_z)\). Its evaluation is
+exactly the change to the standard basis on the
+\(z\)-component and zero on all other components.
+In the adapted chart the adjacent target and
+source basis powers of the directional generator
+have ratio \(c_D(z)\), and the original local
+normalizing factor is \(c_D(z)^{-1}\). Their
+product is one, giving this unscaled matrix unit.
+
+Extend the area-normalized Hermitian trace pairing
+on the rational directions bilinearly under the fixed
+coefficient embedding. The resulting Gram entry for
+\((z,a,b),(z',a',b')\) is
+\[
+ \frac{\rho_z\bigl(\operatorname{tr}(Y_{z,a,b}
+                                      Y_{z',a',b'}^*)\bigr)}
+      {\rho_z(\lambda_z)\rho_{z'}(\lambda_{z'})}
+      \sum_k r_{z',k}\rho_z(c_E a_{z',k}).
+\]
+Here the first evaluation identity collapsed the
+sum over the CM type. The trace is integral by
+integrality of the two Hom directions and self-duality
+of the lattices. The sum reduces to \({\bf1}_{z'=\bar z}\)
+modulo \(\varpi\). In this paired case the actual
+dual-frame identities \(P_{\bar z}^*P_z=1\) and
+\((P'_{\bar z})^*P'_z=1\) give
+\(\operatorname{tr}(E_{z,a,b} E_{\bar z,a',b'}^*)
+={\bf1}_{a=a'}{\bf1}_{b=b'}\). The remaining factor
+\(\rho_z(c_E\lambda_{\bar z})/\rho_{\bar z}(\lambda_{\bar z})\)
+is congruent to one, by the paired congruence.
+The reduction of the Gram matrix pairs each coordinate
+with its matching coordinate at the opposite label.
+
+Conjugation on the integral \(K_0\)-coefficients of
+the four-copy product directions is the identity
+modulo \(\varpi\). Thus \(C^{\mathsf t}C\), the
+transpose Gram matrix in the product of the
+rank-one Gaussians, agrees modulo \(\varpi\)
+with the Hermitian Gram calculation. For this
+congruence first use the integral original Hom
+directions, then apply the same coefficients
+on both sides, without conjugating the \(r_{z,k}\).
+The original Hermitian form is a direct sum over
+the four copies, so each copy contributes
+\(2\sum_{t,a,b}Z^+_{t,a,b}Z^-_{t,a,b}\) modulo
+\(\varpi\). Since \(S_p\varpi/2\) is integral, the
+Gaussian of the error is integral in divided
+powers. After removing the common Gaussian
+from the fourfold tensor, the independent-copy
+argument gives the actual pair series
+\[
+ \Theta(Z)=\exp\!\left(-S_p\sum_{t,a,b}
+                                 Z^+_{t,a,b}Z^-_{t,a,b}\right)V(Z)
+\]
+with \(V\) integral in divided powers. The same
+\(S_p\) and adapted frames were fixed before
+the finite sum, so this factor is common to
+all its summands.
+
+\begin{result}{Lemma}{The discriminant-place determinant bound from its Gaussian form}
+\label{itemone-gain-disc-coefficients}
+Suppose the actual chosen-frame pair series at \(p=d_0\) has
+the form
+\[
+ \Theta(X)=V(X)\exp\!\left(-S\sum_t u_t
+                 \sum_{a,b}X^+_{t,a,b}X^-_{t,a,b}\right),
+ \qquad v_p(S)\ge-\tfrac12,\quad v_p(u_t)\ge0 ,
+\]
+where \(V\) is integral in divided powers and the two signs
+index the original conjugate letters. Use the prescribed
+partitions \(\nu_t^\pm\) and mark \(t\) on the original plus
+side. Put
+\[
+ c_t=
+ \begin{cases}
+  |\nu^+_t|-\nu^+_t(0)+\nu^+_t(1)+\nu^-_t(0),&t\ \text{marked},\\
+  |\nu^+_t|,&t\ \text{unmarked}.
+ \end{cases}
+\]
+Every coefficient of every partition-minor differential on
+\(\Theta\) has normalized valuation at least
+\(-\frac12\sum_t c_t\).
+\end{result}
+
+\begin{proof}
+Let \(P(X)\) be the product of the prescribed minor
+polynomials over the polynomial ring in the frame variables.
+Under the differential pairing \(P(\partial)V(0)\),
+multiplication by \(\sum_{a,b}X^+_{t,a,b}X^-_{t,a,b}\)
+on series is adjoint to
+\(\Delta_t=\sum_{a,b}\partial_{X^+_{t,a,b}}\partial_{X^-_{t,a,b}}\)
+on polynomials. Thus the Gaussian reads as the finite
+exponential of \(-S\sum_t u_t\Delta_t\) applied to \(P\).
+The divided operator \(\Delta_t^q/q!\) preserves integral
+polynomial coefficients. Expand it by multiindices
+\(\beta\) of sum \(q\). Each one-coordinate contribution is
+\(\partial_+^{\beta}\partial_-^{\beta}/\beta!\), which has
+integral coefficients as an operator on monomials.
+
+On an unmarked plus letter \(\Delta_t^qP\) is zero for
+\(q>|\nu_t^+|\). For a marked letter pull out the
+\(\nu_t^+(0)-\nu_t^+(1)\) height-one minors. They are linear
+forms on their columns with the same first frame row.
+At most \( |\nu_t^+|-\nu_t^+(0)+\nu_t^+(1)\) of the
+plus derivatives can hit the remaining product. Each hit
+on a linear factor replaces its paired minus derivative
+by the direction of that first row on the same column.
+These derivatives commute with the other minus derivatives.
+Two such directions in one minus minor give either repeated
+differentiation in a column or two proportional columns.
+Both cases give zero. The product of minus minors can
+therefore sustain at most \(\nu_t^-(0)\) of these hits.
+This proves \(\Delta_t^qP=0\) for \(q>c_t\).
+
+The remaining terms have \(q\le c_t\) for every \(t\).
+They have scalar factors \((-Su_t)^q\) and integral
+differential evaluation on \(V\), giving the asserted
+valuation bound by the ultrametric inequality.
+\end{proof}
+
+\begin{result}{Lemma}{Partition-minor bounds for the normalized orbit series}
+\label{itemone-gain-sharp-from-normalized}
+Let \(v(p)=1\), \(p>2\), and label the letters of one even orbit by
+\(\mathbf Z/d\). In the matrix coordinates \(Z_{s,a,b}\) put
+\[
+ S_{s,a,b}(Z)=\sum_{j\ge0}(-1)^jZ_{s-2j,a,b}^{p^{2j}},
+ \qquad
+ H(Z)=\sum_{s,a,b}u_s S_{s,a,b}(Z)^p S_{s+1,a,b}(Z),
+ \qquad v(u_s)\ge0 .
+\]
+Suppose that \(\varpi^{p^2-1}=p\) and that the reading
+\(\Theta_O\) has the normalized expansion
+\begin{equation}
+ \Theta_O(\varpi Z)=\sum_{j\ge0}p^{-j}H(Z)^j U_j(Z),
+ \qquad U_j\ \text{coefficientwise integral}.
+ \label{eq:itemone-gain-normalized-power-class}
+\end{equation}
+Let \(P_I(R,Z)\) be the product of partition minors for this orbit,
+with column heights \(h_{s,c}\) and chosen increasing columns \(I_{s,c}\).
+Let \(T\) be its prescribed set of marked letters. Write \(\alpha_s\)
+for the number of height-one columns at a letter in \(T\) and zero
+elsewhere. Let \(C_s\) and \(L_s\) be the number and the sum of the
+heights of the other columns. Define
+\[
+ \begin{split}
+ D_s&=\{e:0<e<d,\ e\ {\rm odd},\ s+e\in T\},\\
+ \gamma&=p/(p^2-1),\quad
+ \operatorname{lg}_p(0)=0,\quad
+ \operatorname{lg}_p(n)=1+\lfloor\log_p n\rfloor\ (n>0),\\
+ D_{\mathrm{dig}}
+   &=\sum_{s}\bigl(N_1\operatorname{lg}_p(\alpha_s)
+                +N_0N_1\operatorname{lg}_p(L_s)\bigr)
+            +\sum_{s\in T}\operatorname{lg}_p(\alpha_s)^2,\\
+ G_{\mathrm{exc}}
+   &=\sum_{s\in T}\sum_{\substack{e>0\ {\rm odd}\\ e\notin D_s}}
+        (\alpha_s/p^e-C_{s+e})_+-D_{\mathrm{dig}},\\
+ G_{\mathrm{cap}}
+   &=\gamma\sum_{s\in T}\alpha_s
+        -\sum_{\substack{s\in T\\s\ {\rm odd}}}\sum_{e>0\ {\rm odd}}
+                 \min(\alpha_s/p^e,C_{s+e})-D_{\mathrm{dig}} .
+ \end{split}
+\]
+For every coefficient \(A=[R^\eta]P_I(R,\partial_Z)\Theta_O(0)\),
+\[
+ v(A)\ \ge\ \max\left(G_{\mathrm{exc}},
+                      G_{\mathrm{cap}}-\sum_{s\ {\rm even}}\alpha_s\right).
+\]
+If \(J=\{1,\ldots,i\}\) is a nonempty initial set of columns, then also
+\[
+ v(A)+
+ \sum_{s,c}
+ \begin{cases}
+    \min(h_{s,c},i)-|I_{s,c}\cap J|,&s\ {\rm even},\\
+    |I_{s,c}\cap J|,&s\ {\rm odd}
+ \end{cases}
+ \ \ge\ G_{\mathrm{cap}}.
+\]
+\end{result}
+
+\begin{proof}
+Use the rational function field in the frame entries \(R\) with its
+Gauss norm. Its norm on a polynomial is the maximum of the coefficient
+norms. At each \(s\in T\) extract the height-one determinants as
+linear factors. They all have the same first row \(\xi_s\) of \(R\).
+Their product is \(\prod_{s,b}(\xi_s\cdot Z_{s,\cdot,b})^{m_{s,b}}\),
+where \(\sum_b m_{s,b}=\alpha_s\).
+Let \(Q\) be the product of the remaining determinants. It has degree
+\(L_s\) in each letter \(s\), and all its coefficients are integral.
+By the chain rule the jet with the extracted factors is the pairing
+of \(Y^m Q(X)\) with the substituted series
+\(Z_{s,a,b}=X_{s,a,b}+\xi_s(a)Y_{s,b}\), where \(\xi_s=0\)
+off \(T\). The pairing of a differential monomial with a Taylor
+monomial of the same degree multiplies by the corresponding factorials.
+
+Modulo \(p\), the binomial formula applied to \(H(X+\xi Y)\) leaves
+the following terms through the degree of this pairing. The terms
+depending only on \(Y\) are scalar multiples of
+\[
+ Y_{s-2j,b}^{p^{2j+1}}Y_{s+1-2k,b}^{p^{2k}}\qquad (j,k\ge0)
+\]
+with both letter labels in \(T\). The terms linear in \(X\) that
+remain are scalar multiples, for \(t\in T\) and odd \(e\ge1\), of
+\[
+ Y_{t,b}^{p^e}\sum_a \xi_t(a)^{p^e}\,X_{t+e,a,b}.
+\]
+Indeed the first factor \(S^p\) has either only \(Y\)-variables or
+\(X\)-degree at least \(p\). In the first case the \(X\)-linear term
+from the second factor is its \(j=0\) term. Its other \(X\)-terms
+have degree at least \(p^2\). Thus the remaining series modulo
+\(p\) has \(X\)-degree at least \(p\) in each of its monomials.
+Use coefficientwise integral lifts of these terms, with a remainder
+in \(p\) times the integral series ring.
+
+In one term of the expansion of \(H^j\), let \(n_A\) count the
+pure \(Y\)-factors, let \(\beta_{t,e,b}\) count the displayed linear
+factors and put \(n_B=\sum_{t,e,b}\beta_{t,e,b}\). Write \(n_2\) for
+the number of factors of \(X\)-degree at least \(p\).
+Selecting a linear factor in the pairing differentiates \(Q\) in
+the direction \(k=(t,e,b)\) supported in column \(b\) at \(t+e\),
+with vector \((\xi_t(a)^{p^e})_a\).
+Write \(H_\beta Q\) for the coefficient of \(T^\beta\) in
+\(Q(X+\sum_k T_k\,\mathrm{dir}_k)\).
+The directional derivative equals \(\prod_k\beta_k!\,H_\beta Q\).
+The multinomial coefficient for distributing the linear factors
+among the directions converts this factor to \(n_B!\).
+All other multinomial and integral coefficients have norm at most
+one. If \(X^n\) contributes from \(H_\beta Q\), then
+\[
+ \sum_{a,b}n_{s,a,b}\le L_s,\qquad
+ |n|=L-n_B,\qquad pn_2\le |n|,\qquad L=\sum_s L_s .
+\]
+The first two follow from homogeneity of the determinants at their
+letters, and the last follows from the \(X\)-degree of the residual
+factors in the series. In particular the term is zero unless
+\(H_\beta Q\ne0\). After the denominators \(p^{-j}\) in
+\eqref{eq:itemone-gain-normalized-power-class} have been applied,
+the \(p\)-multiples in the remainder cancel their own
+denominators. The valuation of a contributing term is at least
+\[
+ v\!\left(\prod_{s,b}m_{s,b}!\right)+v(n_B!)
+    +v\!\left(\prod_{s,a,b}n_{s,a,b}!\right)
+    -n_A-n_B-n_2.
+\]
+The bound on the total \(Y\)-degree applies separately to each
+\((s,b)\). In particular, with \(i(s,e)=\sum_b\beta_{s,e,b}\), we get
+\(p^e i(s,e)\le\alpha_s\).
+Here \(n_B!\) is divisible by \(\prod_{s,e}i(s,e)!\).
+Legendre's formula bounds the factorial loss at a single number
+\(a\) by \(\operatorname{lg}_p(a)\) from \(a/(p-1)\).
+For the \(i(s,e)\) there are at most
+\(\operatorname{lg}_p(\alpha_s)\) nonzero entries, each at most
+\(\alpha_s\). These facts give the loss \(D_{\mathrm{dig}}\) above.
+The coefficient for \(\Theta_O\) loses valuation
+\((\sum_s\alpha_s+L)/(p^2-1)\) on removing the scale \(\varpi\).
+Since \(pn_2\le L\) and \(1/p\le\gamma\), the resulting
+lower bound for each term is
+\begin{equation}
+             \gamma\sum_s\alpha_s-n_A-n_B-D_{\mathrm{dig}} .
+ \label{eq:itemone-gain-normalized-factorial}
+\end{equation}
+
+Here are the cancellations used to improve this inequality.
+In a single minor, at most one direction can occupy a given
+column by multilinearity. Two selected directions with the same
+vector yield proportional columns and determinant zero.
+Thus, in \(H_\beta Q\), hits with one fixed vector at letter \(s\)
+number at most \(C_s\). More generally, hits at \(s\) in a column
+set \(J\) number at most \(\sum_{c}|I^{\mathrm{low}}_{s,c}\cap J|\),
+where the sum is over the remaining determinants. Both statements
+follow by taking coefficients in the product of translated minors
+and distributing the hits among its factors. The directions for
+a fixed \(t,e\) are identical as vectors, and land at \(t+e\).
+Consequently \(i(t,e)\le C_{t+e}\) for each surviving term.
+
+For the first bound assign a pure \(Y\)-factor to its endpoint
+with the larger exponent of \(p\). Its two endpoints have
+opposite parity. The smallest positive distance \(e\) from the
+chosen endpoint \(s\) to the other one is odd and belongs to
+\(D_s\). This follows by subtracting the displayed exponents
+\(2j+1,2k\) of \(p\) in the two \(Y\)-degrees. The larger exponent
+of \(p\) is at least that distance \(e\). If \(c(s,e)\) counts the
+assigned pure \(Y\)-factors, then \(\sum c(s,e)=n_A\) and
+\(p^e(c(s,e)+i(s,e))\le \alpha_s\). For \(e\notin D_s\) we have
+\(c(s,e)=0\) and \(i(s,e)\le \min(\alpha_s/p^e,C_{s+e})\).
+Since \(\gamma=\sum_{e>0\ {\rm odd}}p^{-e}\), substituting these
+two estimates in \eqref{eq:itemone-gain-normalized-factorial}
+gives \(G_{\mathrm{exc}}\).
+
+For the second bound, use the even \(Y\)-degree for one unit
+for each pure \(Y\)-factor and for every linear factor leaving
+an even letter. Their sum is at most
+\(\sum_{s\ {\rm even}}\alpha_s\). For the bound with \(J\),
+use one unit of even \(Y\)-degree in columns outside \(J\) and
+one of odd \(Y\)-degree in columns inside \(J\). Every pure
+\(Y\)-factor is counted on one of these two sides, since the
+column \(b\) is common to its endpoints. The even-source
+linear factors with \(b\notin J\) are counted on the first side.
+The even-source linear factors with \(b\in J\) land in odd
+remaining minors, so their count is bounded by the number of
+available columns in \(J\) in those minors by the second
+cancellation. The sum of these three budgets is at most the
+displayed penalty. At an even height-one column the penalty
+counts one exactly when \(b\notin J\), and at an odd
+height-one column it counts one exactly when \(b\in J\).
+The remaining odd determinants supply the available columns,
+and all remaining even terms in the penalty are nonnegative.
+In both cases the uncounted linear factors have odd source.
+Their total is bounded by the sum of
+\(\min(\alpha_s/p^e,C_{s+e})\) over odd \(s,e\), which gives
+\(G_{\mathrm{cap}}\).
+
+All expansions were finite through the degree of the pairing.
+The ultrametric inequality and the Gauss norm give the three
+bounds for each coefficient in \(R\).
+\end{proof}
+
+\paragraph*{The normalization in the sharp determinant estimate.}
+Write \(L=L_p\), \(J=L^{-1}\), \(K_0=\operatorname{Frac}(W)\)
+in this paragraph, and
+\[
+ M(X)=p^{-1}L(X^p),\qquad
+ A(X,Y)=\sum_{i\le j}\frac{X^{p^{2i}}Y^{p^{2j+1}}}{p^{i+j+1}} .
+\]
+Here the summation is over \(0\le i\le j\). The phase
+\(B(X,Y)\) of \lemref{itemone-gain-cm-phase} satisfies
+\begin{equation}
+ B(X,Y)\sim c A(X,Y)-\varsigma(c)A(Y,X),
+ \qquad c\in W,\quad \varsigma^2(c)=c .
+ \label{eq:itemone-gain-cm-normal-form}
+\end{equation}
+We prove this over the complete unramified ring \(W\).
+
+For a series \(Q\) of zero constant coefficient in any finite
+set of variables, put
+\(\mathfrak DQ=p^{-1}Q^\varsigma(X^p)-Q(X)\),
+where superscript \(\varsigma\) acts on coefficients. Then
+\(Q\sim0\) exactly when \(\mathfrak DQ\) is integral.
+Indeed, for \(V=\exp Q\) this condition is equivalent to
+\(V^\varsigma(X^p)/V(X)^p\in1+pW[[X]]\) by the exponential
+and logarithm series. It holds for integral \(V\) by reduction
+modulo \(p\). Conversely, suppose the quotient is of that form
+and the coefficients of \(V\) of degrees less than \(n\) are
+integral. Divide \(V\) by its integral truncation through
+degree \(n-1\), a series with constant coefficient one. The
+quotient condition persists and its degree \(n\) part is
+\(-p\) times the degree \(n\) part of the new \(V\).
+This proves integrality by induction.
+
+We also use the following substitution observation. If the
+first partial derivative of a series \(U\) is integral, replacing
+its first argument \(X\) by \(X+pZ\), in integral zero-constant
+arguments, changes it by \(p\) times an integral series.
+In the binomial expansion of the term with exponent \(m\), the
+factor on its coefficient in the \(j\)th term is
+\(m\binom{m-1}{j-1}p^j/j\), for \(j\ge1\).
+The factor \(m\) uses the derivative hypothesis, and \(p^j/j\)
+has valuation at least one. In particular \(L'\) is integral
+and the ordinary additive defect of \(M\) for the formal law
+\(F\) is integral. It is
+\[
+ \delta_F M(X,X')
+ =p^{-1}\bigl(L(F(X,X')^p)-L(F(X^p,X'^p))\bigr).
+\]
+The two arguments are congruent modulo \(p\) since \(F\) has
+integral coefficients fixed by \(\varsigma\). The latter
+assertion follows by taking the inverse of \(L\) in
+\(L(F)=L(X)+L(X')\).
+
+If a one-variable series \(f(0)=0\) has integral additive defect
+\(\delta_F f\), then
+\begin{equation}
+                 f=aM+bL+R,\qquad a\in W,\quad R\in W[[X]] .
+ \label{eq:itemone-gain-primitive}
+\end{equation}
+To prove it, first subtract \(f'(0)L\). Suppose its residual has
+integral coefficients below degree \(n>1\). Its degree-\(n\)
+coefficient times each \(\binom nk\), \(0<k<n\), is integral
+by taking that mixed term in its defect and using the linear
+term \(X+X'\) of \(F\). If \(n\) is not a power of \(p\), one such
+binomial is a unit by the base-\(p\) expansion of \(n\).
+If \(n=p^k\), the binomial for the index \(p^{k-1}\) has valuation
+one. Thus \(p\) times the residual coefficient is integral.
+At \(n=p^{2j+1}\) subtract \(p^{j+1}\) times this coefficient
+times \(M\), and at \(n=p^{2j+2}\) subtract the same multiple
+of \(L\). The coefficient at \(n\) is removed and the earlier
+coefficients change by integral amounts. The defects remain
+integral since \(\delta_F L=0\) and the increments of the
+multiple of \(M\) are integral. For each of the two cumulative
+multiples the \(j\)th increment has valuation at least \(j\).
+Completeness gives \eqref{eq:itemone-gain-primitive}.
+
+Let a two-variable series vanish on the axes and have integral
+ordinary defects in both arguments. Its coefficients are
+congruent modulo \(W\) to those of \(b_1 L(X)L(Y)\) for a
+scalar \(b_1\). To see this, apply
+\eqref{eq:itemone-gain-primitive} to each slice in either
+argument. Write the coefficient at \((m,n)\) as
+\(a_n M_m+b_n L_m\equiv a'_m M_n+b'_m L_n\), where subscripts
+on \(L,M\) denote coefficients and \(a_n,a'_m\in W\).
+For fixed \(m=p^{2j+1}\) and \(n=p^{2k}\) with \(k\) tending
+to infinity, the first reading is bounded while the second
+one is \(p^{-k}b'_m\) modulo \(W\). Hence \(b'_m=0\) at each
+such \(m\). With \(n\) fixed and \(m=p^{2j+1}\) tending to
+infinity this forces \(a_n=0\).
+For \(m=p^{2k}\), the reading at \(n=1\) gives
+\(b'_m\equiv p^{-k}b_1\). For arbitrary fixed \(n\) the term
+\(a'_m M_n\) is bounded uniformly in \(m\). Therefore
+\(p^{-k}(b_n-b_1 L_n)\) is bounded as \(k\) tends to infinity,
+and \(b_n=b_1L_n\), as claimed.
+
+Now average \(B\) over
+\((X,Y)\mapsto(\zeta X,\zeta^{-p}Y)\) for \(\zeta^{p^2-1}=1\),
+calling the result \(G\). CM adjointness gives \(G\sim B\).
+The formal law is equivariant under the scalars in this
+substitution, so both partial defects of \(G\) have integral
+exponentials. The two axes vanish and each monomial of \(G\)
+has exponents \(m\equiv pn\bmod p^2-1\).
+Put \(f(Y)=\partial_XG(0,Y)\). For the defect in the first
+argument, differentiate its exponential in the new variable
+at zero, where the defect vanishes. This shows
+\(\partial_XG(X,Y)-L'(X)f(Y)\) is integral, since
+\(\partial_2F(X,0)=1/L'(X)\).
+Differentiating the exponential of the other defect in \(X\)
+at \(X=0\) shows \(\delta_F f\) is integral. By
+\eqref{eq:itemone-gain-primitive} and the congruence on exponents,
+\(f(Y)\equiv c M(Y)\) modulo \(W[[Y]]\) for \(c\in W\).
+Indeed \(L\) has degrees congruent to \(1\) and \(M\) to \(p\)
+modulo \(p^2-1\). Interchange the two arguments to obtain \(c'\)
+with the analogous derivative property.
+
+The defect of \(\mathfrak D G\) in the first argument differs
+from \(\mathfrak D\) of the first defect of \(G\) by
+\[
+ p^{-1}\left(G^\varsigma(F(X,X')^p,Y^p)
+             -G^\varsigma(F(X^p,X'^p),Y^p)\right).
+\]
+The second expression in this difference can be compared using
+the substitution observation on
+\(G^\varsigma-\varsigma(c)L(X)M(Y)\), whose first derivative
+is integral. Since \(M(Y^p)=L(Y)-Y\), the displayed difference
+is congruent to \(\varsigma(c)\delta_F M(X,X')L(Y)\)
+modulo integral coefficients. The term \(\mathfrak D\) of the
+first defect was integral by the exponential criterion.
+The same argument in the other variable shows both ordinary
+defects of
+\[
+ \mathfrak D G-\varsigma(c)M(X)L(Y)-\varsigma(c')L(X)M(Y)
+\]
+are integral. This series vanishes on the axes. It also has
+the congruence on exponents of \(G\). The two-variable
+conclusion just proved makes it congruent to a multiple of
+\(L(X)L(Y)\), which has disjoint exponent support. It is
+therefore integral. Its coefficient at \((1,p^{2j+1})\),
+together with \(f\equiv c M\), shows
+\(p^{-j-1}(c+\varsigma(c'))\) is integral for every \(j\).
+Consequently \(c+\varsigma(c')=0\), and interchanging the
+variables gives \(c'+\varsigma(c)=0\). In particular
+\(\varsigma^2(c)=c\). The summation ranges of \(A\) give
+\[
+ A(X^p,Y^p)=p\bigl(M(X)L(Y)-A(Y,X)\bigr).
+\]
+Thus \(\mathfrak D(cA-\varsigma(c)A^{\mathsf t})=
+\varsigma(c)M(X)L(Y)-cL(X)M(Y)\), where
+\(A^{\mathsf t}(X,Y)=A(Y,X)\). Applying the exponential
+criterion to the difference proves
+\eqref{eq:itemone-gain-cm-normal-form}.
+
+Take \(\varpi^{p^2-1}=p\) in the comparison field. Then
+\(L(\varpi X)/\varpi\) is integral and is
+\(X+X^{p^2}\) modulo \(p\). Indeed the coefficient of the
+\(p^{2j}\) term has valuation
+\(\sum_{i=0}^{j-1}p^{2i}-j\), which is at least one for \(j\ge2\).
+Its inverse \(\mu\) is integral, and modulo \(p\) it is
+\(\sum_{j\ge0}(-1)^jX^{p^{2j}}\). In particular
+\(J(\varpi X)=\varpi\mu(X)\).
+The same argument applied to each letter of the orbit gives an
+integral inverse to \(\mathcal L(\varpi X)/\varpi\).
+Hence an arbitrary integral prefactor in the \(\mathcal L\)
+variables stays integral when composed with
+\(\mathcal L^{-1}(\varpi Z)\). By \lemref{itemone-gain-cm-phase}, the phase difference between
+\(b_w(\mathcal L)\) and its unaveraged trace-dual expression
+has integral exponential in the original formal parameters.
+Composing with \(\mathcal L^{-1}(\varpi Z)\) preserves this
+integrality.
+
+At \((\varpi X,\varpi Y)\) the leading term of
+\(cA-\varsigma(c)A^{\mathsf t}\) is
+\(\lambda(cXY^p-\varsigma(c)X^pY)\), where
+\(\lambda=\varpi^{p+1}/p\). Every other coefficient has
+valuation at least \(1/(p-1)\). In fact for \(j\ge1\) and
+\(0\le i\le j\) its valuation is at least
+\((p^{2i}+p^{2j+1})/(p^2-1)-(i+j+1)\). The expression
+is nondecreasing in \(i\) and in \(j\) and at \(i=0,j=1\)
+it is \(p-2+1/(p-1)\). Its exponential is therefore integral
+by \(v_p(n!)\le n/(p-1)\).
+
+For the orbit substitution use \(X=\mu(E_k(Z))\) and
+\(Y=\mu(O_k(Z))\). Modulo \(p\) in the valuation ring the trace-dual readings
+are
+\[
+ \begin{split}
+ \mu(E_k(Z))&\equiv\sum_{s\ {\rm even}}\varsigma^s(\omega_k^\vee)S_s(Z),\\
+ \mu(O_k(Z))&\equiv\sum_{s\ {\rm odd}}\varsigma^s(\omega_k)S_s(Z).
+ \end{split}
+\]
+This follows by expanding the \(p^{2j}\)th powers modulo \(p\)
+and shifting the letter from \(s-2j\) to \(s\).
+In the first term \(cXY^p\), the \(p\)th power changes the odd
+coefficient to its next even Frobenius coefficient.
+Summing over \(k\) contracts the two coefficients to the same
+even letter by trace duality. The second term contracts to
+the same odd letter in the same way. Including the matrix
+indices, the resulting leading phase is \(\lambda H\) modulo
+\(\lambda p\) times an integral series, with
+\(u_s=c\) at odd \(s\) and \(u_s=-\varsigma(c)\) at even \(s\).
+The difference has integral exponential since
+\(v(\lambda p)=1/(p-1)\). The sign in the orbit factor is negative,
+so we obtain \(\Theta_O(\varpi Z)=U_*(Z)\exp(-\lambda H(Z))\)
+with \(U_*\) integral. This is exactly
+\eqref{eq:itemone-gain-normalized-power-class}, with
+\(U_j=U_*(-\varpi^{p+1})^j/j!\), which is integral by the
+same factorial inequality. Both the phase constant and the
+integral substitutions work for every orbit representative
+and every original integral monomial prefactor.
+
+\paragraph*{The gain on the prescribed partitions.}
+Write \(j=i+1\). On an orbit of the original partition labels
+let \(T_O\) consist of the prescribed marked letters in that orbit.
+In the notation of \lemref{itemone-gain-sharp-from-normalized} one has
+\[
+ \alpha_s=
+ \begin{cases}
+  \nu_s(0)-\nu_s(1),&s\in T_O,\\0,&s\notin T_O,
+ \end{cases}
+ \qquad
+ C_s=\nu_s(0)-\alpha_s,\qquad L_s=|\nu_s|-\alpha_s .
+\]
+These are identities in the same original partition used for
+the lift. Each column of height one uses a cell of the first
+row outside its second row. Each remaining column contributes
+one to the residual capacity and its height to the residual
+degree. In the geometric model the original row lengths agree
+with its displayed weights, so the same formulas give its
+\(g_A\) and \(g_B\) from \(G_{\mathrm{exc}}\) and
+\(G_{\mathrm{cap}}\), respectively.
+
+For a nonzero even-order inert shift and the representative
+\((\mathrm{false},t_0)\), the partner of a marked letter \(s\)
+for \(p^e\) is the letter \(s+e\) in these coordinates.
+The odd \(e\) excluded in the word-free formula are exactly
+the first positive distances to other marked letters.
+Indeed the orbit map is injective on the first \(d\) steps,
+and \(e\in D_s\) precisely when \(e\) is such an odd first
+distance. The prescribed weight bounds give
+\(a_s-2c_G\le\alpha_s\) on marked letters and
+\(C_{s+e}\le W_{j,s,e}-k_j^{\rm adj}+c_G\).
+Thus each positive-part term of the word-free formula is
+bounded above by the corresponding term of \(G_{\mathrm{exc}}\).
+The family sum has only finitely many positive terms by the
+positive lower bound on its partner capacity. The local sum
+converges by the geometric majorant \(\alpha_s/p^e\).
+
+Use \(p\le X''\le a\), \(\alpha_s\le2a\),
+\(L_s\le|\nu_s|\le a^2\) and \(N_0,N_1\le N_m\). If
+\(L_p^*=\log_p(2a)\), the two digit lengths are at most \(2L_p^*\)
+and \(3L_p^*\), respectively. The same digit estimate in the
+geometric calculation uses its residual-degree bound
+\(L_s\le (2a)^2\). Consequently
+\[
+ D_{\rm dig}\le 5dN_m^2 L_p^*+4|T_O|(L_p^*)^2\le d_O
+\]
+for the loss \(d_O\) in the family comparison. This proves
+\(g_0(t_0,j)\le G_{\rm exc}\) with the original representative
+and partitions. Together with the divided-power bound it gives
+the stage gain \(g^0_{t_0,j}=[g_0(t_0,j)]_+\) on this orbit.
+For the other copy the word-free baseline is zero.
+
+For the operated orbit, the local column scaling multiplies its
+reading by \(p\) to the power in the column estimate of
+\lemref{itemone-gain-sharp-from-normalized}. Indeed a minor acquires one factor for each scaled column.
+For the first \(r\) columns at even letters the normalization
+adds \(\min(h_{s,c},r)\) and uses the inverse scaling. This gives the requisite
+\(g_B\) on the geometric entries with their original rows.
+In comparing \(g_U\) to \(g_B\), the odd-letter part of the
+latter before the digit loss is the sum of
+\((\alpha_s/p^e-C_{s+e})_+\) over positive odd \(e\).
+The even-letter part is \(\gamma\alpha_s\).
+The same weight inequalities and the digit-loss bound therefore
+give \(g_U\le g_B\). The normalized neighbor relation below pays
+the operator price and carries this bound through the original
+stage maps.
+
+\paragraph*{The marked bound at a signal place.}
+Fix \(j=i+1\), \(5\le p\le X''\), and an actual pair of lattice
+readings at a level-free signal place. Its orbits have the even
+period \(d=2\operatorname{ord}(2h_P)\). Start each orbit at a
+representative in the false copy. All marked letters lie in the
+even positions, and every odd shift changes copy. In particular
+every orbit belongs to \(BC\). We use the normalized expansion
+\eqref{eq:itemone-gain-normalized-power-class} for this pair.
+
+Write \(T\) for the marks of one such orbit, and set
+\[
+ A_s=\nu_s(0),\qquad C_s=
+ \begin{cases}\nu_s(1),&s\in T,\\
+ \nu_s(0),&s\notin T,\end{cases}
+ \qquad \Delta_s=
+ \begin{cases}|\nu_s|-A_s,&s\in T,\\
+ |\nu_s|,&s\notin T.\end{cases}
+\]
+Thus \(C_s\) counts the columns remaining after first rows are
+removed at the marks, and \(\Delta_s\) is their total size.
+Put \(D_s=(k-1)w_s\) and \(W_O=\sum_s w_s\).
+The original partitions satisfy
+\[
+ |\nu_s|\le a^2,\qquad
+ \Delta_s=D_s+E_s-2w_s{\bf1}_{s\in T},\qquad
+ 0\le E_s\le4w_s,\qquad 2\log_p(a^2)+2\le N_0-1.
+\]
+Let \(F_{\rm Orb}=F_{\rm Orb}(j,p,r)\) at the representative
+\(r\). Finite linear programming, with an edge from \(s\) to
+\(s+e\) of incidence weights \(p^e,1\) for odd \(0<e<d\),
+gives a minimizing dual radius \(\sigma\) for the weights \(D\).
+It satisfies \(0\le\sigma_s\le1\) and
+\[
+ p^e\sigma_s+\sigma_{s+e}\ge1,\qquad
+ F_{\rm Orb}=\sum_sD_s(\gamma-\sigma_s),\qquad
+ \gamma=\frac p{p^2-1}.
+\]
+The radius inequalities hold for all positive odd \(e\) by
+reduction modulo \(d\). Write \(I=\{s:\sigma_s\ge2/p\}\).
+Decreasing \(\sigma\) on \(I\) by \(1/p\) and increasing it
+off \(I\) by \(1/p^2\) preserves feasibility. An edge out of
+\(I\) still has source contribution at least one, and for an
+edge into \(I\) the increase at the source offsets the decrease
+at the target. Optimality implies \(\sum_{s\in I}w_s\le W_O/p\).
+Off \(I\) one has \(\sigma_s-\gamma\le1/p\), and on \(I\) one
+has \(\sigma_s-\gamma\le1\). Consequently
+\begin{equation}
+ \sum_s\Delta_s(\gamma-\sigma_s)
+ \ge F_{\rm Orb}-(8/p+2\gamma)W_O
+ \ge F_{\rm Orb}-11W_O/p .
+ \label{eq:itemone-gain-signal-residual}
+\end{equation}
+
+We choose row directions for estimating the same minor
+polynomials. Evaluate their indeterminate frame rows in the
+Gauss field, in which the valuation of any such polynomial is
+the minimum of its coefficient valuations. At a marked \(s\)
+keep its frame and denote the first row by \(\xi_s\). There is
+exactly one occurrence of this row per column, so its total
+degree is \(A_s\), and the other rows have total degree
+\(\Delta_s\). For an unmarked \(z\), give a separate direction
+to each label \((s,e)\) with \(s\in T\), \(e\) odd,
+\(z=s+e\), and
+\[
+  p^e\le A_s\quad(e>0),\qquad
+  p^{|e|}\le|\nu_z|\quad(e<0).
+\]
+The number of labels at \(z\) is at most
+\(2\log_p(a^2)+1<N_0\), since \(s=z-e\). Over the residue field
+these labels give the linear functionals with rows
+\((\xi_s(a)^{p^e})_{a=1}^{N_0}\), using inverse Frobenius for
+\(e<0\). For all labels replace the independent entries of
+\(\xi_s\) by \(Y_{s,a}^{p^M}\), where \(M\ge |e|\).
+This substitution preserves the Gauss valuation, since it
+acts injectively on polynomial monomials. Using as many initial coordinates
+as there are labels gives a minor of the functionals whose
+determinant has distinct monomials. Indeed each assigned column
+\(a\) and exponent \(p^{M+e}\) distinguishes the label with
+that \(s\). Thus the functionals are independent. Extend them
+to a basis of the residual dual row space, then lift the dual
+basis to an integral row basis at \(z\). These constructions
+take place in the discrete unramified Gauss field over the
+field of the coefficients \(u_s\) of \(H\), so the residual
+vanishing of a coefficient of \(H\) means divisibility by \(p\).
+We extend scalars to include the other coefficients of the
+actual series. The row change remains integral with integral
+inverse. Express the unmarked original minors in the new row
+basis by multilinearity. The coefficients of this expression
+are integral. In each resulting monomial the variable attached
+to a given label has total degree across its columns at most
+\(C_z\), because a repeated row vanishes in the determinant before its monomials are expanded.
+
+In these row coordinates each nonzero term of \(H\) modulo
+\(p\) pairs two row variables, in the same matrix column, with
+powers \(p^m,p^n\) at letters \(s,z\) satisfying \(z=s+(m-n)\pmod d\)
+and \(m-n\) odd. This follows by expanding
+\(S_{t,a,b}^pS_{t+1,a,b}\). If one is the marked first row at
+\(s\), then \(z\) is unmarked. For \(e=m-n>0\) its coefficient
+on a direction \(u\) at \(z\) is a scalar multiple of
+\((\sum_a\xi_s(a)^{p^e}u(a))^{p^n}\). The same formula
+holds for \(e<0\) by the inverse Frobenius construction. Hence the only
+possible partner direction is that assigned to \((s,e)\). Labels
+excluded by the degree condition cannot contribute to the given
+differential monomial.
+
+For each \(s\in T\) let \(e_s\) be the first positive odd
+integer with \(A_s/p^{e_s}\le C_{s+e_s}\). Give its first row
+radius \(\epsilon_s=p^{-e_s}\), taking \(\epsilon_s=0\) if
+there is no such integer. Give all other rows at least radius
+\(\sigma_z\); for the direction at \(z=s+e\) assigned to
+\((s,e)\) raise the radius to at least
+\((1-p^e\epsilon_s)_+\) when \(e>0\) and to \(p^{-|e|}\)
+when \(e<0\). Every relevant monomial of \(H\bmod p\) now has
+weighted degree at least one. This is the dual edge inequality
+for two ordinary rows. For a marked first row it follows from
+the specified partner radius after removing the smaller common
+power of \(p\). There is no term joining two marked first rows.
+
+For a differential monomial of multi-index \(\kappa\) and
+radii \(\rho\), work through degree \(\kappa\) in the normalized
+expansion. In \(p^{-q}H^q U_q\) the factors divisible by
+\(p\) pay for their own denominators. There can be at most
+\(\sum_v\kappa_v\rho_v\) other factors by the weighted-degree
+bound. Legendre's formula for \(\kappa!\), followed by removing
+the scale \(\varpi\), gives a coefficient valuation of at least
+\[
+ \gamma|\kappa|-\sum_v\kappa_v\rho_v
+               - dN_0N_1(2\log_p a+1).
+\]
+For a marked \(s\) the radius cost from its first row and its
+forward labels is bounded by
+\[
+ A_s\epsilon_s+
+ \sum_{\substack{e>0\\e\ {\rm odd}}}C_{s+e}(1-p^e\epsilon_s)_+
+ \le \sum_{\substack{e>0\\e\ {\rm odd}}}\min(A_s/p^e,C_{s+e}).
+\]
+Before \(e_s\) use the summand \(C_{s+e}\); at \(e_s\) use
+\(A_s\epsilon_s\); after \(e_s\) the radius increment is zero.
+If \(e_s\) does not exist all odd partner capacities are zero
+by periodicity. The backward labels cost at most \(\gamma W_c(s)\)
+with
+\[
+ W_c(s)=\max\bigl(\{0\}\cup
+   \{C_{s-e}: e>0\ {\rm odd},\ p^e\le|\nu_{s-e}|\}\bigr).
+\]
+As \(\sum_{e>0,\ e\ {\rm odd}}p^{-e}=\gamma\), the contribution
+of the marked first rows, with both sets of radius increments
+subtracted, is at least
+\[
+ \sum_{s\in T}\sum_{\substack{e>0\\e\ {\rm odd}}}
+     ((\nu_s(0)-\nu_s(1))/p^e-C_{s+e})_+
+   -\gamma\sum_{s\in T}W_c(s).
+\]
+Together with \eqref{eq:itemone-gain-signal-residual} and the factorial loss this proves the
+bound on every term of the original minor evaluation, hence on
+each of its Gauss coefficients.
+
+The prescribed first-row difference bounds \(a_s-2c_G\) from
+below, the original capacity is at most
+\(W_{j,s,e}-k_j^{\rm adj}+c_G\), and no odd shift joins two marks.
+The nonnegative geometric sum in the last display thus bounds
+\(g^0_{r,j}=[g_0(r,j)]_+\), including its nonnegative digit loss.
+Also \(W_c(s)\le b+\eta+1+3\mathrm{Sc}\). The weight loss fits
+\(c_{\rm inert}W_O/p\) since \(c_{\rm inert}\ge12\). Use
+\(p\le a\) and \(N_0,N_1\le N_m\) for the digit bound
+\[
+ dN_0N_1(2\log_p a+1)
+ \le dN_0N_1\bigl(\log_p(4dN_ma)+1\bigr)
+       +5dN_m^2\log_p(2a).
+\]
+The coefficient of the displayed \(5dN_m^2\) term is
+the prescribed digit constant \(5\), and the added
+allowance for the marked letters is nonnegative. We obtain, on each signal
+orbit, the bound \(g^0_{r,j}+F_{\rm Orb}(j,p,r)-\operatorname{errF}(j,p,r)\),
+where \(\operatorname{errF}\) is the orbit's share of
+\(\mathrm{loss}_{\rm inert}\) with the displayed digit allowance.
+Summing over the actual representatives gives the sum of
+their \(g^0_{r,j}\), plus \(F_{\rm inert}-\mathrm{loss}_{\rm inert}\).
+Indeed every orbit has \(d\) distinct letters and its \(F_{\rm Orb}\)
+is invariant under changing the representative. The
+\(A\)-contribution and the odd inert extra term of
+\(\mathrm{loss}_{\rm inert}\) are zero at a signal place. This is
+the coefficient bound on the original pair; the all-chart
+lattice test above subtracts the source stabilizer loss once.
+
+\paragraph*{Odd inert orbits.}
+Fix a level-free inert place \(w\) over \(p\ge5\) whose shift has
+odd order \(h\). Write \(F\) for the successor on its letters in
+this paragraph. The same matrices \(h_{z,a,b,i},g_{z,a,b,i}\) of
+the actual standard frames satisfy the duality and Frobenius
+identities above, now with \(F^h=1\). To construct the required
+diagonal frame take the unramified extension of degree \(2h\)
+and its quadratic subfield. Its relative trace form
+\((x,y)\mapsto\operatorname{Tr}(x\varsigma^h(y))\) is a
+unimodular Hermitian form on their integers, since \(h\) is odd.
+It has an integral orthonormal basis \(\omega_k\).
+Indeed the reduction of a unimodular Hermitian form is
+nondegenerate and has a vector of nonzero norm, by polarization.
+Lift the vector, divide its norm by an unramified quadratic
+unit norm, and proceed in the perpendicular summand. The norm
+map on units is onto by the residue-field norm and Hensel lifting.
+The ordinary trace dual basis is then
+\(\omega_k^\vee=\varsigma^h(\omega_k)\).
+
+For each orbit representative \(r\) and matrix index pair \(a,b\)
+set
+\[
+ \gamma_{r,k,a,b,i}
+   =\sum_{\substack{s\bmod 2h\\s\ {\rm even}}}
+      \varsigma^s(\omega_k)g_{F^sr,a,b,i},\qquad
+ E_{r,k,a,b}(Z)
+   =\sum_{\substack{s\bmod 2h\\s\ {\rm even}}}
+      \varsigma^s(\omega_k^\vee)Z_{F^sr,a,b}.
+\]
+The letters at even positions give the original orbit exactly
+once. The \(\gamma\) are integral and fixed by \(\varsigma^2\).
+In \(\varsigma(\gamma)\), use
+\(\varsigma g_{F^sr}=h_{F^{s+1}r}\) and reindex an odd position
+as \(s+h\) for \(s\) even. The \(g,h\) duality and the trace
+pairing give
+\(\sum_i\varsigma(\gamma_{r,k,a,b,i})\gamma_{r',k',a',b',i}
+=\delta_{rr'}\delta_{kk'}\delta_{aa'}\delta_{bb'}\).
+The trace-dual inverse also reads the original coordinate
+\(\sum g_{z,a,b,i}Z_{z,a,b}\) as
+\(\sum_{r,k,a,b}\gamma_{r,k,a,b,i}E_{r,k,a,b}(Z)\).
+These identities continue to hold on the original adapted pair
+at the final representative system.
+
+Use \(\mathcal L_z=\sum_{q\ge0}p^{-q}X_{F^{-2q}z}^{p^{2q}}\)
+with the matrix indices held fixed. Each
+\(J(E_{r,k,a,b}(\mathcal L))\) is integral by the functional
+equation used in \lemref{itemone-gain-cm-phase}.
+In the doubled orbit the odd reading
+\(\sum_{s\ {\rm odd}}\varsigma^s(\omega_k)Z_{F^sr,a,b}\)
+equals the even reading \(E_{r,k,a,b}\), since \(s+h\) is
+even and \(\varsigma^h(\omega_k^\vee)=\omega_k\).
+Make the integral orthonormal substitution \(\gamma\) in the
+phase-corrected actual pair series. By biadditivity,
+adjointness and \(2\phi(X)\sim B(X,X)\), its phase becomes
+\(\frac12\sum B(J(E_{r,k,a,b}(\mathcal L)),J(E_{r,k,a,b}(\mathcal L)))\).
+Thus averaging on the doubled orbit as in
+\lemref{itemone-gain-cm-phase} gives
+\[
+ \Theta(\epsilon_w\mathcal L(X))
+   =U(X)\exp\!\left(-\tfrac12\sum_{r,a,b}
+        b_w((\mathcal L_{F^sr,a,b}(X))_{s\bmod 2h})\right),
+ \qquad U(X)\ \text{coefficientwise integral}.
+\]
+The averaging takes place before identifying the letters \(s\)
+and \(s+h\). The identification is an integral substitution,
+and preserves the integral exponential that was absorbed in \(U\).
+Here \(\epsilon_w\) is the same differential scale fixed by \(w\).
+
+For a nonzero shift, \(h\ge3\). Let \(\sigma_z\ge0\) on the
+original letters satisfy
+\[
+             p^e\sigma_z+\sigma_{F^ez}\ge 1
+             \qquad(e>0\text{ odd}).
+\]
+The normalization \eqref{eq:itemone-gain-cm-normal-form} and its
+ramified rescaling apply also to the folded product above.
+The factor \(1/2\) multiplies the normal phase coefficient
+before the exponential and is integral. After scaling by
+\(\varpi\) and unfolding the inverse letter logarithms, the
+result consequently has the normalized power expansion
+\eqref{eq:itemone-gain-normalized-power-class} on the folded
+letters, with the sum of the orbit phases as its generator.
+The terms of \(H\) involving cross terms of \(S_s^p\) are
+multiples of \(p\) times an integral series and may be absorbed
+into the integral prefactors by the binomial expansion.
+Every remaining phase monomial is
+\(Z_{F^{-2i}z}^{p^{2i+1}}Z_{F^{1-2j}z}^{p^{2j}}\)
+with the same matrix indices. If \(e=|2i+1-2j|\), the
+larger exponent starts at the letter whose \(e\)-th successor
+is the other letter. Its weighted degree for \((\sigma_z)_z\)
+is therefore at least \(\min(p^{2i+1},p^{2j})\), hence at
+least one. This persists when the two letters coincide.
+The weighted degree offsets each \(p^{-1}\) in the normalized
+expansion. Removing \(\varpi\), of valuation \(1/(p^2-1)\), and
+applying Legendre's formula gives
+\[
+ v\left(\Bigl(\prod_{z,a,b}\kappa_{z,a,b}!\Bigr)
+                  [Z^\kappa]\Theta\right)
+ \ \ge\ \sum_{z,a,b}\kappa_{z,a,b}(\gamma-\sigma_z)
+            - fN_iN_{i+1}(2\log_p a+1),
+ \qquad \gamma=\frac p{p^2-1}.
+\]
+Here the original partition differential has
+\(\sum_{a,b}\kappa_{z,a,b}=|\nu_z|\le a^2\), by
+the degree of the minors at each letter. The same inequality
+holds for each partition-minor coefficient by the ultrametric
+inequality.
+
+For an orbit in \(BC\), put \(D_z=(k-1)w_z\) and minimize
+\(\sum_z D_z\sigma_z^0\) subject to the finitely many radius
+inequalities with \(e<h\) odd. The finite linear-programming
+dual of this problem uses the flow on those directed edges,
+with incidence coefficients \(p^e\) at the source and \(1\)
+at the target. Its optimum is
+\(\gamma\sum_zD_z-F_{\rm Orb}(j,p,r)\), where \(r\) is the
+representative. Truncating the radii at one preserves
+feasibility, so choose \(0\le\sigma_z^0\le1\). For the set
+\(A=\{z:\sigma_z^0\ge2/p\}\), decrease \(\sigma_z^0\) by
+\(1/p\) on \(A\) and increase it by \(1/p^2\) off \(A\).
+Every inequality with source in \(A\) still has source
+contribution at least one. For an edge entering \(A\) from
+outside, the increase at its source offsets the decrease at
+its target. Optimality gives
+\(\sum_{z\in A}D_z\le p^{-1}\sum_z D_z\).
+Now take \(\sigma_z=\max(\sigma_z^0,p^{-3})\), which also
+meets all inequalities with \(e\ge h\) odd. The change costs
+at most \(p^{-3}\sum_zD_z\). Since
+\(D_z\le|\nu_z|\le D_z+4w_z\), the further loss from
+replacing \(D_z\) by \(|\nu_z|\) is at most
+\(4p^{-1}\sum_z w_z+4\sum_{z\in A}w_z
+ \le 8p^{-1}\sum_z w_z\).
+Here \(\gamma-\sigma_z\ge-1/p\) off \(A\) and at least \(-1\)
+on \(A\). On the other orbits use the feasible constant
+radius \(1/(p+1)\), which gives a nonnegative contribution.
+
+Sum over the actual representatives. The \(F_{\rm Orb}\) value
+is constant along each orbit, so its sum over representatives of
+\(BC\) equals \(h^{-1}\sum_{z\in BC}F_{\rm Orb}(j,p,z)\).
+For \(p\le X''\le a\), the digit loss is at most
+\(3fN_m^2\log_p a\). This gives \(B_{\rm Cs}\) below for all
+original pairs and all prescribed minors.
+
+When the inert shift is zero, the odd-orbit argument has
+\(h=1\) and each original orbit is one letter. The doubled
+series has the same phase formula with both arguments read at
+that letter. The feasible constant \(\sigma_z=1/(p+1)\)
+then gives \(\gamma-\sigma_z=1/(p^2-1)\).
+The same calculation yields the coefficient bound with exponent
+\[
+ \frac{\sum_z|\nu_z|}{p^2-1}
+        - fN_iN_{i+1}(2\log_p a+1).
+\]
+This uses the single-letter product form instead of a
+nonzero-shift gain or a neighbor operation.
+
+For \(5\le p\le X''\) and nonzero odd order \(h\),
+the resulting bound is
+\[
+ B_{\rm Cs}
+ =\frac1h\sum_{z\in BC}F_{\rm Orb}(j,p,z)
+ -(k-1)\frac{\sum_{z\in BC}w_z}{p^3}
+ -8\frac{\sum_{z\in BC}w_z}{p}
+ -3fN_m^2\log_p a .
+\]
+
+\paragraph*{The nonoperated estimates on the same word.}
+For the nonzero odd inert shift the family loss at this stage
+contains the nonnegative positive part of the \(A\)-orbit
+average. The remaining terms include
+\[
+    (k-1)\sum_{z\in BC}w_z/p^3
+   +c_{\rm inert}\sum_{z\in BC}w_z/p
+   +c_{\rm inert}fN_m^2\log_p a .
+\]
+Thus \(c_{\rm inert}\ge12\) gives
+\(F_{\rm inert}-\mathrm{loss}_{\rm inert}\le B_{\rm Cs}\)
+with the original mean over the \(h\) letters per orbit.
+There are no marked letters on those \(BC\) orbits.
+For the zero inert shift the partition shape gives
+\(|\nu_z|\ge(k-1)w_z\) also at a marked letter, by adding its
+first row of size at least \(2w_z\) to the lower bound
+\((k-3)w_z\) on its remaining size. Hence the single-letter
+bound is at least the zero-shift contribution
+\(F_{\rm inert}-\mathrm{loss}_{\rm zero}\). Indeed the digit
+error is at most \(3fN_m^2\log_p a\), which its coefficient
+\(\mathrm{dig}\ge3\) covers, with a nonnegative additional
+weight allowance.
+
+For an even inert \(BC\) orbit there are again no marked
+letters. The normalized expansion and the radius estimate
+apply on its distinct letters without folding or the factor
+\(1/2\). Since its period is even, every positive odd \(e\)
+has an odd positive residue modulo the period. The finitely
+many dual inequalities thus imply all the radius inequalities
+with no change in the radii. The \(8\sum w_z/p\) comparison
+and the factorial error give the \(BC\) estimate with the
+stated even-orbit loss. This applies to the nonzero shift
+cutoff \(5\le p\le X''\); the zero bound on the same actual
+pair remains available after that cutoff.
+
+For each of these local assertions pass from the coefficient
+valuation \(B_{uwj}\) to the actual twist lattice by the
+all-chart calculation above. Subtract the stage stabilizer
+loss once, and use zero stabilizer loss at the initial stage.
+The same stage map acts on the original integral lattice at
+every level of the chosen tuple. Composition on the original ramified
+subspace therefore uses the sum of the stage exponents.
+At the odd and zero inert places there is no Hecke operation,
+and the initial comparison loss \(\tau_w\) is zero.
+
+\paragraph*{Return to the original local charges.}
+At \(p=d_0\) use the paired coefficient estimate with
+\(u_t=1\). The discriminant loss at stage \(j\) is its
+forced term \(F_{jw}\) plus half the maximum, over
+the original words, of the sum of the \(c_t\).
+Thus on the actual word the lower bound
+\(-\sum_t c_t/2\) is at least the forced term
+minus that loss. Off the discriminant the zero
+bound applies on the indicated integral chart. At
+a non-operated place outside the positive-shift
+cutoff the forced orbit term is zero. At a nonzero
+even inert shift within the cutoff let \(S_A\)
+be the sum of \(F_{\rm Orb}\) over the original
+representatives on the direct side. The
+unmarked \(BC\) bounds add to the direct bounds
+on disjoint variables. The loss contains
+\([S_A]_+\), so removing this amount from the
+full forced sum uses only the proved \(BC\)
+correction, with \([S_A]_+-S_A\ge0\).
+For all these comparisons, add the separate
+stabilizer loss once in each stage past the first,
+and round in the normalized original valuation
+\(v_w(p)=e_w\).
+
+
+\subsection{Odd Frobenius powers pay the cost of one orbit}\label{odd-frobenius-powers-pay-the-cost-of-one-orbit}
+
+Let \(T_O\) be the vertex labels on orbit \(O\), with \(N=|T_O|\). With \(j\) fixed, write \(W_{se}=W_{j,s,e}\ge1\). Write \(c=c_G\), \(k_j=k_j^{\mathrm{adj}}\), \(\alpha_s=a_s-2c\) and \(C_{se}=W_{se}-k_j+c\). The window and scale give \(2c\le a_s\le2a\) and \(0\le k_j\le c\). Set
+
+\[
+A_s=V_{js}(p),\quad
+ M_s=\sum_{e\text{ odd}}\min(a_s/p^e,W_{se}),\quad
+ \gamma=\frac{p}{p^2-1}.
+\]
+
+All \(e\) are positive integers. Only \(e<\log_p(2a)\) can contribute to \(A_s\), and \(M_s\) converges absolutely. The termwise identity \(u=(u-W)_++\min(u,W)\) gives \(A_s+M_s=\gamma a_s\).
+
+An orbit at a candidate inert prime is admissible if it satisfies the required regularity and bounds on the exceptional proportions. At an inert prime the partner of \(s\) for \(p^e\) is \(s+e h_p\). Taking the specified representative as origin, let \(V_O\) consist of the even-coordinate vertices. For a candidate, the orbit length \(n=\operatorname{ord}(h_p)\ge x^{\varepsilon/4}\) is even. Otherwise the image of \(h_p\) in the frame's \(2\)-group quotient would vanish and its order would divide the kernel exponent \(o\le x^{\varepsilon/100}\), a contradiction.
+
+For an admissible orbit one has
+
+\[
+g^U_{jO}+d_O
+ =\gamma\sum_{T_O}\alpha_s-
+       \sum_{s\in T_O\setminus V_O}\sum_{e\text{ odd}}
+                           \min(\alpha_s/p^e,C_{se}),
+\]
+where \(d_O\) is the orbit determinant error \(\mathrm{dl}\). For \(s\notin V_O\) the vertex share on the right is \(\sum_e(\alpha_s/p^e-C_{se})_+\). Each formerly positive term loses at most \(2c/p^e+c\le3c\), and the other current terms are nonnegative. For \(s\in V_O\) the share is exactly \(A_s+M_s-2\gamma c\). Candidate primes \(p<X'\) satisfy \(\log_p(2a)\ge1\). Summation gives
+
+\begin{equation}
+g^U_{jO}+d_O\ge
+   \sum_{s\in T_O}A_s+\sum_{s\in V_O}M_s
+              -3Nc\log_p(2a).\label{eq-K-2}
+\end{equation}
+
+For \(y\in T_O\setminus V_O\), look backward along the orbit to the nearest vertex in \(V_O\). Write \(d(y)\) for its positive distance, setting \(d(y)=0\) and assigning zero contribution if none exists. If \(d(y)>0\), put \(z=y-d(y)\). Then \(d(y)\) is odd and \(y\mapsto(z,d(y))\) is injective since \(y=z+d(y)\pmod n\). Let \(W_y\) be the negative weight at \(y\) at stage \(j\). Consequently
+
+\[
+\sum_{y:\,d(y)>0}\min(W_y,a_z/p^{d(y)})\le\sum_{z\in V_O}M_z .
+\]
+
+At a vertex \(W_y=b_y+\mathrm{off}_y\) with \(0\le\mathrm{off}_y\le b'/x+\eta\). Define
+
+\[
+P_0=\sum_{y\notin V_O,\,y\in T_O}(W_y-k_j-b_y),\qquad
+ R_0=\sum_{y:\,d(y)>0}\min(b_y,a_z/p^{d(y)}).
+\]
+
+Since \(b_y\le W_y\) we have
+
+\begin{equation}
+P_0+R_0\le\sum_{z\in V_O}M_z+N(b'/x+\eta).\label{eq-K-3}
+\end{equation}
+
+This injection shows why the second sum in \eqref{eq-K-2} covers the large terms in \eqref{eq-K-3}, even when distinct \(y\) share a predecessor \(z\).
+
+\subsection{A uniform error for small and intermediate primes}\label{a-uniform-error-for-small-and-intermediate-primes}
+
+Write \(L_x=\log x\), \(\delta_1=x^{-\varepsilon/8}\), \(H=C_{31}L_x/\delta_1\), \(w'=w''(n_{\rm glob})\) and \(U=w'+\eta+c+N_m\). Good-orbit density gives \(N\ge1\), \(n\delta_1\le NC_{31}L_x\) and \(n\le NH\). Set
+
+\[
+P=\mathrm{Pr}_{jO},\quad Z=\lceil t_O\rceil+D_p+1,\quad
+ S_1=\Lambda a/(pk)+a p^{-L_1(p)},\quad
+ S_2=\Lambda a/(pk)+a/p^2.
+\]
+
+Here \(\Lambda=C_{\rm loss}N_1^2\log a\) is the local orbit scale and \(D_p\) is already rounded. We prove
+
+\begin{equation}
+\sum_{s\in T_O}(A_s-\ell_p)\le g^U_{jO}+d_O-P-Z,
+ \qquad \ell_p=\ell(K,L,C,b_o,p).\label{eq-K-4}
+\end{equation}
+
+For \(p<p_0\) write \(r=r_G\), \(c_0=2b'+2c\), \(Q=Q_p\) and \(E_2=K_{DII}(N_1^3+r^5+k^2)\log_p a\). The local cost bounds are
+
+\[
+\begin{aligned}
+ P&\le3r(Nb'+nU),\\
+ t_O&=K_{tII}rN(S_1+c_0+kQ)+2rnc,\\
+ D_p&\le40n\delta_1 E_2+2rnc+40rn\delta_1c_0+1 .
+ \end{aligned}
+\]
+
+The family scale ensures \(HU\le b'\), \(c_0\le3b'\) and \(kQ,E_2\le b'\), whence \(nU,nc\le Nb'\). After subtracting \(K_{tII}rNS_1\), the first term of \(t_O\) is at most \(4K_{tII}rNb'\). The two terms in \(D_p\) involving \(n\delta_1\) sum to at most \(160C_{31}Nr b'L_x\). The term \(P\) is at most \(6rNb'\). The two \(2rnc\) terms and three rounding or constant costs total at most \(7Nr b'L_x\), using \(r,b',L_x\ge1\). Taking \(C\ge K_{tII}r\) and \(C\ge6+4K_{tII}+160C_{31}+7\) gives
+
+\[
+P+Z\le N(Crb'L_x+CL_xS_1).
+\]
+
+Here \(\ell_p=C(c+\eta)\log_p(2a)+Crb'L_x+CL_xS_1\). Take \(C\ge3\) and use \eqref{eq-K-2} with \(M_s\ge0\) to obtain \eqref{eq-K-4}.
+
+For \(p_0\le p<X'\) put
+
+\[
+E_1=K_{DI}x^{26}(N_1^5+k^3)\log_p a,\quad N_+=40n\delta_1,
+ \quad D_p=\lceil N_+E_1\rceil .
+\]
+
+Let \(c_6=8(D_p+1)+K_{t2}N_+k\log_p a+4N_+c+2nc\) and \(B=Qc_6+kQ+k\log_p a+c\). The exact cost is
+
+\[
+P=P_0+K_{P1}nU,\qquad
+ t_O=R_0+K_{t1}NN_1 S_2+K_{t2}NB+2nc.
+\]
+
+Use the family bounds \(K_{t1}N_1\le CL_x\) and \(K_{P1}C_{31}\le C\) together with
+
+\begin{equation}
+K_{P1}H(\eta+c+N_m)+K_{t2}B+2Hc+40C_{31}L_xE_1+3\le b_o. \label{eq-K-5}
+\end{equation}
+
+Use \(n\le NH\) to absorb \(n(\eta+c+N_m)\) and \(nc\), and \(n\delta_1\le NC_{31}L_x\) to absorb \(D_p\). Adding \eqref{eq-K-3} gives
+
+\[
+P+Z\le \sum_{z\in V_O}M_z+
+ N(b'/x+\eta+Cw'L_x/\delta_1+b_o+CL_xS_2).
+\]
+
+Here \(\ell_p=C(c+\eta)\log_p(2a)+b'/x+\eta+Cw'L_x/\delta_1+b_o+CL_xS_2\). Equation \eqref{eq-K-2} gives \eqref{eq-K-4}.
+
+To show the constants in \eqref{eq-K-5} work for all \(p,n,j\), set
+
+\[
+Y=\exp(x^{23\varepsilon/48}),\qquad b_o=b^{x^{-\varepsilon/2}}=\exp(x^{\varepsilon/2}).
+\]
+
+The scale gives \(n_{\rm glob}\le x^3,k\le x^6\), \(N_1=O_\varepsilon(\log x)\), \(r\) depending only on \(\varepsilon\), and \(\log_p a\le2\log a\). The logarithms of \(\eta,\Delta\) are \(O(x^{\varepsilon/4})\). The quantities \(c,N_m\) and the basic factors above apart from \(D_p,c_6,B,E_1\), including \(Q\), are all \(\le Y\) uniformly. For \(Q\) use the family's \(\log Q_p\le x^{11\varepsilon/24+\varepsilon/48}\) for \(p<X'\), with \(\log Q_p\le x^{\varepsilon/8+\varepsilon/48}\) at small primes. Choose these thresholds before \(p,n,j\). The window also gives \(U\le4b'/x\), and \(4C_{31}\log x\,x^{\varepsilon/8}\le x\) implies \(HU\le b'\).
+
+In the left side of \eqref{eq-K-5} insert \(D_p\le N_+E_1+1\) and replace all nonnegative basic factors by \(Y\). This gives
+
+\[
+8Y^{12}+40Y^{11}+8Y^{10}+40Y^9+Y^6+6Y^4+5Y^3+19Y^2+3\le Y^{13}\quad(Y\ge130).
+\]
+
+Likewise \(E_2\le Y^5+Y^7+Y^4\le Y^8\) and \(kQ\le Y^2\). Since \(23/48<1/2\), eventually \(Y^{13}\le b_o\). Since \(b'=x\exp(x^\varepsilon-x^{\varepsilon/3})\), eventually \(Y^8\le b'\). Thus \eqref{eq-K-5} and the small-prime bounds hold above one family threshold. The density startup conditions \(L_2<\lceil1/\delta_1\rceil\) and \(3G_p\le x^{\varepsilon/4}\) follow from \(L_2=O(\log x)\) and \(G_p=O_\varepsilon(x^{\varepsilon/8}\log x)\) respectively. Once the family density constant \(C_{31}\) is chosen, all lower bounds on \(C\) depend only on it and \(K,\varepsilon\).
+
+\subsection{Returning from orbits to the actual family estimate}\label{returning-from-orbits-to-the-actual-family-estimate}
+
+Let \(B_*\) be the selected orbits. If \(B_*\ne\varnothing\), then \(T_w\) is the disjoint union of \(T_O\) over \(O\in B_*\). By the previous definitions \(G_j\ge\sum_{O\in B_*}(g^U_{jO}-\mathrm{Pr}_{jO})\) and \(\tau_p=\mathrm{ep}(p)+m\sum_{O\in B_*}Z_O\). Sum \eqref{eq-K-4} first over orbits, then over \(j\). It remains to verify
+
+\[
+m\sum_{O\in B_*}d_O+\mathrm{ep}(p)\le m\,F_p.
+\]
+
+Each \(d_O\) equals \(K_{d1} n_pN_m^2\log_p(2a)+K_{d2}|T_O|\log_p^2(2a)\). The total orbit count times \(n_p\) is at most \(f\) and the total of \(|T_O|\) over all orbits is \(|T|\le f\). The initial lattice bound is \(\mathrm{ep}(p)\le C_e f k^2\log_p a\). Since \(k\le N_m\) and \(\log_p(2a)\le2\log_p a\), take \(C\ge\max(2K_{d1}+C_e,4K_{d2})\) to get
+
+\[
+\sum_Od_O+\mathrm{ep}(p)\le F_p
+   =Cf(N_m^2\log_p a+\log_p^2 a).
+\]
+
+The desired inequality follows from \(m\ge1\) and \(d_O,\mathrm{ep}(p)\ge0\). The initial-lattice error occurs exactly once in \(\tau_p\).
+
+If \(B_*=\varnothing\) then \(\tau_p=0\). For inert \(p<X'\), \(T_w\) is empty. At a signal prime or \(p\ge X'\), \(T_w=T\) and the odd terms omitted in the direct contribution \(g^0\) vanish in \(A_s\). At a signal prime their partners lie in the other index copy and cannot first reach another vertex of the same copy. If \(p\ge X'\), an omitted term reaching another vertex \(s'\) satisfies \(a_s/p^e\le b'+b'/x\le W_{se}\) by \(a_s\le a(1+1/(kx^{13}))\) and \(a/X'=b'\). For the remaining terms use the termwise comparison for \(s\notin V_O\) in \eqref{eq-K-2} to obtain \(g^0_{jO}+d_O\ge\sum_{s\in T_O}(A_s-3c\log_p(2a))\), allowing zero positive terms. In the exceptional inert branch \(h_p=0,p\ge X'\) all partners equal the starting vertex, giving \(A_s=0\) by the same bound. Its \(G_j\) is also zero. In all these branches \(\ell_p\ge3c\log_p(2a)\) gives the lower bound. For the upper bound use \(\mathrm{Pr},d_O,C_{se}\ge0\). Either orbit gain and zero are at most \(\gamma\sum_{T_O}\alpha_s\), with \(p\gamma\le4/3\) and \(\alpha_s\le2a\).
+
+Specialize to the prescribed weights \(a_s=a_T(s),b_s=b_T(s)\). Since the actual partner weights are the weights used in the orbit calculation, the odd terms in the class sum agree term by term with \(A_s\) and both vanish beyond the finite cutoff. The actual \(G_{jw},\tau_w,T_w\) are the same quantities under joint parameter identification. Put \(C'=4|C|+1\). The error definitions give \(\ell_p^{\mathrm{tot}}(C')\ge\ell_p(C)\) and \(F_p^{\mathrm{tot}}(C')\ge F_p(C)\), proving \eqref{eq-K-1}. Choose \(x_0\) as the maximum of these finitely many thresholds and the family-input thresholds. It works for all \(x\ge x_0\), all family members on that scale, all applicable \(p\le X''\) and every \(j\). The net lower bound in \eqref{eq-K-1} can be negative for individual orbits.

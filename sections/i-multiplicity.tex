@@ -1,0 +1,227 @@
+\section{Marked multiplicities and a nonzero ramified period}
+
+\label{appendix-i.-multiplicity-and-ramified-survival-on-the-marked-row}
+
+\label{measured}
+
+\label{app-i}
+
+The two marking primes define a single measured level. The dimension counts below give the discarded mass on that level and a strict margin for the surviving column at each word. Both are used in \secref{sec-5}.
+
+\begin{result}{Proposition}{Measured multiplicities and wordwise nonvanishing}
+\label{discarded-fraction}
+
+Use the family of period lattices and the grid obtained by the two level constructions of \secref{app-d}. Let its dependence parameter be \(\max(CF_0,CF_1)\), with the origin extension, empty additional series extension and the geometry of the fitted functional. Assume the unitary-group and local theta inputs, agreement of matched theta integrals, and the linked norm estimates of \secref{sec-5}. On the class with the level-size bound there exists \(\varepsilon_0>0\) such that, for every \(0<\varepsilon\le\varepsilon_0\), a largeness requirement works for every qualifying \((\mathcal F,C_H)\). On each such family take one cutoff before all \(x\), \(i\in I_x\) and words \(u\). Write \(D=D_{x,i}\), \(r=k+m-1\), \(f=[F:\mathbf Q]\), \(G=g_0g_1\), \(z=\varepsilon/J\). On the full measured multiplicity space at \(K(G)\) let \(D^\star\) be the identity main term, \(D_{\rm all}\) its full multiplicity and \(D_{\rm rows}\) the retained dimension. For \(a=0,1\), every cylinder \(S\) of labels at \(g_a\) has dimension \(d_a(S)\) satisfying \[
+ |d_a(S)-D^\star p_a(S)|\le\eta D^\star p_a(S),\qquad
+ \eta=e^{-rf\log r/16},\qquad
+ 0\le1-D_{\rm rows}/D_{\rm all}\le e^{-x^{z/7}} .
+\] Here \(D^\star,D_{\rm all}>0\). For every word on this row, some vector in its ramified column space has nonzero image under \(P_u\). The proof uses the actual tests and common cutoff as follows.
+
+\emph{The measured space.} At the selected weighted point take the saturation and the row isometry of \hyperref[marked-projectors]{the marked projectors}. Evaluation at the unit lowest tensor and translation by the level isomorphism identify the full multiplicity space with the measured rows; the normalized retained-row map is onto the conjugate good subspace. At each mark the chosen places and their conjugates exhaust the places above \(g_a\). Thus \(K/K(G)\) is the product of \(f\) copies of \(\mathrm{GL}_r(\mathbf F_{g_a})\) per mark. Inflate the product \(e\) of the actual local character idempotents through this quotient with factor \(\mu_f(K(G))^{-1}\). This turns finite multiplication into convolution with the original Haar measure. To obtain \(e_{a,S}\), multiply \(e\) by the central series projector for \(S\) at mark \(a\); the character idempotent at \(1-a\) is still present. Its support there reduces to unipotents. Conjugation by the split-frame change preserves the paired identity coefficients, as does diagonal rescaling of the nontrivial additive character. Consequently, with the real formal degrees and finite Haar measures used in \secref{sec-5}, the identity contribution of \(e_{a,S}\) is \[
+ M_{a,S}=V\Bigl(\prod_{v\mid\infty}d_v\Bigr)\Re e_{a,S}(1)
+ =D^\star\sum_{t\in S}\prod_{v\mid g_a\ {\rm selected}}
+       \frac{\Re(e_J Z_{t_v})(1)}{\Re e_J(1)}=D^\star p_a(S).
+\] Here \(e_J\) uses the actual \((g_a,r,k,m/2-1)\) and \(Z_{t_v}\) is its central Green series idempotent. The unrestricted cylinder has share one. The two inertia-label identifications act at the same level vector. Orthogonality of the joint central projectors and surjectivity onto the good subspace identify the retained indices, with multiplicities, with precisely the jointly good full indices.
+
+\emph{Rank and gaps.} Put \(L=x^\varepsilon=\log b\), \(C_g=C_{YL}+1\) and
+\(C=8\cdot10^{14}(2C_g+4)\). Take the count rank threshold
+\(8+n_{\rm near}+n_{\rm far}+n_{\rm rare}+n_{\rm deep}+\lceil e^{15}\rceil\),
+and the three exponents \(c_b=c_3=c_{\rm Ic}=1/16\).
+The size conditions give \(C_l\ge\max(2,2C)\), \(C'_k\ge8C_\Gamma\),
+\(k\ge C'_k m^5fL\), \(\log\mathrm{rd}_E\le L/C_l\) and
+\((kb)^8\le g_j\le b^{C_g}\) for \(j=0,1\).
+At the chosen cutoff, \(k\) exceeds the rank threshold,
+\(\log L\le k/16\), and \(f\le k\), which gives
+\(\log f\le\sqrt f\le\sqrt r\). The two distinct completely split
+primes satisfy \(g_j>4r\) and
+\[
+ G=g_0g_1\le b^{2C_g}.
+\]
+At every real place the \(k-1\) positive head signs and alternating
+\(m\) tail signs give negative index \(Q=m/2\) and \(Q^2\le k\le r\le2k\).
+Every Harish--Chandra entry has absolute value at most \(b^2\).
+Consecutive tail nodes differ by at least \(C_l r^{19}f^5L\).
+A negative tail entry opposite a head entry has index at least two,
+so this bound applies to that difference as well. Thus every
+opposite-sign gap is at least \(Cr^{19}f^5\log(b\,\mathrm{rd}_E)\).
+For spectral folding the separate thresholds \(C'_k\ge29\) and
+\(C_l\ge16\), with \(f\ge m^4\), give \(r\ge1801\) and successive
+gaps at least \(16r^{19}\).
+
+\emph{Trace comparison.} For \(e_{a,S}\) in the measured space above,
+apply \thmref{marked-trace-theorem} with rank \(r\), principal level
+\(G\) and companion \(g_{1-a}\). Its convolution range is exactly
+the marked multiplicity space evaluated at the specified unit
+lowest tensor. Transport by the same row isometry gives
+\(D_{e_{a,S}}=d_a(S)\) and \(D_{e_{\rm all}}=D_{\rm all}\).
+The identity masses are \(M_{a,S}=D^\star p_a(S)\) and
+\(M_{\rm all}=D^\star\) by the preceding local formula. Here the
+covolume uses the one-vector mean of \secref{sub-5-1}, and the
+finite idempotent uses \(\mu_f(K(G))^{-1}\) in both applications.
+The estimate gives the exponent \(\eta=e^{-rf\log r/16}\) for
+the full projector and each marginal cylinder. It also gives
+zero multiplicity for every cylinder with zero identity mass.
+
+\emph{Discarding bad labels.} Write \(w_J(H)=\Re(e_JZ_H)(1)/\Re e_J(1)\) at a selected residue place of cardinality \(g\), and write \(w_U(H)\) for the corresponding regular Whittaker weight. These are probability weights by the orthogonality and completeness of the central Green projectors. More precisely, for a character idempotent \(e_A\) of a subgroup \(A\subseteq \mathrm{GL}_r(\mathbf F_g)\), the contribution from an irreducible \(\pi\) is
+\[
+ \frac{|A|}{|\mathrm{GL}_r(\mathbf F_g)|}
+       \,\dim\pi\,\dim\pi^{A,\psi}.
+\]
+Indeed the coefficient at the identity is the trace in the regular representation divided by its dimension, and \(e_A(1)=|A|^{-1}\).
+
+For a monic squarefree label \(H\) of degree \(r\) with \(H(0)\ne0\), the Green series consists of the single parabolic induction of the distinct cuspidal blocks of degrees \(d_\pi=\deg\pi\), \(\pi\mid H\). The degree formula and the regular Whittaker rank one give
+\[
+ w_U(H)=\prod_{\pi\mid H}(g^{d_\pi}-1)^{-1}
+       =g^{-r}\prod_{\pi\mid H}(1-g^{-d_\pi})^{-1}.
+\]
+Here the induction degree is \(\prod_{j=1}^r(g^j-1)/\prod_{\pi\mid H}(g^{d_\pi}-1)\), by the parabolic index and Green's cuspidal degree formula \cite[\S8, Theorem~14]{green-characters}. The \hyperref[the-two-reference-levels]{two
+reference levels} give rank one for the regular character and compute the sharp rank on the same induced representation. The calculation there applies to any product of
+distinct cuspidal blocks, so it applies to every squarefree label.
+
+In the sharp frame the subgroup defining \(e_J\) has index \(g^k\) in \(U\) and the character in the two-reference-level calculation. Its rank on the squarefree series is \(\sum_{j=0}^k\gamma(g,k-j)D(j)\), where \(D(j)\) counts the subsets of blocks of total size \(j\), \(\gamma(g,0)=1\), and \(\gamma(g,i)=g^i-g^{i-1}\) for \(i>0\). The empty subset contributes \(g^k(1-1/g)\). As \(D(j)\le\binom rj\), the other terms divided by \(g^k\) are at most \((1+g^{-1})^r-1\le 2r/g\) for \(g\ge4r\). Hence
+\[
+ (1-g^{-1})w_U(H)\le w_J(H)
+ \le (1+2r/g)w_U(H)\le \lambda_g g^{-r},\qquad
+ \lambda_g=1+6r/g.
+\]
+For the last bound use \(\prod_{\pi\mid H}(1-g^{-d_\pi})\ge 1-r/g\) and \(r/g\le1/4\). There are at least \(g^r-2g^{r-1}\) monic squarefree polynomials of degree \(r\ge2\) and nonzero constant term. Indeed the generating series for all monic squarefree polynomials is \((1-gt^2)/(1-gt)\) by unique factorization, and at most \(g^{r-1}\) of the monic polynomials have zero constant term. The squarefree labels therefore have total weight at least \((1-g^{-1})(1-2/g)\). All nonsquarefree labels together have weight at most \(3/g\).
+
+Let \(B_a\) be the bad indices at mark \(a\) and \(S_a\) their set of labels.
+Use the host primes \(q,d\) of \secref{sec-3}. They are distinct
+odd primes, and at a mark \(g\) the generator congruence of
+\lemref{first-mark} gives \(Q_Sqd\mid g-1\). For large \(x\)
+the real \(16\)-th cyclotomic subfield is contained in the
+dyadic part of \(E\), so \(16\mid Q_S\). In the range of
+\propref{prop-4} we have \(x\le Z_0^J\), hence
+\(\min(\log q,\log d)>\tfrac12 Z_0^{\varepsilon/5}
+\ge\tfrac12 x^{z/5}\ge x^{z/6}\) eventually.
+
+For the squarefree labels write \(\mu(H)=w_U(H)\).
+For each degree \(j\), there are at most \((g^j-1)/j\)
+irreducible monic polynomials of degree \(j\) with nonzero
+constant term, by counting their distinct nonzero roots.
+Consequently the mass of any multiplicity pattern
+\((m_j)_j\) of irreducible degrees is at most
+\(\prod_j(j^{m_j}m_j!)^{-1}\), the probability of the same
+cycle-length pattern in a uniform permutation of \(r\) letters.
+In particular the total mass is at most one in every degree.
+Dividing by fixed irreducible factors shows that their occurrence
+costs at most the product of their individual weights. These
+mass bounds also bound the corresponding counts divided by
+\(g^r\), since \(\mu(H)\ge g^{-r}\).
+
+For a collision of two roots in their prime-to-\(\ell\) parts
+put \(N_j=g^j-1\) and \(L_j=\ell^{v_\ell(N_j)}\).
+For \(\ell\notin BB(r,g)\), \(L_j\le g^{j/4}\).
+If the two roots belong to the same degree-\(j\) factor,
+the \(L_j\)-th power of either root is fixed by a nontrivial
+power of Frobenius. It therefore lies in a proper subfield
+of degree at most \(j/2\). There are at most
+\(L_j\sum_{a\le j/2}g^a\le2L_jg^{j/2}\) possible roots,
+and all \(j\) conjugate roots of a bad factor are counted.
+For \(j\ge2\) the number of such factors is at most \(g^{3j/4}\).
+If the roots belong to different factors of degrees \(j,k\),
+the number of pairs is at most
+\(\gcd(N_j,N_k)L_jL_k\le g^{3(j+k)/4}\), by counting the
+common prime-to-\(\ell\) part in the two cyclic groups.
+The individual-factor weight bounds apply to these events.
+A collision requires \(\ell\mid N_j\) in the first case or
+\(\ell\mid N_jN_k\) in the second. Write \(u=g^{-1/4}\le1/8\)
+and \(c=(1-1/g)^{-1}\). Summing over at most \(j\log_2g\) or
+\((j+k)\log_2g\) primes, respectively, gives total mass at most
+\[
+ \log_2g\left(c\sum_{j\ge2}ju^j+
+                 c^2\sum_{j,k\ge1}(j+k)u^{j+k}\right)
+ \le 23\log g/\sqrt g .
+\]
+For example the two series are
+\(u^2(2-u)/(1-u)^2\) and \(2u^2/(1-u)^3\).
+
+For a prescribed \(c_0\in\mathbf F_g^\times\), the number of
+degree-\(j\) factors with a root having the same prime-to-\(\ell\)
+part as \(c_0\), for some \(\ell\ne g\), is at most
+\(j^{-1}\sum_{\ell\mid N_j}\ell^{v_\ell(N_j)}\).
+For a fixed \(\ell\mid N_j\) the root set is a coset of the
+\(\ell\)-primary subgroup of \(\mathbf F_{g^j}^\times\);
+the set is Frobenius-invariant. When \(\ell\nmid N_j\) the
+only possibility is equality with \(c_0\), already counted
+at \(\ell=2\). For \(j=1\) write \(g-1=ABCR\), where
+\(A,B,C\) are the full \(2,q,d\)-parts. If \(m_0=\min(q,d)\),
+then \(A\ge16\), \(B,C\ge m_0\), and \(BC\ge16m_0\).
+The other prime-power parts sum to at most \(R\), since
+the sum of integers at least two is at most their product.
+Each of \(A,B,C,R\) is at most \(ABCR/(16m_0)\).
+This gives the mass bound \(1/(4m_0)\) in degree one.
+For \(j\ge2\), the prime-power parts for \(\ell\mid g-1\)
+are \(\ell^{v_\ell(g-1)}\ell^{v_\ell(j)}\) by the
+valuation formula for \(g^j-1\), including \(\ell=2\)
+because \(4\mid g-1\). Their sum is at most \(j(g-1)\).
+The other parts have sum at most \(N_j/(g-1)\).
+Thus the weight from these degrees is at most
+\[
+ \sum_{j\ge2}\frac{g-1}{g^j-1}
+ +\sum_{j=2}^r\frac1{j(g-1)}
+ \le\frac{1+\log r}{g-1}.
+\]
+The same estimate applies to each inverse prescribed value.
+
+A proper divisor of degree \(j\) corresponds to an invariant
+\(j\)-subset in the permutation comparison. Give each
+invariant \(j\)-subset weight one, reduced to \(1/2\) if
+there is a fixed point both inside and outside it. In that
+case swapping those fixed points supplies another invariant
+subset of weight at least \(1/2\). The sum of weights thus
+dominates the event indicator. For a fixed subset, conditional
+on invariance, the two induced permutations are independent.
+Each has a fixed point with probability at least \(1/2\) by the
+first two inclusion--exclusion terms. The conditional weight
+is at most \(7/8\). The expected number of invariant \(j\)-subsets
+is one, proving the asserted \(7/8\) bound.
+
+The cycle events of prime lengths \(p\in(r/2,r-3]\) are
+disjoint and each has probability \(1/p\). The prime number
+theorem on this interval gives
+\(\sum_{r/2<p\le r-3}1/p\sim(\log 2)/\log r\)
+as \(r\to\infty\), in particular at least \(1/(5\log r)\)
+in the common eventual range. The degree-pattern comparison
+then bounds the mass of the labels with none of these factors
+by \(1-1/(5\log r)\).
+
+Put \(\alpha_g=1/(4\min(q,d))+(1+\log r)/(g-1)\).
+Applying the pointwise weight bound to each of these counts gives
+\[
+\begin{split}
+ p_a(S_a)&\le W_J(g_a),\\
+ W_J(g)&=\frac{3f}{g}+\frac{23\lambda_g f\log g}{\sqrt g}
+      +2fm\lambda_g\alpha_g
+      +\frac r2(7\lambda_g/8)^f
+      +\bigl(\lambda_g(1-1/(5\log r))\bigr)^f .
+\end{split}
+\]
+The first three terms are union bounds over places and prescribed roots. The common proper divisor degree must occur at every place, and the prime-degree factor must be absent at every place, which gives the two powers. A common proper divisor degree can be replaced by its complementary degree when it exceeds \(r/2\).
+
+At either mark \(g\ge e^{8x^z}\), \(\log g\le C_g x^\varepsilon\), \(x^2\le f\le x^6\), \(m,r\le x^6\), and \(\min(q,d)\ge e^{x^{z/6}}\). At a common cutoff \(\lambda_g^f\le\exp(6fr/g)\le2\). Thus the last two terms are at most \(r(7/8)^f+2e^{-f/(5\log r)}\), and \(W_J(g)\le x^{21}e^{-x^{z/6}}\) eventually. The exact loss is \(|B_0|+|B_1|-|B_0\cap B_1|\), because the projectors commute. The two marginal trace estimates and \(D_{\rm all}\ge(1-\eta)D^\star>0\) now give
+\[
+ 1-D_{\rm rows}/D_{\rm all}\le
+ \frac{1+\eta}{1-\eta}\bigl(W_J(g_0)+W_J(g_1)\bigr)
+ \le6x^{21}e^{-x^{z/6}}\le e^{-x^{z/7}}.
+\]
+
+\emph{The surviving vector.} For a word at \(T=T_u\), the free action of the \(f\) level-unit groups on its finite column model gives \[
+ d_U/d_0=(1-1/(T-1))^f,\qquad d_0=d_u^\star(T^k-1)^f .
+\] In fact the simultaneous kernel of the coordinate sums on each free orbit is the tensor product of \(f\) spaces of dimension \(T-2\). The second equality is the exact level-rank formula transported by the column isometry. Write \(H=m^5 fL\), \(H_k=kf\log k\) and \(\log\Gamma_u=C_\Gamma H\). The level window \((T^\star)^{fk}=D^\star/(d_u^\star\Gamma_u^2)\), \(T^\star\le T\le(1+1/(fk))T^\star\) gives \(1/(2\Gamma_u^2)\le d_0/D^\star\le e/\Gamma_u^2\), using \(2f\le T^k\). The generic and nongeneric corank-one estimates from convergent Siegel--Weil, and the collision and vanishing-Gram estimates, apply at width \textbf{three} on this true model. Combining their four contributions to the absolutely convergent equal-word Gram expansion, with \(C_d=\max(C_1,C_2)+1\), gives \[
+ \|K_{uu}-I\|_{\rm HS}^2/d_0
+ \le4(e^{C_dH}+1)d_0/D^\star+4e^{-H_k/2}+2e^{-H_k}.
+\] Here the coefficient on equal identifications is bounded by \(6/5\). Impose \(C_\Gamma\ge C_d+1\) at parameter selection. Then \(H\ge5\) implies \(d_0/D^\star\le e^{-2C_dH}\). We also have \(C_d\ge1\) and \(H_k/2\ge5\), and \(T\equiv1\bmod G^2\) gives \(T\ge4f+1\). Thus twice the displayed normalized defect is at most \(16e^{-C_dH}+12e^{-H_k/2}<28/128<3/4\le1-f/(T-1)\le d_U/d_0\). On \(\ker P_u\), \(K_{uu}-I\) is minus the identity. Extending an orthonormal kernel basis shows \(\dim\ker P_u\le\|K_{uu}-I\|_{\rm HS}^2<d_U\). Therefore some ramified column survives.
+
+The full character projection fixes the surviving column
+\(P=P_uc\). The conjugate level-translate evaluation in
+\propref{indefinite-period} identifies the full bottom
+cuspidal multiplicity space with the range of that
+projection at the specified lowest tensor. The preimage
+of \(P\) there gives a pairing \(\langle P,P\rangle>0\)
+and supplies the normalization of the period for this word. For the rational fixed space use the
+\hyperref[retained-reference-image]{retained reference image}
+at the two actual levels. The fitted scalar estimate in \hyperref[e-fitted]{the comparison on the reference lattice} enters only the reference functional at this point; its rank parameter is \(N_{\rm ref}=k+m(t_{\rm chain}+k+m+6)\), while the count just proved has rank \(k+m-1\). Take the maximum of the bounds for label ties, counting, folding, \(x_1+1\), \(4\), the twist bound, \((3/2)^{1/z}\), and the cutoffs for the weight, primitivity and period estimates. This depends on the chosen family and precedes every \(x,i,u\). It supplies the discarded-fraction input in the simultaneous estimates of \secref{sec-2} and the nonzero column used in \hyperref[indefinite-period]{the indefinite period comparison} on the same entry.
+
+\end{result}

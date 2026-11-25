@@ -1,0 +1,281 @@
+\section{Fourier comparison on the selected frame}
+
+\label{fourier-comparison-on-the-selected-frame}
+
+\label{sec-6}
+
+At each real \(x\) in the chosen analytic window, the reference frame
+identifies the rows for its translates, and the marked-set count
+recovers the weights of \eqref{eq-2}. The thin evaluations use the
+large-argument character estimate at \(z\ge X'/3\). After Fourier
+inversion, the complementary characters are bounded pointwise at \(x\).
+With the exponents fixed in \propref{prop-3}, the exponent in
+\eqref{eq-8} is \(1/2+9\varepsilon\).
+
+For a fixed cyclic level, let \(\mathcal X\) be the set of its
+retained primitive characters. Use the individual functions \(g_\chi\)
+of \eqref{eq-2}. Define
+\[
+ G_{\rm level}(x)=\sum_{\chi\in\mathcal X}\alpha_\chi\Re g_\chi(x).
+\]
+Here \(\alpha_\chi=1\) for the principal character and for the
+additional sign character when it is retained at weight one.
+All other weights are \(1/(3o+1)\), where \(o=[A:A_0]\) for
+the fixed level. At the primitive cyclic level of \(\psi\), the statistic is
+\(G_\psi\).
+
+\begin{proposition}[{One-frame comparison}]
+
+\label{prop-5}
+
+Fix a level, \(e_D,e_L,K,c_{HH},e_K,C\in\mathbb R\) and \(\varepsilon>0\). There is an \(x_A\) \textbf{before} the choice of frame, base datum and marked set, such that the character estimate on the chosen fields and the arithmetic estimate for that datum, at \(x\ge x_A\), imply
+
+\begin{equation*}
+       G_{\rm level}(x)\le x^{1/2+(e_D+e_L+7)\varepsilon}.
+ \tag{8}
+\label{eq-8}\end{equation*}
+
+The arithmetic core includes the integral slope and size comparisons of the preceding sections at every required translate. We give the reduction because both the one-sided direction and the loss of one final power of \(x^\varepsilon\) matter.
+
+\end{proposition}
+
+\begin{proof}
+
+Let \(n=|A|\), \(A_0\le A\) of index \(o\), \(B=(\mathbb Z/2)^2\times A\), \(\Phi=\{(r,s,h):r=0\}\), \(f=2n\). The second quadratic sign is indexed by \(r\), and the first by \(s\). The frame characters are all \(\xi(r,s,h)=(-1)^{ir+js}\alpha(h)\). Set \(e_1(t)=(1,0,t)\), \(P_t g=g+(1,1,t)\), \(\xi_d(g)=(-1)^r\). For \(p^e\) use the mean of \(\xi\) over \(eF_p+I_p\), where
+\(F_p\) and \(I_p\) are the Frobenius class and inertia subgroup.
+For an integer \(j\) write \(v_\xi(j)\) for the product of
+these means over the prime powers exactly dividing \(j\). Write
+\(G_\xi\) for the individual centered statistic in
+\eqref{eq-2}, with these coefficients and its logarithmic
+derivative \(\ell_\xi\). The trivial character uses \(g_1\).
+
+For one translate \(t\), \(a>0\), positive weights \(w\) on \(\Phi\), and \(a/w\le N\), the arithmetic hinge sum of prime powers has the exact finite Fourier expansion
+
+\begin{equation*}
+\begin{split}
+ S^{\rm ar}-S^{\rm main}
+ &= f^{-1}\sum_{g\notin\Phi}\ \sum_{\xi\in\widehat B}
+       \xi(-g)\,w(P_tg)G_\xi(a/w(P_tg)),\\
+ S^{\rm main}&=a\left(\log a-1-\gamma+\ell_{\xi_d}
+                    -f^{-1}\sum_{\rho\in\Phi}\log w(\rho)\right).
+\end{split}
+\tag{9}
+\label{eq-9}\end{equation*}
+
+Indeed character orthogonality gives \(2/|I_p|\) on \(jF_p+I_p\) at \(p^j\), and zero elsewhere. For the chosen field's small primes and \(q\), inertia and Frobenius lie in \(\Phi\); they disappear off \(\Phi\). At the ramified prime \(d\), \(I_d=\{0,e_1(0)\}\), so the coefficient is one times \(\log d\) on the contributing coset. The remaining unramified contributions have coefficient \(2\log p\) when \(jF_p\notin\Phi\). In each case the ramp is \((a/p^j-w(P_tg))_+\); powers above \(N\) contribute zero. The trivial character contributes the logarithmic mean through the bijection \(P_t:B\setminus\Phi\to\Phi\). Among the other characters only \(\xi_d\) has nonzero average there, with value \(-1\), giving the displayed positive sign.
+
+Put \(P=A_0^\perp\) in \(\widehat B\), where \(A_0\) is included as \((0,0,A_0)\). Write \(K_p\subset P\) for the indices retained by the level, \(t_0=|T|,\ s_2=|T_2|,\ \delta_2=s_2/n\). A thick partner has coordinates \((0,1,s+u)\), \(s\in T_2\subset A_0\). For this partner the Fourier phase is \(\xi(-g)\), where \(-g=e_1(t)+(0,0,-s)+(0,0,-u)\). Averaging in \(u\in A_0\) therefore kills every index outside \(P\) and gives \(\xi(e_1(t))\) on \(P\). Each kept index has \(\xi(e_1(0))=1\), so its remaining phase is \(\alpha(t)\). Replacing its weight by \(b\) yields the factor \(b\delta_2/2\). Here the real scale \(y_t=a_t/b\) obeys \(|y_t-x|\le1\). Thick weights lie in \([b,b+\eta+1]\), thin weights are \(\le2b'\), and \(b'X'\le xb\). On thin partners the argument is at least \(X'/3\). A bound \(|G_\xi(z)|\le z\vartheta\) there and the thick-weight Lipschitz estimate cost together at most \(2b/x\) \textbf{per marked top and stage}, because \(6f(x+1)(\eta+1)\le b/x\) and \(2f(x+1)\vartheta\le1/x\).
+
+For \(\xi\in P\), its restriction \(\alpha\) to \(A\) descends to \(A/A_0\). If \(\alpha\ne1\), multiply (7) by \(\alpha(t+A_0)\) and sum over the quotient. The constant 3 disappears and the distinguished coset contributes \(t_0/(3o+1)\), up to \(ot_0x^{-1+\varepsilon}\). For \(\alpha=1\) the sum is \(t_0\). Set \(a_\xi=(3o+1)^{-1}\) and \(1\), respectively. Define
+
+\[
+ G_K=\sum_{\xi\in K_p}a_\xi\Re G_\xi,\qquad
+ \Sigma=\sum_{\xi\in P\setminus K_p}|G_\xi|.
+\]
+
+Since \(|P|=4o\), motion from \(y_t\) to \(x\) and the discrepancy in (7) cost at most \(4x^{1/2+\varepsilon}\) per top after increasing the uniform threshold. In detail each nontrivial kept index costs at most \(\log(x+1)+C_d+K_o+4ox^\varepsilon(\log x+C_d+K_o)\), where \(K_o\) is the sum of absolute logarithmic derivatives at 1 over the fixed retained nonprincipal characters, enlarged if needed to the uniform bound for those derivatives. For the complement use \(|\ell_\xi|\le C\log x\); its unmoved sum has the lower bound \(-\Sigma(x)\). The constants are fixed before \(x\), and \(\log x\le4x^{1/4}\).
+
+Write \(a_E\) for the common arithmetic size, \(m\) for the number
+of stages, and \(k\) for the size parameter. Let \(W_u\) be the
+nonempty set of words on the row identified with translate \(u\).
+The top indices correspond bijectively to \(T\), and the partner
+indices to \(\Phi\). Under these bijections the row has top parameters
+\(a_t\) and weights \(w_{u,j}\) at stage \(j\). The arithmetic main
+term uses the same Euler constant, logarithmic derivative and mean
+of the logarithms of these weights as \eqref{eq-9}. Therefore the
+difference between its full prime-power sum and its main term is
+\[
+ \Delta_u=\sum_{t\in T}\sum_{j=1}^m
+   \bigl(S^{\rm ar}(a_t,t,w_{u,j})
+           -\Re S^{\rm main}(a_t,w_{u,j})\bigr).
+\]
+This is a sum on a single translate, with the cutoff and weights
+from its row.
+
+\smallskip
+\noindent\emph{Arithmetic upper bound for one translate.}
+Put \(A_T=\sum_t a_t\), write \(\mathcal L\) for the loss parameter,
+and use \(X''=X''(n)\).
+Let \(s_u\) be the rank-weighted mean of the shifted numerator
+slopes with their heights subtracted, and \(U_u\) their maximal
+slope in excess of this mean. Use nonnegative comparison constants
+\(c_D,c_E,c_h,c_c,c_s,c_1,c_\ell\le K\).
+The local gain \(\mathrm{Ga}_u\) of
+\propref{served-gain} and the finite-place loss estimate of \secref{app-k} give
+\[
+ S^{\rm ar}_u-\mathrm{Ga}_u,\ \mathrm{IO}_u
+ \ \le P_0,\qquad P_0=c_\ell |T|m b\,x^{\widetilde e_L\varepsilon}.
+\]
+Here \(\mathrm{IO}_u\) is the summed loss from discarded local
+operators, and \(\widetilde e_L\) is the loss exponent in the
+arithmetic comparison. Write \(\widetilde e_D\) for its division
+exponent. Define
+\[
+\begin{aligned}
+ E_D &=c_D\bigl(|T|a_E\mathcal L
+                  +m(B_0+N_c)x^{\widetilde e_D\varepsilon}\bigr),\\
+ M_0 &=c_1 P_0+c_1|T|m(a_E/k+b')\,c_c m L+c_1X''+1,\\
+ V_0 &=2mc_E B_0+c_h(|T|a_E\mathcal L+mB_0)+A_T c_c\log k,\\
+ U_0 &=c_s|T|a_E\mathcal L(2+m/k)+V_0+c_1m B_0+M_0 .
+\end{aligned}
+\]
+The two-sided standard and shifted slope estimates give
+\(U_u\le U_0\) by subtracting the lower mean bound from the
+upper maximal-slope bound. The common gain and scalar offset
+cancel in this subtraction. The local size comparison contributes
+\(2mc_E B_0\) to \(V_0\); the height and level comparisons account
+for its other two terms. Averaging the lower shifted-slope error
+with the word ranks gives at most \(M_0\), using
+\(\log T_w\le c_c m L\) for each word level \(T_w\) and the bound
+for \(\mathrm{IO}_u\).
+
+For the mean itself, let \(S^{\rm main}_u\) denote the sum of
+the real main terms over \(t\in T\) and \(1\le j\le m\) in
+\(\Delta_u\). At a word \(w\) the lower numerator slope contains
+the offset \(\mathrm{Ga}_u+F_o-h_w-E_w\), where \(E_w\) is
+the sum of local column exponents in the logarithmic normalization.
+Division gives
+\(\mu(C)+h_w-F_o\le D_w+E_D\) on the dual reference lattice \(C\),
+with \(D_w\) defined in \secref{sec-2}.
+In the lower numerator slope this gives
+\(\mu(C)+\mathrm{Ga}_u-D_w-E_w-E_D\) before the
+standard-slope error and the error of the ideal shift.
+
+Use \(E_w\le mA_T\log(g_0g_1)+mc_EB_0\). In \(D_w\) the
+coefficient of \(\log T_w\) is \(-A_T\le0\), so insert the lower
+bound
+\[
+ \log T_w \ge \frac1f\sum_{j,\rho}\log(w_{u,j}(\rho)v/\pi)
+   +m\log(g_0g_1)-c_c\mathcal L(1+m^2/k).
+\]
+The marking term cancels the main part of \(E_w\), and the
+logarithm of \(v/\pi\) cancels the corresponding contribution
+of \(\omega\). By \eqref{eq-9} the remaining main term is
+\(S^{\rm main}_u\). Thus, on every word of this translate,
+\[
+ D_w+E_w \le
+ S^{\rm main}_u + A_Tc_c\mathcal L(1+m^2/k)+mc_E B_0 .
+\]
+In particular,
+writing \(\mu_{\rm ref}=\mu(C)\) for the mean slope of the dual reference lattice, the resulting lower bound is
+\[
+ s_u\ge \mu_{\rm ref}+\mathrm{Ga}_u-S^{\rm main}_u
+      -A_Tc_c\mathcal L(1+m^2/k)-E_D-mc_EB_0
+      -c_s|T|a_E\mathcal L(1+m/k)-M_0 .
+\]
+Apply the \hyperref[residual-gram-slope]{filtered lattice inequality}
+with \(H=x^{c_{HH}}b\), allowed because
+\(s_u-\mu_{\min}(C)=s_u+\mu_{\max}(RR)\le x^{c_{HH}}b\)
+by the uniform frame bound. For \(U\ge0\),
+\(U\log(1+H/U)\le (U+b)\log(1+H/b)\), with the left side
+extended by zero at \(U=0\). This follows from the increase of
+\(r\mapsto r\log(1+H/r)\). Use the uniform bounds
+\(\delta\le\bar\delta\), \(\eta\le\bar\eta\), \(e\le\bar e\).
+Adding the error \(S^{\rm ar}_u-\mathrm{Ga}_u\) gives
+\[
+\begin{aligned}
+ \Delta_u \le{}\,& A_Tc_c\mathcal L(1+m^2/k)+E_D+mc_E B_0
+              +c_s|T|a_E\mathcal L(1+m/k)\\
+ &+\log|W_u|+P_0+M_0\\
+ &+\frac{4\log(1+x^{c_{HH}})(U_0+b)
+                 +(\bar\eta+4\sqrt{\bar e})x^{c_{HH}}b}
+              {1-\bar\delta}.
+\end{aligned}
+\]
+
+The size bounds in this inequality can be applied before averaging. Put \(y=x^\varepsilon\), \(h=1+c_{HH}\),
+\(g=1+e_K\), and
+\[
+ E=|T|a_E(1+m^2/k)+m(B_0+N_c),\qquad
+ R=x^{(\widetilde e_D+\widetilde e_L)\varepsilon}yE.
+\]
+The size hypotheses give \(A_T\le2|T|a_E\), \(mb\le a_E\),
+\(m\le k\), \(kb'\le a_E\), \(0\le X''\le a_E\), and
+\(0\le L,\mathcal L\le2y\). Also \(\log|W_u|\le a_E\),
+\(\log k\le gy\), \(\log(1+x^{c_{HH}})\le hy\),
+\((1-\bar\delta)^{-1}\le2\), and
+\((\bar\eta+4\sqrt{\bar e})x^{c_{HH}}b\le Ky\,|T|a_E\).
+The exponents \(\widetilde e_D,\widetilde e_L\) are nonnegative.
+Consequently \(M_0\le(5K^2+K+1)R\) and
+\(U_0+b\le(5K^2+13K+2Kg+2)R\). For example,
+\(a_E/k+b'\le2a_E/k\) bounds the contribution of the word level
+to \(M_0\) by \(4K^2R\). The first two lines of the last bound for
+\(\Delta_u\) are at most \((5K^2+14K+2)R\). Including its last
+line gives at most \(200(1+K)^2hg\,yR\).
+At the uniform threshold \(200(1+K)^2hg\le y\) and
+\(\log x\le y\); hence \(\Delta_u\le
+x^{(\widetilde e_D+\widetilde e_L+3)\varepsilon} E\).
+
+Use the denominator and partner bounds \eqref{denominator-size-bounds}.
+The sum of the two row exponents is at most \(e_D+e_L\), which is
+therefore nonnegative on this row. With \(C_*=e_D+e_L+3\) these
+comparisons give, for every required translate,
+\begin{equation*}
+ \Delta_u\le x^{C_*\varepsilon}
+ \left[|T|a_E(1+m^2/k)+
+      m\left(2nmbx^\varepsilon+
+                 \frac{s_2 k b x^{2\varepsilon}}{n^2}\right)\right].
+ \label{per-translate-gap}\tag{10a}
+\end{equation*}
+The reference identification supplies every translate in \(A_0\),
+so the upper bound for \(\Delta_u\) holds under uniform averaging
+over \(A_0\). The thick part computed above gives a lower bound
+\(Q\delta_2(G_K(x)-\Sigma(x)-4x^{1/2+\varepsilon})/2\)
+after the error for moving the arguments to \(x\) and applying the
+marked-set count. The thin terms and the thick-weight replacements
+together cost at most \(2Q/x\), where \(Q=|T|mb\). Combining this
+lower bound with \eqref{per-translate-gap} gives
+\begin{equation*}
+ Q\,\frac{\delta_2}{2}\left(G_K(x)-\Sigma(x)-4x^{1/2+\varepsilon}\right)
+ \le x^{C_*\varepsilon}\left[t_0a_E(1+m^2/k)+
+      m\left(2nmbx^\varepsilon+\frac{s_2 k b x^{2\varepsilon}}{n^2}\right)\right]
+        +2Q/x .
+\tag{10}\label{eq-10}
+\end{equation*}
+
+Now \(0<a_E\le2xb,\ t_0\ge n x^{-\varepsilon/8}/2,\ x^{-\varepsilon}\le\delta_2\le1\), and
+
+\[
+ x^{1/2-\varepsilon}\le m\le x^{1/2+\varepsilon/2},\qquad
+ xm\le k\le n^2x^{1/2-\varepsilon}.
+\]
+
+Divide the bracket in (10) by \(Q>0\). Its four terms are bounded, respectively, by
+\[
+ 2x/m,\qquad 2xm/k,\qquad
+ 2nmx^\varepsilon/t_0,\qquad s_2 kx^{2\varepsilon}/(n^2t_0).
+\] Their sum is at most \(10x^{1/2+13\varepsilon/8}\); the first and third show why \(m\) has square-root scale. Divide by \(\delta_2/2\) and take \(26\le x^{3\varepsilon/8}\). The resulting bound is
+
+\begin{equation*}
+       G_K(x)\le x^{1/2+(e_D+e_L+6)\varepsilon}+\Sigma(x).
+\tag{11}
+\label{eq-11}\end{equation*}
+
+Finally \(v_\xi(j)\) equals the value of the associated primitive character on each positive integer \(j\). If inertia acts nontrivially its average vanishes and the prime divides the primitive conductor; otherwise the average is the Frobenius value. Multiplicativity finishes this comparison. Reciprocity surjectivity gives injectivity on frame characters and the retained-character condition gives surjectivity onto the level's kept set. The trivial character and, at a general level, the optional remaining sign character are exactly the weight-one cases. Thus \(G_K\) is \emph{exactly} \(G_{\rm level}\). A complement index is trivial on \(A_0\); its sign at the inertia involution puts it in the unkept positive or the negative bounded class. Hence \(\Sigma(x)\le4o\,x^{1/2+\varepsilon}\) \textbf{at this \(x\)}. Using \(1+4o\le x^\varepsilon\) in (11) proves (8).
+
+\end{proof}
+
+\subsection{Passage to all characters}
+\label{application-to-characters}
+
+\phantomsection\label{passage-to-all-characters}
+
+Fix a primitive \(\psi\). Use the family of \propref{prop-3}
+with \(e_D=2,e_L=0\).
+The field estimate \eqref{eq-6}
+and the prime-pair estimates give the required character and
+length bounds on that family. Apply \propref{prop-5}
+with its fixed cyclic level and the constants of that family.
+Its cutoff \(x_A\) is independent of the datum at an individual
+scale. Enlarge
+\(X_*\ge\max(x_T,x_A,x_1+1)\) to absorb the other finitely many
+cutoffs of the fixed family. For any \(y\), choose a whole
+window starting at \(Z\ge\max(y,1,X_*)\). At each \(x\) in that
+window the compatible reference member and its translates give
+exactly the marked sets, weights and arithmetic difference
+required by \propref{prop-5}.
+
+The cyclic level of \(\psi\) and the statistic \(G_\psi\)
+are fixed throughout the window. Substituting \(e_D=2\) and \(e_L=0\) in
+\eqref{eq-8} gives \eqref{eq-3}, and
+\propref{prop-1} yields \eqref{eq-1}.

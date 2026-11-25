@@ -1,0 +1,1969 @@
+\section{Mass formulas and rational period lattices at prescribed levels}
+
+\label{appendix-d.-masses-rational-rows-and-the-prescribed-level-layer}
+
+\label{layer}
+
+\label{app-d}
+
+After fixing the masses, choose any compatible level and hold it fixed in both passes. The first pass constructs the untwisted rational row, and the second realizes the supported twists at the same level. The localization in \secref{d5} and the fitted-grid transport in \secref{d6} identify what can be carried from one realization to another.
+
+\subsection{The field and the marking primes}
+
+\label{d.0.-host-choices-used-in-proposition-4}
+
+\phantomsection\label{host-marks}
+
+\phantomsection\label{mass-primes}
+\paragraph*{Ray primes in short intervals.}
+Let \(K'=\mathbf Q(\sqrt{-d})\), let \(H_M\) be the order of its
+ray class group of modulus \(M\mathcal O_{K'}\), and put \(B_M=4dM^2\).
+Consider \(0<h\le1\) and \(X\to\infty\) with
+\(\log B_M+\log(1/h)=o(\sqrt{\log X})\).
+There are \(\gg hX/(B_M^4\log X)\) distinct rational primes
+in \((X,(1+h)X]\) which are norms of prime ideals in the identity
+ray class.
+
+For the ray class extension, apply \cite[Theorem~1.4]{thorner-zaman-chebotarev} with the full abelian Galois group and the identity class. The maximum conductor norm is at
+most \(M^2\), so the combined parameter in that theorem is at most
+\(D_{K'}M^2\,2^2=B_M\). Also \(H_M\le h_{K'}M^2\le B_M\)
+by the ray class sequence and the quadratic Minkowski bound: each
+ideal class has an integral representative of norm at most \(\sqrt d\),
+and the number of these ideals is at most
+\(\sqrt d(1+\log\sqrt d)\).
+The theorem applies at both endpoints, with the same possible
+exceptional zero \(\beta_1\). Its relative error is
+\(O(e^{-c\sqrt{\log X}})\) there. In the exceptional case the
+derivative of the main term before division by \(H_M\) is
+\((1-y^{\beta_1-1})/\log y\). The conductor estimate in \cite[Theorem~3.3]{thorner-zaman-chebotarev} gives
+\((1-\beta_1)\log X\gg B_M^{-2}\) in this range.
+Thus the derivative on the interval is
+\(\gg B_M^{-2}/\log X\), using \(1-e^{-u}\gg\min(1,u)\).
+In the absence of an exceptional zero it is \(1/\log y\).
+The endpoint errors are
+\(O(H_M^{-1}X e^{-c\sqrt{\log X}}/\log X)\), which is
+\(o(H_M^{-1}hX/(B_M^2\log X))\) by the two logarithmic bounds.
+There are \(O(\sqrt X)\) prime ideals of residual degree two in
+the interval, and at most two degree-one primes over any rational
+prime. Removing the former and counting the latter by rational
+prime gives the stated estimate.
+
+\begin{result}{Lemma}{The two marks on the prescribed field and level}
+\label{first-mark}
+
+Write \(N=Q_Sqd\), \(b=\exp(x^\varepsilon)\) and \(Y=(kb)^8\). For the chosen field and its specified rank \(1\le r\le x^5\), and for each sufficiently large \(x\), two distinct split norm primes \(g_0,g_1\in(Y,2Y]\) have disjoint exceptional sets \(\mathrm{BB}(r,g_i)\). Both have a generator \(\alpha\bar\alpha=g_i\), \(\alpha\equiv1\bmod N\mathcal O_{\mathbf Q(\sqrt{-d})}\). Writing \(\alpha=(a+c\sqrt{-d})/2\), the congruences are \(N\mid c\) and \(2N\mid a-2-c\), with \(a^2+dc^2=4g_i\).
+
+\end{result}
+
+\emph{Proof.} Apply the ray-class estimate with \(M=N\), \(X=Y\)
+and \(h=1\). Here \(d\ge100\) is prime, \(d\equiv7\bmod16\),
+\(d\mid N\), and \(\log(4dN^2)=O(x^{\varepsilon/5}\log^2 x)
+=o(\sqrt{\log Y})\). The resulting pool of norm primes is at
+least \(Y^{9/10}\) at a common cutoff.
+
+For \(g\ge2\), \(\mathrm{BB}(r,g)\) contains \(g\) and the primes \(\ell\) with \(g^j<\ell^{4v_\ell(g^j-1)}\) for some \(1\le j\le r\). At fixed \(j\) four such prime powers cannot divide \(g^j-1\), since their product exceeds \(g^j\). Thus \(|\mathrm{BB}(r,g)|\le3r+1\). Fix a pool member \(g_0\). For fixed \(\ell\in\mathrm{BB}(r,g_0)\) and \(j\), take the least attained valuation \(w\) among candidates \(h\) exceptional at \((\ell,j)\) if there are any. Then \(\ell^w>Y^{1/4}\) and every such \(h\) solves \(h^j=1\bmod\ell^w\). The unit group is cyclic for odd \(\ell\) and has at most one extra factor of order two for \(\ell=2\), so there are at most \(2j\) classes. Each contains at most \(1+Y^{3/4}\) integers in this interval. Summing and allowing \(h=\ell\) excludes at most \((3r+1)(1+2r^2(1+Y^{3/4}))\le20r^3Y^{3/4}<Y^{9/10}\) candidates, because \(20x^{15}<Y^{3/20}\) eventually. Choose any remaining \(g_1\). In \secref{app-c} each residue characteristic can use a nonexceptional member of this fixed pair.
+
+At the same field and level choose \(p_{\rm de},p'_{\rm de}\)
+as the least primes successively equal to one modulo \(15N,p_{\rm de}(15N)\),
+respectively. Let \(r_*\) be the least prime not dividing
+\(N(p_{\rm de}-1)(p'_{\rm de}-1)\), and let \(q_0\) be the least
+prime equal to one modulo \(r_*N\). Linnik's bound gives
+\(p_{\rm de},p'_{\rm de}\le N^{C'}\); the least excluded prime
+\(r_*\) is at most the number \(N(p_{\rm de}-1)(p'_{\rm de}-1)+1\)
+by taking a prime divisor of that number. Consequently
+\(q_0\le N^{C_8}\) for one enlarged fixed \(C_8\). The residue
+condition at \(r_*\) excludes both auxiliary primes, while
+the auxiliary primes are distinct by their own congruences.
+All three are below \(X'\) at a common cutoff, because
+\(\log N=O(x^{\varepsilon/5}\log^2 x)=o(\log X')\).
+They are distinct from the two marks, which are larger than
+\(b\). All five split completely in \(E\) by the conductor
+condition modulo \(N\), supplied at the marks by their norm
+generators. Retain these five preliminary primes in the
+level \cite[Theorem~1.1]{xylouris-linnik}.
+In particular \(q_0<T_u\) for all word primes, and
+\(\log q_0=O(\log N)=o(L)\). Since the ranks are polynomial
+in \(x\), eventually \(q_0\le b/(4kt)\le\ell_J\), with
+\(\ell_J\) the cutoff in \hyperref[itemone-weighted-lower-lattice]{the weighted lower-lattice calculation}.
+Also \(q_0>N>\#\mu(E)+1\) eventually. Indeed \(N\ge q\),
+where \(\log q\) grows faster than \(\log x\), and
+\(\#\mu(E)\le 2[E:\mathbb Q]^2\).
+The auxiliary-prime reading is the same at each word and
+translated level: the four auxiliary and marked conductor
+primes are distinct from \(q_0\), and the unramified
+top-conductor factor leaves the modulus \(r_*N\) unchanged.
+
+\begin{result}{Lemma}{The two subsets in (7)}
+\label{marked-subsets}
+
+Fix the preceding pair, frame and admitted ranks, and put \(n=|A|\), \(n_0=|A_0|\), \(o=[A:A_0]\), \(h=2+8\varepsilon\), \(\delta=x^{-\varepsilon/8}\). The five preliminary primes and the initial field are fixed before the set \(T\) in (7). Specifically \(N=Q_Sqd\), the two distinct norm primes \(g_i\) are in \([(kb)^8,2(kb)^8]\), and the two auxiliary primes and \(q_0\) are \(\le N^{C_8}\) with their prescribed congruences. Use the admitted realization with the top conductor ideal equal to the unit ideal, \(u_0=0\), the set \(T_2\) below, and initially empty marked set. Adjoining \(T\) changes only that last field.
+
+For the second subset put \(L=10\lceil405\log x\rceil+2\lceil30/\varepsilon\rceil+22\). Write \(X=\log n_0\), \(y=\log L\), \(s=\sqrt{Xy}\), \(S=\lfloor s/y\rfloor\), \(a=(X-y-3)/S\), \(d_*=\lfloor e^a/(4L)\rfloor\). At sufficiently large \(x\) these are valid positive digit parameters. Among the \(d_*^S\) integer vectors of \(S\) digits \(0,\ldots,d_*-1\), one squared-radius shell has at least \(d_*^S/(S d_*^2)\) points. Encode them in base \(4Ld_*\). Their codes \(z\) satisfy \(4Lz<n_0\) because \(4L(4Ld_*)^S\le4Le^{aS}<n_0\). A relation \(j(z_2-z_1)=i(z_3-z_1)\) with \(0<|i|,|j|\le L\), \(i\ne j\), holds digit by digit by reduction modulo the base and division. Three distinct collinear real vectors cannot lie on the same sphere. For the size bound use \(e^a\le8Ld_*\) and \(n_0=e^3Le^{aS}\). The loss is bounded by \(e^3(8L)^S S e^{2a}\le e^{32s}\), since \(S\sim\sqrt{X/y}\), \(a\sim s\), \(y\to\infty\), \(y=o(X)\) uniformly in the frame. Erase zero to get \(T_2\). Since \(L=O_\varepsilon(\log x)\), \(n_0=n/o\), \(o\) is bounded, and \(n\asymp x^h\), the loss of one still gives \(|T_2|\ge n_0e^{-64s}/L\) and \(|T_2|\ge x^{-\varepsilon}n\) eventually. Its positive integral elements also give \(4L|T_2|\le n_0\). This produces the separate thick-set constant \(C_{T_2}=64\).
+
+For the marked set \(T\) sample independent indicators on \(A\) with probability \(\delta\) on \(A_0\) and \(3\delta/4\) elsewhere. The actual prime list \(\mathcal P\) consists of the class-zero primes \(p<\lceil X'\rceil\) at which the step \(h_p\) has order \(v\ge x^{\varepsilon/4}\). Give \(p\) weight \(\omega_p=(\log p)/p\). On these orbits the actual step is \(h_p\) and the designated base point \(\mathrm{base}(h_p,t)\) lies in the orbit of \(t\). The splitting condition is imposed at the prime-selection scale
+\(W=X^{1/J}\) of \propref{prop-4}. Every odd prime at most
+\(W^{\varepsilon/5}\) splits in \(\mathbf Q(\sqrt{-d})\), and
+\(2\) is excluded with the small primes. Thus the primes in
+\(\mathcal P\) exceed \(W^{\varepsilon/5}\ge x^{\varepsilon/(5C)}\),
+where \(C=\max(C_0,2,J)\) is fixed after \(J\) and before the
+marked-set count. Thus the actual short-window length \(L_2=2\sup_p\lceil\log_p((kx^{26})^4)\rceil\) over inert-class primes is \(\le L_b=2(620C/\varepsilon+1)\), using \(k\le2x^{9/2+10\varepsilon}\).
+
+Condition on \(t\in T\). Its coordinate in the orbit is now forced and all others remain independent. Put \(K=\lceil8(h+2)/\varepsilon\rceil\), \(r'=K+1\), \(u=\lceil1/\delta\rceil\), \(\ell=(6r'+1)u\), \(M_0=\lceil(h+3)10^{6r'+1}\log x\rceil\), \(G'=(M_0+5)\ell\), and \(N_1=1+\lceil\max(6eG'\delta,(h+3)\log_2x)\rceil\). The defining good-orbit clauses impose caps \(K,N_1\) on every cyclic interval of lengths \(L_2,G'\), and require at least one marked tile in each run of \(M_0+1\) complete tiles. A marked tile has \(6r'+1\) cells of length \(u\), alternately empty and occupied by one even-position point, starting and ending empty. For the short cap failure at least \(K\) unforced points must be selected. Its probability is at most \(v\binom{L_2}{K}\delta^K\). For the long cap use the binomial upper tail at \(a_1=N_1-1\). Stochastic domination or the union bound on \(a_1\)-subsets gives \(\binom{G'}{a_1}\delta^{a_1}\le (eG'\delta/a_1)^{a_1}\le2^{-a_1}\) per interval, with zero probability if \(a_1>G'\).
+
+For a tile disjoint from the forced point the success probability is at least \[
+ ((1-\delta)^u)^{3r'+1}
+ \big[\lfloor u/2\rfloor(3\delta/4)(1-\delta)^{u-1}\big]^{3r'}\ge10^{-(6r'+1)} .
+\] Indeed \(\delta\le1/100\) eventually, \((1-\delta)^u\ge0.3\) by \(\log(1-\delta)\ge-\delta/(1-\delta)\), and \(\delta\lfloor u/2\rfloor\ge(1-\delta)/2\). Eventually \((M_0+1)\ell\le x^{\varepsilon/4}\le v\). Of each \(M_0+1\) consecutive disjoint tiles at most one meets the forced coordinate. Failure costs at most \(v\exp[-M_0\,10^{-(6r'+1)}]\). Summing these three bounds, using \(v\le n\le Cx^h\), \(\delta^K\le x^{-(h+2)}\) and \(2^{-a_1}\le x^{-(h+3)}\), gives \(C_b x^{-2}\) uniformly in \(p,t\), with \(C_b=(C+1)(\max(L_b,1)^K+2)\). Before conditioning, joint selection and failure cost at most \(\delta C_bx^{-2}\).
+
+Let \(D=\sqrt{2\delta n}\). For \(c\in A/A_0\) the count \(Z_c\) has mean \(\mu_c=n_0\delta\) at zero and \(3n_0\delta/4\) elsewhere. Independence gives \(\mathbf E\sum_c(Z_c-\mu_c)^2\le\delta n\). For the weighted number \(B_T\) of selected bad tops the preceding bound gives \(\mathbf E B_T\le b_0=C_bx^{-2}\delta n\sum_{p\in\mathcal P}\omega_p\). Markov's inequality leaves positive probability on which all coset errors are \(\le D\) and \(B_T\le4b_0\) simultaneously (the failure probabilities are \(\le1/2,1/4\)). If \(b_0=0\), \(B_T=0\) almost surely. Choose this outcome. Now \(||T|-\sum_c\mu_c|\le oD\) and \(\sum_c\mu_c=\delta n(3o+1)/(4o)\). Hence \(\delta n/2\le|T|\le2\delta n\). Each discrepancy in (7) is at most \((o+1)D\le x^{-1}|T|\) eventually, since \(\delta n\gg x^{2+(63/8)\varepsilon}\) and \(o\) is bounded. Thus the same \(T\) gives (7) and the actual weighted bad-top bound, without requiring a bound at each prime separately.
+
+Finally the large-argument character bound in \secref{sec-3} uses a real box on the prescribed field and level and \(\log(Q_Sqd)\le 2x^{\varepsilon/5}(\log x)^2\). A primitive real character of the reciprocity quotient away from \(q,d\) has conductor dividing \(8(Q_S)_{\mathrm{odd}}\) with \((Q_S)_{\mathrm{odd}}\mid M\); these finitely many nonprincipal characters have a common positive zero gap at one. At \(q\) or \(d\) the specified boxes supply the gap. The centered Chebyshev integral proved below therefore gives the pre-level bound with \(c_6=1\). The later general thin-choice specialization takes conductor coefficient \(3\), small-conductor bound \(\lceil8 C_o^2\rceil\), and \(c'_6=1/2\). Both range over every \(y\ge \exp(x^{\varepsilon/3})/3\). These statements depend on the raw field and box, which survive setting the marked set to \(T\). The thresholds for norm primes, thin bounds, marked subset, prime pair, thick subset, logarithmic derivative and pair size are maximized before the scale and the row are supplied.
+
+For the resulting datum retain the chosen embedding of
+\(K=\mathbf Q(\sqrt{-d})\) in \(E\) and the given CM type.
+The field of \secref{sec-3} is the compositum of the field
+of conductor \(Q_S\) cut out by the dyadic and \(\psi\) coordinates,
+\(\mathbf Q(\sqrt{-q})\), and \(K\). Thus the relative different
+of \(E/K\) is supported over \(Q_Sq\). The prime \(2\) splits
+in \(K\) since \(-d\equiv1\pmod8\). Every odd prime dividing
+\(Q_S\) divides \(M\) and lies below \(W^{\varepsilon/5}\).
+For it, and also for \(q\), the prime-pair congruence gives
+\(-d\equiv1\) modulo that prime. Therefore each prime in the
+different and its conjugate contract to distinct primes of \(K\).
+Order the primes of \(K\), and give \(\mathfrak b\) the full
+multiplicity exactly when the contraction precedes that of the
+conjugate. Conjugation preserves multiplicities, so
+\(\mathfrak D_{E/K}=\mathfrak b\,\bar{\mathfrak b}\) with coprime
+factors. Automorphisms fixing \(K\) preserve both the contractions
+and the multiplicities, hence fix \(\mathfrak b\). Together with
+\(4tr+1<\min(q,d)\) these witnesses give the required datum on
+the same field.
+
+\end{result}
+
+\begin{result}{Proposition}{Order of choices}
+\label{order-of-level-choices}
+
+Fix the conditions on the character and the level theorem for the bundles. Use its single auxiliary choice and the required compatibility of the family throughout. There is \(\varepsilon_0>0\). For every \(0<\varepsilon\le\varepsilon_0\) with \(\varepsilon<1/52\), and \(C_8\ge1,C_5,c_6,C_b\in\mathbb R\), choose \(K_0\); for each standard \(C\) with \(C_{\rm pde}=C_8\) large at \((K_0,C_F)\) choose \(c_1\); for \textbf{every} \(c_D\ge c_1\) choose \(c_2\); for \textbf{every} \(c_h\ge c_2\) choose \(x_0\). For \textbf{every} good \((s,P,a,b,c)\) at \(\varepsilon\) with \(x\ge x_0\) there are positive integer column masses \(d_u^\star\) and one positive real row mass \(D_\star\). Put \(L=x^\varepsilon\), \(\Gamma=\exp(C_\Gamma m^5 fL)\) and \(W_u=(D_\star/d_u^\star)^{1/(fk)}\Gamma^{-2/(fk)}\). Then \(\log W_u\ge mL\) and a compatible level exists. For \textbf{every prescribed} compatible level \(v\) with these masses and \(\Gamma\), the two passes give a layer \((D,Y)\) over \((P,v)\), satisfying reciprocity, the required identifications of the integral data, and the twist conditions at the prescribed level. Every admissible integral datum on \(Y\) at the prescribed scale and weights, with valid size data and the specified realization, has the object divisibility and twist data \(\mathrm{QD}\). If \(C_5,c_6,C_b>0\), its own point and object admit, at every prescribed real bundle parameter, a bundle with the specified linkage and predicate. This is the prescribed-level implication under the common arithmetic, correspondence and theta inputs used below. The existence of the character hosts on whole recurrent intervals is a separate application of the field theorem.
+
+\end{result}
+
+\subsection{Masses, primes and ranks before the two passes}
+
+\label{d.2.-masses-primes-and-ranks-before-the-two-passes}
+
+\phantomsection\label{d2}
+
+Use the chosen arithmetic datum and admissible ranks. When constructing them for a frame of order \(n\in[x^{2+8\varepsilon},2x^{2+8\varepsilon}]\) take \(f=2n\), round \(\sqrt{x\delta_1}\) and \(x^{9/2+10\varepsilon}\) up to even \(m,k\) within twice their lower endpoints, and put \[
+r=k+m-1,\quad
+n_W=8\left\lceil\frac{10r}{8}\left(f+\frac{f^2(k-1)^3L^2}{m}\right)\right\rceil,\quad
+t=8fr+4+\lceil x^{377}\rceil n_W-r.
+\] Here \(\delta_1\) is the density parameter. The prescribed set of words has \(\lceil3\Gamma^2x^{C_F}\rceil\) words and injects into the binary strings of length \(k-2\) at the good pre-choice. At large scale \(m^5fL=o(k)\), so there are enough strings. Both priming and reindexing preserve the original code when it has been supplied.
+
+Let \(M_j\) be the mass of the standard definite self-dual Hermitian genus in rank \(j\) over the CM field \(E\), \(V_j\) the Weyl dimension (Vandermonde divided by \(\prod_{i=0}^{j-1}i!\)), and \[
+I(g)=|\mathrm{GL}_k(\mathbb F_g)|/g^{\binom{k}{2}},\qquad
+J(g)=|\mathrm{GL}_r(\mathbb F_g)|/g^{\binom{r}{2}-k}.
+\] With \(z_{u,\tau}\) the column weights and \((v_\tau,-b_\tau)\) the shared and bottom row weights at the base word, the masses are \[
+d^\star_u=M_k[I(g_0)I(g_1)]^f\prod_\tau V_k(z_{u,\tau}),\qquad
+D_\star=M_r[J(g_0)J(g_1)]^f\prod_\tau V_r(v_\tau,-b_\tau).
+\] At the split prime \(g=g_0\), the finite stabilizer of a genus representative acts in rational dimension \(2fk<g-1\). Its order is prime to \(g\) by the degree of \(\Phi_g\), so reduction through its pro-\(g\) kernel is injective. Its order divides \(I(g)\), proving integrality term by term in the genus mass. All Weyl dimensions are positive. At consecutive ranks \(j-1,j\) the mass ratio is \[
+|\operatorname{disc}(E^+)|^{j-1/2}
+  [(j-1)!/(2\pi)^j]^f L_{E^+}(j,\chi_{E/E^+}^j).
+\] The CM extension is unramified at finite places, the standard lattice is maximal by polarization and the trivial different, and the signed determinant at inert places is a norm unit. Thus the finite corrections are one. Telescope from \(k\) to \(r\) and cancel the factorials against the Weyl denominators. For \(B=e^L,A=8xB\), interlacing bounds the ratio of row and column Vandermondes between \(A^{-(2k-3)}\) and \((4B)^{(k-1)m+\binom m2}\). The lower loss comes from the endpoint factors, while the upper loss comes from the factors involving a bottom entry. In the logarithm divided by \(fk\), the two finite indices contribute between \((16-o(1))mL\) and \((18+o(1))mL\), by \(8L\le\log g_i\le9L\). The root-discriminant bound and \(|\log L_{E^+}(j,\chi^j)|\le f\log\zeta(j)\) bound the remaining upper contribution by \((1+o(1))mL\) apart from the Vandermonde's \((1+o(1))mL\). The \(\Gamma\) correction costs at most \(mL\) on the lower side. Consequently \(mL\le\log W_u\) and every allowed \(T_u\) satisfies \(e^{mL}\le T_u\le e^{25mL}\), uniformly before \(u\) or \(v\) is chosen \cite[{Propositions 4.4--4.5 and (4.1)--(4.3)}]{gan-hanke-yu}.
+
+Apply the \hyperref[mass-primes]{ray-class estimate} with
+\(M=N(g_0g_1)^2\), \(X=W_u\) and \(h=1/(fk)\). Here
+\(\log B_M=O(L)=o(\sqrt{mL})\) and
+\(\log(fk)=O(\log x)=o(\sqrt{mL})\), uniformly in the word.
+A degree-one ideal in the identity ray class has a generator
+\(\pi\equiv1\bmod M\) with \(\pi\bar\pi=T_u\). The resulting
+prime avoids the old auxiliary primes by size and the marked
+modulus by congruence. Different words can use the same prime.
+The construction below applies to every compatible supplied level.
+
+\subsection{Real restriction on the initial period lattices}
+
+\label{d.3.-the-real-restriction-estimate-on-the-provisional-row}
+
+\phantomsection\label{d3}
+
+Let \(d=2r_0+k_0+1\), \(\pi\) a discrete series in the specified Cayley model, with the given parameter and sign word, and opposite-sign gap at least \(h\). If \(q\ge0\) is integral and \(\operatorname{bound}+q<h\), fix a real Lie basis and let \(S_a\) sum the norms of its derivative words of lengths \(0,\ldots,a\). There is one \(C_{\pi,q}\) before all \(g\) and smooth \(u,v\) such that \[
+\|g\|_{\rm HS}^q|\langle v,\pi(g)u\rangle|
+ \le C_{\pi,q}S_{q(d-1)}(u)S_{q(d-1)}(v).
+\] For the original and single-shifted data use \(q=d^2+2\). The threshold estimate \(43d^3+d^2+3<200d^3\) verifies the needed one-unit margin. On the positive Cartan chamber \(e^{t_1}\le\|a(t)\|_{\rm HS}\), giving the bound needed in the first pass. For the upper and lower series of signed interlacing at dimensions \(d=n+1,n\ge3\), with both sets of mixed gaps at least \(1000d^3\), the additional moment estimate gives \(\|g_0\|_{\rm HS}\le(8dB)^{10d}\) and \(\|P\pi(g_0)v_0\|\ge(8dB)^{-100d^3}\) for each specified unit lowest-type vector. This implies the required exponent \(-100d^4\). \secref{real} proves both statements, including the passage to smooth vectors, the distinct Haar measures and the normalization in the translate bounds.
+
+\subsection{Rational normalization of the untwisted periods}
+
+\label{d.4.-the-untwisted-core-and-its-rational-normalization}
+
+\phantomsection\label{d4}
+
+Choose the diagonal initial level datum over the given level
+\(v\) by the following coordinate prescription. Write
+\(N_j=k+j(t+1)\). The definite space \(X_j=E^{N_j}\) has unit
+Gram matrix, and \(Y_j=E^{r+jt}\) has diagonal signs with
+exactly \(\lfloor(m-j)/2\rfloor\) negative entries at the end.
+The positive coordinate inclusion \(X_j\subset Y_j\) exists
+for \(j<m\), since \((r+jt)-N_j=m-1-j\). The last space \(Y_m\)
+is positive and identifies with the first \(N_m-1\) coordinates
+of \(X_m\). The remaining positive line has prescribed vector
+\(\pi_{u_0}e_{N_m}\) of norm \(T_{u_0}\). In \(Y_0\) the
+unpaired negative line has the corresponding vector of norm
+\(-T_{u_0}\). The \(W_j\) of rank \(r\) have sign lists
+\((k+j-1,m-j)\) for \(1\le j\le m\); use unit positive
+forms on the \(V_j\) of rank \(r+t\). The coordinate lattices are
+self-dual for the Hermitian pairings. In the complementary pairs of a
+\(Y_j\) use the rational Witt vectors
+\(e_i+e_{i'}\) and \((e_i-e_{i'})/2\) for a positive and a
+negative coordinate. Their pairing is one, and the displayed
+vectors are orthogonal to \(X_j\). If a negative line
+remains, give its coordinate vector the same factor
+\(\pi_{u_0}\). This calculation uses the coordinate lattice
+throughout. At every finite place the sign changes on a
+rank-\(r\) space are isometries in the completed lattice:
+\(-1\) is the norm of a unit in a split or unramified
+quadratic local algebra, and one scales each changed
+coordinate by such a unit. Thus the two marked generators,
+the paired and terminal lines and both local frames all
+refer to the original level, including its whole function
+\(u\mapsto\pi_u\). Orient the two type-prime generators and
+retain their prescribed quotient \(\pi_{u_0}/\pi_u\).
+
+Make the prescribed small-field extension first, then the finite coefficient-field, prime and avoidance requests in their order. For a CM type exponent \(r_\tau+r_{\bar\tau}=n'\), adjoining
+\(h_j\)-th roots of the signature monomials of generators of
+\(\mathfrak c_j^{h_j}\) for class-group generators principalizes
+the signature ideal of each \(\mathfrak a\). Raising the generator
+to the common class number verifies its ideal, and pairing
+conjugate embeddings gives its squared absolute value
+\((N\mathfrak a)^{n'}\) at every complex embedding.
+For the separate congruence condition use the order of the
+ideal in the finite ray class group. The corresponding ray
+power has a generator congruent to one modulo the ray modulus. Pass one has trivial twist, empty conductor sets, and allowable characters \(\{1,\delta,\delta'\}\). Its preliminary row is restricted to the conjugation-stable set \(W\). The field, true group, labeled columns, idempotent, two ordered weight lists, eight real identifications, geometry, positive-rank canonical core, volume and marked-set conditions are transported to this same \((Z,h_X,W,z)\).
+
+\phantomsection\label{trace-multiplicity-comparison}
+Let \(F=E^+\), so \(E/F\) is unramified at the finite places
+by the field construction. Compare the two odd-rank unitary
+groups with identified finite local lattices.
+At every real place choose a smooth compactly supported,
+bi-\(K\)-finite pseudo-coefficient for the specified discrete
+series. Its trace is one on that series and zero on the other
+tempered representations. Its regular orbital integrals vanish
+on noncompact Cartans. On a compact Cartan, with the same
+quotient measures as in Weyl integration, its orbital integral
+is the conjugate of the character divided by the Cartan volume.
+The invariant Paley--Wiener construction and the compact-Cartan
+orbital-integral formula give these normalizations
+\cite[Proposition 4 and its corollary]{clozel-delorme-pw2}%
+\cite[Corollaries 3.3.4 and 7.5.1]{bouaziz-orbital}.
+
+We check that this test isolates the series on the unitary
+spectrum used here. An irreducible character is a virtual
+integer combination of standard characters in its
+infinitesimal-character block by the triangularity of the
+Langlands classification \cite{langlands-real-classification}. A standard character induced
+from a proper parabolic vanishes on compact regular Cartans,
+since none of their elements is conjugate into its Levi.
+Its trace on our test is zero by Weyl integration. The
+remaining standard representations are tempered. Therefore a
+unitary representation with nonzero trace has the
+infinitesimal character of the chosen series.
+
+At this place write the common, strictly decreasing parameter
+as \(\lambda\). Its adjacent gaps are at least \(100r^4\).
+Suppose an irreducible unitary representation of infinitesimal
+character \(\lambda\) is the Langlands quotient of a proper
+standard module. Write the Levi of this module in hyperbolic
+blocks of sizes \(j_1,\ldots,j_a\), in their flag order. Let
+\(s_i\) be the positive induction parameters, using
+\(|\det_{\mathbb C}|^{s_i}\) on the complex general linear
+blocks, with ordinary complex absolute value. On the open
+positive split chamber the Langlands leading coefficient of
+the quotient has exponential rate
+\(\operatorname{Re}\nu-\rho_P\), where
+\(\nu(H)=\sum_i j_i s_i H_i\).
+The leading coefficient is realized with nonzero multiplier
+by choosing a dual vector of the quotient whose value at the
+identity is nonzero and a section with nonzero opposite-cell
+intertwining integral against this value
+\cite[Lemmas 3.11--3.14]{langlands-real-classification}.
+Boundedness of the unitary matrix coefficient gives
+\(\operatorname{Re}\nu(H)\le\rho_P(H)\). On the first block
+ray, the roots from the first hyperbolic pair of blocks to
+their complement have total real multiplicity
+\(2j_1(r-2j_1)\) and weight one. The roots between the paired
+blocks have real multiplicity \(j_1^2\) and weight two.
+Hence \(\rho_P(1,0,\ldots,0)=j_1(r-j_1)\). By continuity to
+this chamber wall, \(0<\operatorname{Re}s_1\le r-j_1\).
+
+The tempered representation of \(\mathrm{GL}_{j_1}(\mathbb C)\)
+is a constituent of normalized induction of unitary
+characters of its diagonal torus
+\cite[\S 4]{knapp-llc-archimedean}. Refine this block to
+lines by induction in stages. For a line character
+\((z/|z|)^k|z|^{\mathrm i\tau}\) before twisting, the two
+coordinates of the resulting unitary-group
+infinitesimal character are
+\[
+ \tfrac12(k+s_1+\mathrm i\tau),\qquad
+ \tfrac12(k-s_1-\mathrm i\tau).
+\]
+Indeed the corresponding hyperbolic torus entry is
+\(\operatorname{diag}(z,\bar z^{-1})\), and normalized
+induction uses the infinitesimal character of its Levi.
+The two entries belong to the same multiset
+\(\{\lambda_1,\ldots,\lambda_r\}\). Their difference has
+positive real part at most \(r-1\), contradicting the gaps.
+Thus the unitary representations that can give nonzero trace
+are tempered, and the pseudo-coefficient selects the one
+specified series.
+
+Let \(S\) be the set of split places carrying the prescribed
+finite types \(\tau_v\). For every \(0<a<r\), fix a place
+\(v(a)\in S\) where \(\tau_{v(a)}\) has no invariants under the
+unipotent radical of the standard \((a,r-a)\) parabolic over
+the residue field. To see this property for the good types,
+use the places over the first mark \(g_0\).
+The good parameter condition excludes a common proper subset
+sum of the cuspidal block sizes at these places. The condition
+for \(a\le r/2\) implies the one for \(a>r/2\) by taking
+complementary subsets. Indeed each local character is a
+parabolic induction of the cuspidal characters attached to its
+blocks \cite{green-characters}. In the Mackey calculation for
+the radical of the \((a,r-a)\) parabolic, a double coset
+distributes the \(a\)-plane among the inducing blocks.
+If \(a\) is no subset sum, this distribution splits at least
+one block in two positive dimensions. The intersection of the
+radical with the inducing parabolic then projects onto a
+proper parabolic radical in that block, whose invariants in the
+cuspidal representation vanish. Thus every double coset contributes zero.
+
+At \(v\in S\) take tests of the form
+\(f_v=e_{\tau_v}*\phi_v*e_{\tau_v}\), where \(e_{\tau_v}\) is
+the character idempotent on the integral compact. Fix a split
+place \(u\notin S\), with Iwahori subgroup \(J\) given by upper
+triangular reduction in the split lattice basis. At \(u\) use
+\(1_{JtJ}\), where
+\(t=\operatorname{diag}(\varpi^{a_1},\ldots,\varpi^{a_r})\)
+and \(a_1>\cdots>a_r\). All other finite factors are
+Schwartz--Bruhat functions, with the standard compact indicators
+at almost all places. The factors used for trace separation are
+spherical away from \(S\cup\{u\}\).
+
+At \(v(a)\), write \(N\) for the radical of any parabolic of type
+\((a,r-a)\). For all \(x,y\) we have
+\[
+                    \int_N f_{v(a)}(xny)\,dn=0.
+\]
+Indeed the support of the idempotent is the integral compact
+\(K_{v(a)}\). The intersection of \(xNx^{-1}\) with that compact
+reduces onto a conjugate of the residue-field radical. This
+follows by moving its defining \(a\)-plane to the coordinate
+plane with a lattice basis. If the support is met, integration of
+the idempotent is then a multiple of an average of the character
+over a coset of that radical. The average vanishes because the
+radical acts with zero invariant space. Convolution with the
+compactly supported factors preserves the asserted vanishing
+by Fubini. A proper rational parabolic, viewed at a split place,
+has a flag with some proper intermediate dimension \(a\), and
+its radical contains the corresponding maximal-parabolic
+radical. Integrating first along the latter at \(v(a)\) shows that
+each proper adelic constant term of the tensor vanishes.
+This gives the cuspidal trace as the integral of the diagonal
+kernel. The proper-parabolic terms in its truncated class
+kernels vanish by the same constant-term calculation. For a
+sufficiently regular truncation parameter, the class integrals
+are absolutely summable
+\cite[Theorems 9.1.2 and 9.2.4]{labesse-waldspurger}.
+
+At \(u\), any element of \(JtJ\) is conjugate to \(tj\) for some
+\(j\in J\). In the coefficient of degree \(r-k\) of its
+characteristic polynomial, the summand on an index set
+\(I\) of size \(k\) is, up to the common sign, the principal
+minor of \(j\) on \(I\) times \(\prod_{i\in I}\varpi^{a_i}\).
+The minors are units by triangular reduction of \(j\). The
+unique summand of smallest valuation uses the \(k\) smallest
+exponents. The Newton polygon therefore has \(r\) segments of
+horizontal length one with distinct slopes. Its roots have
+distinct valuations, so a rational class meeting the support
+is regular semisimple. This removes all singular terms before
+any grouping by characteristic polynomial.
+
+For a rational regular semisimple element \(\gamma\), set
+\(A=E[\gamma]\). It is the product of the fields of the distinct
+irreducible factors of the characteristic polynomial.
+The adjoint on \(A\) sends \(\gamma\) to \(\gamma^{-1}\).
+If there is more than one factor and the adjoint preserves
+them all, their idempotents give an orthogonal decomposition
+of the Hermitian space. The rational centralizer is a product
+of norm-one tori of quadratic field extensions of the fixed
+fields, so its adelic quotient has finite volume. Choose one
+proper summand of dimension \(a\). At \(v(a)\) its idempotent
+puts \(\gamma\) in a Levi of type \((a,r-a)\).
+
+Here is the local descent used at that place. Write
+\(\gamma=\operatorname{diag}(A_1,A_2)\) in the indicated Levi
+\(M\subseteq\mathrm{GL}_r(F_{v(a)})\).
+Its centralizer lies in \(M\), since \(A_1,A_2\) have disjoint
+spectra. Use \(g=mnk\), with \(m\in M\), \(n\in N\) and \(k\)
+in a maximal compact, to integrate over the centralizer
+quotient. The Haar density in these coordinates is independent
+of \(n\). With \(\gamma_m=m^{-1}\gamma m\), the map
+\(n\mapsto\gamma_m^{-1}n^{-1}\gamma_m n\) on \(N\) is an
+invertible linear change in the upper-right matrix block,
+since the two block spectra are disjoint. For each \(m,k\)
+the resulting unipotent integral is therefore a scalar times
+\(\int_N f_{v(a)}(k^{-1}\gamma_m n k)\,dn=0\).
+This calculation also applies with a continuous weight
+invariant under the centralizer and left translation by \(N\),
+since its value at \(mnk\) is its value at \(mk\). The local
+orbital integrals are absolutely convergent by compact support
+on the closed regular semisimple orbit. In the present
+anisotropic case the global class integral is the product of
+local orbital integrals times the finite centralizer volume.
+The factor at \(v(a)\) makes the product zero.
+
+It remains to consider a pair of field factors interchanged by
+the adjoint. If \(e,e^*\) are their idempotents, their images
+are invariant, totally isotropic and in perfect duality,
+because \(ee^*=0\) and the Hermitian form is nondegenerate.
+They put \(\gamma\) in a proper rational Levi. The action by a
+scalar on \(eV\) and its inverse on \(e^*V\), trivial on the
+orthogonal complement, gives a split torus in the centralizer.
+In particular the centralizer is noncompact at the real places.
+
+For a class with interchanged factors, let \(M\) be a minimal
+rational Levi containing a rational conjugate of \(\gamma\). Use
+a Witt frame adapted to \(M\) to compute its truncation weight.
+The regular-class formula gives a finite volume factor times the
+absolutely convergent weighted orbital integral for \(M\)
+\cite[Proposition 9.3.1]{labesse-waldspurger}. We may take the
+truncation parameter sufficiently regular for this class, since
+its truncated kernel has already reduced to its class kernel.
+
+Write the integration variable as \(yz\), at the marked places
+\(S\) and their complement respectively. The exponential
+\((G,M)\)-family for \(yz\) is a product of two families by
+additivity of the Iwasawa heights. The first is the family of
+height contributions from \(y\), with truncation parameter zero.
+The second consists of the remaining truncated heights. The
+product formula at the origin gives
+\[
+                  v_M^T(yz)=\sum_{Q\supset M} C_Q(y)D_Q(z),
+                  \qquad D_G(z)=1.
+\]
+The coefficient \(C_Q\) is the family sum for the parabolics
+contained in \(Q\) with Levi \(M\). The radical \(N_Q\) fixes
+these heights by left translation. Left translation by an
+element of \(M\) adds a common vector to them, so it multiplies
+the family sum by an exponential that is one at zero
+\cite[\S 1.10]{labesse-waldspurger}. In particular \(C_Q\) is
+invariant under the centralizer of \(\gamma\).
+
+For \(Q\ne G\), take a proper flag step of dimension \(a\) at
+the split place \(v(a)\). Its maximal-parabolic radical is
+contained in \(N_Q(F_{v(a)})\). Since \(\gamma\in M(F)\),
+the element acts block diagonally for the corresponding
+decomposition from the Levi of \(Q\). With all other variables
+fixed, \(C_Q\) has exactly the two invariances required for the
+local unipotent descent above. The \(v(a)\)-integration kills
+this term. The marked-place integrations may be made first:
+each local regular semisimple orbit is closed and the
+conjugation quotient is homeomorphic to it, so the local tests
+restrict to compactly supported functions of the quotient
+variables. The coefficients \(C_Q\) are continuous there. After
+these integrations only \(Q=G\) survives, giving a constant
+from the marked places times the unweighted product of test
+functions on conjugates at the other places. If that constant
+is zero the class contributes zero. Otherwise the unweighted
+product on the complement of \(S\) is absolutely integrable by
+Fubini applied to the original weighted integral. It factors
+at a real place where the centralizer is noncompact. The
+pseudo-coefficient has zero orbital integral there, so the
+class contributes zero in this case as well.
+
+The remaining characteristic polynomials \(P\) are irreducible
+and conjugate reciprocal. For each let \(L'=E[X]/(P)\) with
+involution \(*\) induced by inversion of \(X\) and conjugation
+of \(E\). Conjugacy classes with polynomial \(P\) are represented
+by the Hermitian forms
+\(\operatorname{Tr}_{L'/E}(zuv^*)\) with \(z\) in the fixed field,
+up to multiplication by norms from \(L'\). Write \(L_0\) for
+the fixed field. Relative to \(z=1\), the determinant of the
+trace form is multiplied by \(N_{L_0/F}(z)\). At any place of
+\(F\), the quadratic norm character of this factor is the
+product of the quadratic norm characters of \(z\) at the
+places of \(L_0\) above it. Thus the fixed ambient determinant
+and reciprocity give total product one for any family of local
+norm signs realized by the ambient form. At almost all places
+the integral tests admit only the unit norm class.
+For the quadratic extension \(L'/L_0\), the norm character
+exact sequence realizes such a family by a global norm class,
+uniquely by the Hasse norm theorem \cite{artin-tate-cft}.
+The resulting trace form is isometric to the ambient form at
+each place, hence over \(F\) by Landherr's theorem
+\cite{landherr-hermitian}. The sum over rational classes with
+polynomial \(P\) is therefore the centralizer torus volume
+times the product of finite stable orbital integrals and real
+stable sums. Use the same torus measures on the two groups.
+At finite places the lattice isometries transport both the
+test and the Haar measure. They preserve the polynomial and
+the individual orbital integrals. At a real place, write \(G_w=\mathrm U(p,q)\), \(p+q=r\), and
+denote the ordered roots of \(P\) by \(z_1,\ldots,z_r\).
+The regular classes have zero orbital integral if their
+centralizer is noncompact. If the centralizer is compact,
+all \(z_i\) have modulus one. The eigenspaces are orthogonal
+nondegenerate lines. A rational conjugacy class over
+\(\mathbb R\) is thus a choice of which \(p\) labeled
+eigenlines have positive norm. Equivalently, put
+\(W_K=S_p\times S_q\) in the signed basis and let
+\(t_\sigma=\operatorname{diag}(z_{\sigma^{-1}i})\), for
+representatives \(\sigma\) of \(W_K\backslash S_r\).
+The isomorphism with the torus of \(P\) uses
+multiplication on these same eigenlines. Consequently its
+Haar volume is the same for every class, including on the
+other unitary group.
+
+With the real test normalized to have trace one on
+\(\pi_\lambda\), the compact-regular pseudo-coefficient
+orbital integral is
+\(\overline{\Theta_\lambda(t_\sigma)}/\operatorname{vol}T_w\).
+Put \(m_j=\lambda_j+(r-1)/2\) and
+\(\Delta(z)=\prod_{i<j}(z_i-z_j)\).
+Harish-Chandra's character formula in this order gives
+\[
+ \Theta_\lambda(t_\sigma)
+ =(-1)^{pq}\,
+ \frac{\sum_{w\in W_K}\operatorname{sgn}(w)
+                 \prod_i z_{\sigma^{-1}i}^{m_{w^{-1}i}}}
+      {\operatorname{sgn}(\sigma)\Delta(z)}.
+\]
+Since \(r\) is odd, \(pq\) is even. Under \(i=\sigma j\)
+the numerator term with its two signs becomes the full
+Weyl numerator term indexed by \(\sigma^{-1}w\). These
+permutations run once over \(S_r\). The sum is
+\(\det(z_i^{m_j})/\Delta(z)\), the Weyl character of
+highest weight \(\lambda-\rho\), where
+\(\rho_j=(r+1-2j)/2\). Its conjugate divided by the common
+torus volume is the real stable orbital sum for either
+signature. This proves equality of the cuspidal traces on
+the indicated tests.
+
+For the auxiliary place \(u\) fixed above, use the compact
+level given by \(J\) there, the kernels of the finite type
+representations at the type places, and maximal compacts
+elsewhere. Match this level on the two groups by the same
+finite local isometries. Cuspidal finiteness with the fixed
+archimedean types and these compact levels gives two finite
+lists of finite-adelic representations. Take their union,
+using multiplicity zero for an absent representation. The
+trace equality for each allowed finite test then reads
+\[
+ \sum_i (m_i-m'_i)\operatorname{tr}\pi_i(f_{\rm fin})=0 ,
+\]
+where the \(\pi_i\) list their distinct finite
+representations and \(m_i,m'_i\) are the two multiplicities.
+Take the product idempotent \(e\) of the given type
+idempotents, the normalized indicator of \(J\), and the
+normalized maximal compact indicators at the remaining
+places. Then \(P_i=\pi_i(e)\) is a finite-rank idempotent.
+It is nonzero on every constituent carrying the prescribed
+type and spherical vectors away from the type places.
+Indeed the type idempotents are the central character
+idempotents on the finite compact quotients, the other
+factors average over compact groups, and a spherical vector
+at the auxiliary place is \(J\)-fixed.
+
+Let \(g\) belong to the finite adelic group. Convolving \(e\)
+on both sides of translation by \(g\) gives a pure tensor
+\(f_g\) acting as \(P_i\pi_i(g)P_i\). Each factor at a type
+place is a convolution on both sides by its type
+idempotent. The factors away from the type places and the
+auxiliary place are bi-invariant under the corresponding
+maximal compacts, and are their normalized indicators at
+almost all places. The auxiliary factor is left
+\(J\)-invariant. It can be replaced by \(1_{JtJ}\) for any
+\(t=\operatorname{diag}(\varpi^{a_1},\ldots,\varpi^{a_r})\)
+in the strict contracting cone \(a_1>\cdots>a_r\). These
+replacements leave the factors at the marked places unchanged, so
+the geometric trace identity applies to each strict \(t\).
+Changing a spherical factor at another unmarked place also
+preserves this identity. The original auxiliary factor of \(f_g\)
+enters the relation by the separation below. The spherical Hecke
+algebras are commutative at almost all places. The restricted
+tensor product decomposition \cite[Theorem 2]{flath-tensor}
+therefore writes these traces as an outside factor
+\(c_i(g)\) times the auxiliary trace. Thus the weighted sum
+of auxiliary traces, with coefficients
+\((m_i-m'_i)c_i(g)\), vanishes throughout the cone.
+
+Write \(B=TU\) for the upper triangular Borel, \(T_0=T(\mathcal O)\), and \(U_0=U\cap J\). For the indicated \(t\), conjugation by \(t\) contracts \(U_0\), and conjugation by \(t^{-1}\) preserves the lower factor \(U^{-}\cap J\). The factorization \(J=U_0T_0(U^{-}\cap J)\) gives
+\[
+ JtJ=\coprod_{u\in U_0/(tU_0t^{-1})}utJ,
+ \qquad
+ \operatorname{vol}(JtJ)
+    =\operatorname{vol}(J)\delta_B(t)^{-1},
+ \qquad
+ \delta_B(t)=\prod_{i<j}|\varpi|^{a_i-a_j}.
+\]
+Here the quotient indexes cosets, and its cardinality is the inverse of the Haar scaling of \(U\) under conjugation by \(t\). Use the natural projection from \(\pi\) to the \(U\)-coinvariants. Casselman's comparison identifies \(\pi^J\) with the \(T_0\)-fixed vectors in these coinvariants \cite[Propositions 2.4--2.5]{casselman-unramified}. Each operator \(\pi(ut)\) induces the same action of \(t\) there. If \(r_B\pi\) denotes the Jacquet module with the action twisted by \(\delta_B^{-1/2}\), the operator of the indicator has trace
+\[
+ \operatorname{tr}\pi(1_{JtJ})
+   =\operatorname{vol}(J)\delta_B(t)^{-1/2}
+      \operatorname{tr}\bigl(t\mid(r_B\pi)^{T_0}\bigr).
+\]
+The indicator is bi-\(J\)-invariant, so its trace is the trace on \(\pi^J\). The prefactor is common to all constituents of the global trace relation.
+
+For completeness, the normalized Jacquet exponent sums
+of distinct irreducible representations with \(J\)-fixed
+vectors are linearly independent on this cone. Such a
+representation is a constituent of an unramified principal
+series \cite[Proposition 2.6]{casselman-unramified}.
+The segment monomials with the same cuspidal support
+give a basis of its Grothendieck group at that support
+\cite[Theorem 7.1 and Corollary 7.5]{zelevinsky-induced}.
+For a segment on an unramified character, successive
+Jacquet restriction produces its ordered character word.
+On products the geometric lemma gives the sum over
+shuffles of these words
+\cite[Proposition 3.4]{zelevinsky-induced}
+\cite[Lemma 2.12]{bernstein-zelevinsky}.
+Order the letters by decreasing modulus at the
+uniformizer, resolving ties by any order. The letters in
+each segment are strictly increasing in this order, so its
+word is smaller than each of its proper nonempty suffixes.
+Different segments give different Lyndon words.
+The products of these words in the shuffle algebra are
+linearly independent by Radford's theorem
+\cite[\S4]{melancon-reutenauer}.
+This proves independence of the exponent multisets.
+To pass from words to values on the cone, fix one strict
+exponent vector. Adding arbitrary nonnegative multiples
+of the \(r\) successive initial-segment vectors keeps it
+strict and these vectors form a lattice basis.
+Distinct unramified torus characters therefore give
+distinct tuples of values on the corresponding
+uniformizer powers. Polynomial interpolation on this
+finite set of tuples proves linear independence of the
+character values on the cone.
+
+Group the auxiliary representations by equivalence class.
+Those without \(J\)-fixed vectors have zero trace against
+every left \(J\)-invariant test. For the others the
+independence just proved makes the sum of the coefficients
+\((m_i-m'_i)c_i(g)\) in each equivalence class zero.
+Hence the weighted relation holds for the auxiliary
+factor of \(f_g\) as well. We obtain
+\[
+  \sum_i (m_i-m'_i)
+       \operatorname{tr}\bigl(P_i\pi_i(g)P_i\bigr)=0
+\]
+for every \(g\) in the finite adelic group.
+
+This last relation isolates an individual finite-adelic
+constituent. For each \(i\), choose a basis of \(\operatorname{im}P_i\)
+and place each basis vector in a separate copy of its representation. In the direct sum of these copies form the tuple
+of basis vectors and take the submodule it generates
+over the complex group algebra. The ambient module is
+semisimple and the representations \(\pi_i\) are pairwise
+inequivalent. The submodule thus contains each isotypic
+component of the tuple. For a fixed \(i_0\) with \(P_{i_0}\ne0\),
+some finite linear combination of group elements acts on
+these bases by the identity for \(i_0\) and by zero for the
+other \(i\). Apply the trace relation to that combination.
+Its only term is
+\((m_{i_0}-m'_{i_0})\dim\operatorname{im}P_{i_0}\).
+This proves equality of the multiplicities for every
+retained constituent.
+
+\paragraph{A nonzero retained summand at the untwisted base.}
+\phantomsection\label{initial-reference-occurrence}
+On the diagonal \(Y_0\) of the prescribed level take its
+cuspidal character spaces at the reference tuple. Its rank and
+signature are \(r=k+m-1\) and \((k+m/2-1,m/2)\). For the two
+levels, take the inverse images in the completed lattice
+stabilizers of the two subgroups and characters in
+\hyperref[the-two-reference-levels]{the two reference levels}.
+At a mark the factor \(\pi_{u_0}\) on the negative line is
+congruent to one modulo \(g_a^2\); the ordered Witt bases
+therefore give those reductions on the original frame.
+Away from the two marks the untwisted tuple has spherical
+lattice stabilizers. On the conjugate copy used for the
+period pairing carry the chosen sharp pair by its
+finite level-frame isomorphism and conjugate the character.
+A subsequent central translation leaves this level and
+character correspondence unchanged. Thus both tests are
+defined on the reference group before selecting a linked row.
+
+Take the sharp character idempotent at the two marks,
+normalized by its compact-kernel Haar mass. Multiply it by
+the marginal Green projectors of \secref{app-i} in turn.
+The split groups are read at the selected degree-one primes,
+with \(f\) quotient factors at each mark. The compact support,
+principal invariance, and unipotent condition at the companion
+mark are satisfied by the explicit triangular subgroups of
+the two reference levels. The rank and weight bounds of
+\secref{sub-3-4} verify the real hypotheses of
+\thmref{marked-trace-theorem}. The full identity contribution is
+positive: the formal degrees, the quotient volume and the
+identity coefficient of the character idempotent are positive.
+Write \(D_{\rm all}\) for its multiplicity. The trace theorem
+gives \(D_{\rm all}\ge(1-\eta)M_{\rm all}>0\), with
+\(\eta=e^{-rf\log r/16}\). For the two bad cylinders
+\(S_0,S_1\), the finite group calculation of \secref{app-i}
+gives identity shares at most \(W_J(g_0),W_J(g_1)\).
+That calculation uses only the finite subgroups, characters
+and labels above. Applying the trace theorem to both
+cylinders and subtracting their union leaves a subspace of
+dimension at least
+\[
+ D_{\rm all}\left(1-\frac{1+\eta}{1-\eta}
+                        [W_J(g_0)+W_J(g_1)]\right)>0
+\]
+at the common cutoff.
+
+A good finite type in this subspace is squarefree in every
+factor. Its local ordinary reference character has rank one
+and its sharp character has positive rank by the finite rank
+calculation for those same induced representations. Hence the
+same cuspidal type also occurs at the ordinary reference
+level. Choose the geometric central idempotent in the
+original finite frame by summing the tensor products of the
+irreducible central projections with the good Green labels.
+Each coefficient is a rational combination of finite-group
+character values, lying in the field generated by a primitive
+root of the order of the finite marking group. The finite
+frame identification maps each group basis element to its
+prescribed residue matrix; transporting the sum therefore
+gives \(e_{\mathcal U}\) of \propref{itemone-m2-02a}
+coefficient by coefficient. Apply the resulting element on
+both original finite actions. The level-frame identification
+intertwines the character averages term by term. On the fine reference tuple
+the full character readings of \propref{itemone-m2-01}
+intertwine these projectors with the original column
+evaluation. Thus the good occurrence just obtained is an
+actual occurrence on that reference tuple. The
+\hyperref[trace-multiplicity-comparison]{two-level trace comparison}
+carries each such type to its prescribed stage readings. The
+nonzero theta statement of \propref{itemone-m2-01} now applies
+to these occurring types before the first localization.
+
+For rationality let \(k\) be the image of the chosen coefficient field under its distinguished complex embedding and \[
+S=\bigcup_t\{\Theta_t(jR_t v):v\in V_t^{\rm rat}\}\subset V .
+\] Here \(V_t^{\rm rat}\) is the rational space of class functions for the tuple \(t\), and \(V\) is the target of the theta periods. The trivial tuple occurs in the union. The set of tuples is finite and each \(V_t^{\rm rat}\) is finite dimensional. Thus images of finitely many rational basis vectors span \(U=\operatorname{span}_k S\). The rank comparison now uses periods. At fixed preliminary field, scale, frame and allowed twist set there are finitely many possible character and marked-set collections. For a representative of each, adjoin a basis of the field of its normalized finite coefficients, roots, critical Hecke ratios and bottom values on finite class lists to the second field request. Reindexing transports that basis prescription. This places the numbers in the field selected before \(z\). The complete grid uses the prescribed character, as checked below. Its stage-zero unramified parameter multiset, on each nonzero spherical component, has \(|\beta|,|\beta^{-1}|\le (Nw)^{(n'-1)/2}\) in rank \(n'\); at inert places the norm is \((Nv)^2\). The \hyperref[indefinite-period]{indefinite period calculation} supplies the normalized doubling identity in that calculation.
+
+At each square choose its bottom triangle from the field condition. Apply the global theta square of \secref{selected} with its matched integral and tower comparison to this very triangle. The characters are \(\mu_t(j+1)\eta^e\) and \(\chi_G(m-i)\eta^e\), \(e=\operatorname{rank}(D,i,j)\bmod2\). The conjugated real embeddings reverse the inequality \(2(A_\tau-B_\tau)<-(a+a')\), giving the required weight gap. At each ramified mark the place splits, the ratio ramifies and the standard additive character is unramified. Choose the auxiliary place over a rational prime splitting completely in \(E\) and outside the common ramification. Push both original Haar measures and domains to their respective models. Real quotient maps \(p,p'\) precede the twist. The bottom functionals factor as \(I_t(P)=\lambda_t J_t(pP)\) and \(I'_t(P')=J_t(p'P')\) with \(J_t\) injective. Choose one \(k\)-linear coefficient functional nonzero on a base-twist finite-adelic evaluation; use it on both sides after division by their common periods \(\Omega,\Omega'\). It gives rational polynomials \(Q,Q'\) with \(\Omega'\lambda_0pQ=\Omega p'Q'\) and \(p'Q'\ne0\). For every \(t\), evaluation where this last vector survives gives \(\lambda_t/\lambda_0\in k^\times\). Descent from the top in \hyperref[theta-square]{the global theta square} contributes only away units and nonzero critical Hecke ratios in this field, so \(c_t/c_0\in k^\times\) for the product of square constants.
+
+At \(C_F\ge6510\) the nonzero real core period of \secref{d3}, core surjectivity, and ascent give one pair of real vectors whose finitely many test forms \(\psi_b\) separate \(V\). In the prescribed row volume the projected and unfolded formula reads \(\iota(z_t)c_t\psi_b(\Theta_tjR_t v)=\kappa a_{t,v,b}\) with \(a_{t,v,b}\in k\), \(\iota(z_t)\) a root of unity and one \(\kappa\) for the row. The idempotent fixes the theta image, extending the formula from the good projection to all prescribed inputs. If \(\kappa=0\) separation gives \(S\subset\{0\}\); otherwise multiply \textbf{all} tests by \(c_0/\kappa\) to obtain field-valued tests on \(S\). Transfer a conjugate embedding by conjugating both the scalar action and values, and return along the actual group identification. Choose a maximal complex-independent sublist of the image vectors. Its values under the tests have an invertible square minor over \(k\), so all coordinates of each vector in \(S\) in this basis lie in \(k\). This proves injectivity of \(\mathbb C\otimes_k U\to V\) on the restricted \textbf{first untwisted core}.
+
+\subsection{Hecke occurrence and Frobenius at one localization}
+
+\label{d.5.-hecke-occurrence-and-frobenius-at-one-localization}
+
+\phantomsection\label{d5}
+
+The external level \(v\) is prescribed before the core; the strict local level \(l\) is a later object of the construction. In the common eventual range, fix the column, initial level, state and that \(l\), including its auxiliary level \(A\), principal level \(M\), character \(C_1\) and ordered tuple \(\mathbf t\). For every request \(b:\lambda\mapsto\{\text{finite subsets of }\mathbb C\}\) the following construction gives \(L,Sp,Au\) where \(Sp\) puts \(b(\lambda)\) in each active coefficient fraction field under the specified embeddings, \(Au\) uses \textbf{the maps of \(Sp\)}, and every residual row representation is semisimple with open kernel. Indeed the local coefficient field is the compositum of the joint Hecke splitting field, the inverse images of the finitely many requested elements under \(\overline{\mathbb Q}_{\ell_\lambda}\simeq\mathbb C\), the local bridge/roots field and the twist-ring field. The index is \((j,\lambda,\mathfrak m)\) for the actual maximal ideals of the integral Hecke algebra. Project the integral module onto that residue-ideal summand and use the given integral operator action. Each occurring finite type decomposes into isotypic constituents; equality of the scalars of all split generators assigns a unique point to a constituent in its support. Equality of the rational and complex localized dimensions gives occurrence at every actual point. If an integral rank-\(r\) realization of the signature exists, reduce through these very maps and semisimplify. Equality of the characteristic polynomials on dense good split Frobenii gives independence of the witness after reduction. Where none exists the trivial residual representation is permitted; an occupied good nonbase signature used in the export supplies its own integral witness.
+
+One sufficiently large request forces the required conclusions on every realization. From the finitely many simultaneous eigensystems of each column and place, the entries of stable integral models and of splittings into absolutely irreducible constituents specify \(b_O,b_S\). Use the preceding construction to build a reference at \(b_O\cup b_S\). For the finite old fiber over \((j,\lambda)\) let \(G_i\) be images of a \(\mathbb Q_{\ell_i}\)-basis of its coefficient field and \(R_i\) the finite roots for the specified wild block polynomials at each live index (empty where unnecessary). Then \[
+ b_*(\lambda)=b_O(\lambda)\cup b_S(\lambda)\cup
+ \bigcup_{1\le j\le m}\ \bigcup_{i\in\mathrm{locs}_0(j,\lambda)}(G_i\cup R_i).
+\] A target containing these coordinates transports the old Hecke readings, constituent models, cyclotomic inertia and split block polynomials. Thus it has integral models, absolute splitting and the wild choices at all live indices. Its local length is \(\ell_{\mathcal O_i}((V_i^+\cap(\Lambda_i+V_i^-))/(\Lambda_i\cap V_i^+))/\ell_{\mathcal O_i}(\mathcal O_i/\ell_i\mathcal O_i)\), with \(\Lambda_i\) its own integral lattice image and \(V_i^\pm\) the sums over its good and remaining Hecke points. The class-sum and first-term identities compare the two projected lattices with the prescribed initial level lengths through these same maps. The sum over the actual fiber is \(\eta'_{j,v'}=\eta_{j,v}\) at every identified place and \(1\le j\le m\) (zero off the admissible support). For an incoming request \(b_0\) build at \(b_0\cup b_*\), pointwise. Restricting a request changes only a containment proof, so both conclusions hold on the very same coefficient field, specified embeddings and automorphisms and residual representations. No finiteness of the \emph{support} of the request is needed.
+
+On this member write \(L_0\subset L_c\) for the smaller coefficient field, \(d_0=\lfloor n_V/2\rfloor\) for the shift determined by the ambient rank \(n_V\), and \(\mu_j\) for the \(j\)-th fixed twisting character. One can take \(S_b=\bigcap_{i\text{ active}} S_{0,i}\) with the nonempty index type of the active application. For every occurring good \((j,\sigma)\), the definite type supplies an eigenvector in its complex component. Pick a coefficient-field linear functional nonzero on a coordinate of this vector and apply it to all coordinates. Rationality of all operator equations, idempotent and level-character constraints produces a nonzero vector of the prescribed rational \(\mathrm{good}\) satisfying all equations simultaneously. At every split \(P\notin S_b\), with \(q=NP\) and the Frobenius multiset \(A_{\sigma P}\) of the supplied local reading, \[
+\iota_\infty(e_{j\sigma kP})=
+q^{k(r-k)/2}e_k\!\left(\{\beta^{-1}\mu_j(P)^{-1}q^{-d_0}:\beta\in A_{\sigma P}\}\right)
+\qquad (1\le k\le r).
+\] The fixed table is transported with the core's row and both level characters. The side-specific integral comparison at fixed \(i\) requires \(P\notin S_{0,i}\). The same-signature, same-reading equality supplies the Frobenius input to the determinant and ray-character comparison in \secref{sub-3-4} on this row. Fix the index, Selmer-set hypothesis, tolerance, full ranks, both bases, and arbitrary finite exclusions. The square presentation and coefficient estimate yield one conductor set, order and ray character simultaneously for every power prime to \(\ell_i\). For several active indices, add previously chosen supports to the exclusions before each choice. Distinct auxiliary Frobenii and tame inertia readings are imposed in one finite quotient; conjugation at a conjugate prime changes the local cup-product sign with the same normalization unit. These choices precede transport to the second pass.
+
+\subsection{Twists at the prescribed level}
+
+\label{d.6.-twists-at-the-prescribed-level}
+
+\phantomsection\label{d6}
+
+On the enlarged base take the pointwise unions of the additional field requests and the norm exclusions with those of the column. Lift this seed, keep the original initial level datum and frame, and use the equality of the old and new marked weight places. The new start is the supported alternative. More precisely, on \(z'\) the extended finite reading, its group/weight/geometry/core proofs, and the standard-reading extension identify the old data needed at the new initial level. The rationality, cusp and finite-level implications are used at \textbf{that} \(P',x_1,l_A\). The rational-row test quantifies over supported starts with the same group, embedding, field inclusion and matching assumptions; the nonempty twist support now needs the avoidance condition and ramified-place matching. The \hyperref[theta-square]{global theta comparison} applies on the field-selected triangle and \hyperref[indefinite-period]{the period calculation} supplies the bounded stage-zero parameters. The rational normalization in \secref{d4} was obtained at the untwisted datum. Passage from \(P\) to \(P'\) uses the carried level, \(\mathrm{Ext}\) and the weight-place equivalence; the final comparison reads \((Q,k',\psi)\) on the new column by the prescribed power and not by a new choice of ray character. The pass returns a supported start with its third level of the construction. Complete the ambient, divisor and theta stages on that state. The two integral comparisons give a specialization valid for every allowed power on \textbf{one second core}.
+
+The grid at the linked comparison needs a second set of finite data beyond the tuple characters and their marked sets. Preserve the starting grid's distinguished place \(v_0\), its lift \(w(v_0)\) and the \textbf{ordered} characters \((\chi_H(a+1))_{a<m}\). There are finitely many lifts at the prescribed prime; after fixing a character with that infinity type, the other possibilities differ by a character of a fixed finite ray group with the prescribed level at the marks. For each realized pair of keys request a rational basis of the two fields carrying the finite coefficients and the square norms/ratios. Their union is finite before the full row field is chosen. The target containing this union inherits the coefficients on its own frame by equality of keys. The fixed field determines the starting grid. The full field may enlarge. For all \(C_F\ge C_1\) the four grid cutoffs may first be combined (grid range \(\varepsilon_0=1/100\)), then take the maximum with the functional cutoff \(C_0\) and use \(c_{\rm Dep}=\max(C_0,C_1)\). This gives the correct grid for the bundle's own scale, field, character, and starting grid. The tests for abstract row rationality and those of the completed grid may be different.
+
+\begin{result}{Lemma}{Transport of the fitted grid}
+\label{transport-marked-grid}
+
+Fix the common initial level datum, frame, scale, allowed tuple characters and prescribed level of \secref{d6}. Once the field requests for that initial level datum have been met on the supported second core, let \(p\) be any of its admitted linked points and \(G_0\) its starting grid at \((1,c_F,b)\). There is a full grid \(G\) on this point with the marked place, the lift map and the ordered characters of \(G_0\). Its field and local parameter identifications hold on its own tests, including their phases, jets, bottom evaluations and square conditions.
+
+\end{result}
+
+\emph{Proof.} Keep the two sets of finite data in \secref{d6}. For a representative of each realized pair use the field of its test coefficients and the field of its square conditions. On the target the common initial level datum and the transported frame identify the two level frames. Equality of the ordered character tuples and marked sets supplies a reindexing \(t\mapsto\iota t\) with the same character and conductor set \(Q(t)\) for each target tuple. At the base tuple both characters are trivial, so injectivity on the representative's tuples gives \(\iota\mu_0'=\mu_0\). Frame equality also identifies the primes defined by divisibility in that frame. Thus the representative place and lift map still avoid every required support on the target. Copy them and the ordered \(\chi_H\) to the target grid. Keep the Hermitian spaces, lattices and their orthogonal arrows at the positive grid vertices and tops. Form the target's first core vertex by adjoining the unit line to its own \(Y_0\) and taking the corresponding direct-sum lattice. Its rank increases by one and its negative index is unchanged, by evenness of \(m\). This handles the corner where arbitrary base lattices cannot simply be identified.
+
+Build the target Weil actions from its given row models and chain, with the standard additive character of sign \(-1\). This character is fixed by its trace normalization. On each definite arrow the source and target spaces and their two splitting characters now agree. Take the representative oscillator action there, and use the target row action on the remaining arrows, in particular its prescribed \(\mu\)-arrows. The joint Weil datum thus restricts to the required original row models. At the definite vertices carry the representative's finite frames, isometries and top embeddings through the identified spaces and lattices. At the terminal \(X\) corner the level-one self-dual comparison gives equality of the lattices: in both directions the rational vector satisfies the same dual integrality test. Carry the vacuum, its normalization and the evaluation coefficients on the definite pairs. The defining equations for a standard frame, its last column and for a vacuum are preserved under these identifications. This exhibits the framed agreement used to compare tests.
+
+For any target test take a representative for its corner coset. In its two integral frames this is a matrix of integral finite adeles. In the original Hom lattice choose a matrix with these entries modulo the common modulus. Indeed this lattice is locally free at every finite prime, and its reduction modulo the modulus surjects onto the product of those finitely many reductions by the Chinese remainder theorem. Its class is one original coset. At each place the two framed centers differ by an element of the subgroup defining the local ball, hence define equal coset sets, also at the places of exponent zero. The other corners have the same Hom lattices, so use their original-coordinate cosets. The local grids, levels and initial tensors agree for all tuples under the chosen reindexing. The ordered partial Fourier transforms use the same character, uniformizer, depths, measures and order, giving equal transformed tests. On their supports the phases and the contractions that compute each jet coefficient agree termwise. At the bottom the compared models, vacua and evaluations on the definite pairs agree. The square predicates use the same base characters, two twists and toric tests, so each realization of those predicates transports with its normalization.
+
+The requested rational bases thus suffice for both fields in the embedding of the supported core. On \(p\) itself equality of the marked place and ordered characters carries the starting field condition, and equality of the lift map and ordered characters carries the local parameter tie. Use the twist-place, conductor, power and compatibility conditions on this same \(p\) to fit the full grid. The four eventual bounds for the construction are taken before \(p\) and \(G_0\). This construction preserves the prescribed external level and works for every admitted starting grid on that level.
+
+Unfold the volume identity on that core in its own gauge, identifying the mass of its standard lattices with \secref{d2}. Form \(Y\) from it. Its stage equality identifies the original \(v\), hence the exact \(T_u,\pi_u\), weights and code. The record has \(\Delta=\mathrm{Delv}(s,c_D)\), \(\eta_F=6x^{-C_F}\), the required zero coefficients at \(\mu_0\), positive denominators, spanning lattice, separate tame types, Minkowski divisibility and both inclusions at \(T_u\) with a nonzero clearing integer. The integral comparison uses its \(E_p\) and local inclusion wherever the local test set is nonempty. The norm choice and theta data agree by equality of the dependent pair. Hence power one gives \(\mathrm{tw}\) while the selected integral data retain all powers. At \textbf{any} qualifying integral datum \(p\), substitute that pair and install its divisor lattices to obtain the built point \(\beta\). For the passage from this datum to the weighted point, use \propref{itemone-m2-13} on its supported row. The two measured levels of \propref{itemone-m2-14} use the resulting kernel, spectrum and reciprocity to give the common real data. Carry the bundle along the identification with \(p\) and its associated integral lattices. The transport retains the rational period maps of the member and their reference lattice. Their norm comparison is proved in \lemref{period-map-height}. The middle threshold can be taken \(\ge10\), \(c_D\ge0\), \(c_h\ge402\). Enlarge the scale cutoff for size, \(X'\le W_u\) and \(1\le w''\) before choosing \(p\). This produces an integral datum of the specified kind on every such \(v\).
+
+For the family, the resulting local lattices differ from the spanning ones at only finitely many places. The product of their clearing integers preserves the rational span and rank. The projection and dimension calculation on the untwisted member
+is given below.
+\phantomsection\label{family-stabilizer-bound}
+The stabilizer lcm uses the ranks \(\{k+j(t+1):1\le j\le m\}\cup\{r+mt,r+(m-1)t,r+t\}\), all at most \(N_R(m)=k+m(t+1)\). Put \(v=fN_R(m)\ge2\), \(d=2v\). Each stabilizer embeds in \(\mathrm{GL}_d(\mathbf Q)\) by restriction of scalars, adding a trivial summand if necessary. Minkowski's exponent bound for its order at any prime \(p\) is \(\sum_{i\ge0}\lfloor d/(p^i(p-1))\rfloor\). Since \(p\le2(p-1)\), the sum is at most \(\sum_{i\ge0}\lfloor 2d/p^{i+1}\rfloor=v_p((2d)!)\). Thus their lcm divides \((4v)!\), including its \(2\)-primary part, and \(\log D_\Gamma\le4v\log(4v)\le12v\log v\). With \(\mathrm{CYL}=9\) and \(\mathrm{CTu}=\max(11,16+3\max(5,10))=46\), the \(T_u\) bound supplies \(\mathrm{level\ size}\) on precisely these same records. Take the maximum cutoff before all scale indices and words \cite[{Lecture I, §1, Theorem 1}]{serre-finite-groups}.
+
+\subsection{The rank at the untwisted level}
+\label{small-level-projection}
+
+Take the smaller level from the linked construction of \secref{d6}.
+Write \(Z_j^0=\operatorname{im}\Theta_j^*\), where \(\Theta_j\) is
+the period adjoint for \(\mu_0\) with target \(M_j\), and set
+\(d_{Z,0}(j)=\dim_{\mathbf C}Z_j^0\). The number \(D_0\) is the
+cardinality of the indexed basis of the arithmetic base space.
+
+\begin{result}{Proposition}{Projection and rank at the untwisted level}
+\label{small-level-rank}
+On the selected linked family, the period adjoint at the untwisted tuple
+is surjective, and \(d_{Z,0}(j)=D_0\) for \(1\le j\le m\).
+The conclusion holds beyond a single cutoff for the family.
+\end{result}
+
+\begin{proof}
+Fix the family, its scale, and a selected member at this scale. Use the
+weighted point for the integral datum of that member. Its companion
+forms, the selected subspaces, and the period and divisor identifications
+are carried together through the identification with the original
+point in \secref{d6}. In particular, the smaller-level identification
+carries its untwisted tuple to the member's \(\mu_0\). The characters of
+the companion forms are exhausted by this tuple and the tuples attached
+to the marked places, with the same identifications at those places.
+At each stage the geometric realization first compares the reference
+tuple and then extends the comparison to the finite tuple list with
+the same evaluation constants. Absorb the common unit-modulus scalar
+into these constants. The resulting equivariant evaluation defines
+the geometric forms with phase \(1\). The companion carries this
+normalization and the same smaller level to the divisor.
+
+The primitive comparison uses the equality of the multiplicities on the
+matched finite representations and transfers their Hecke eigenspaces at
+the smaller level. The partition into the matched spectral classes is
+orthogonal. The base class and the corresponding lift class have the
+same dimension, since their multiplicity spaces agree at this level.
+The real model uses the chosen invariant positive forms and their
+rational Gram matrices, and transports the separated finite types and
+the Hecke-stable rational subspaces to this same divisor.
+\hyperref[trace-multiplicity-comparison]{The multiplicity comparison}
+and the positive scalar calculation of
+\hyperref[indefinite-period]{the indefinite period}
+are used on this model.
+
+Fix \(j\). Over the selected coefficient field \(K\), write \(V_j\)
+for the ambient space of forms. Write \(\rho_j\) for the unitary
+action of the finite level group and \(X\) for its finite list of
+selected irreducible characters. With the smaller-level character
+\(\psi_0\), the lift side uses \(\eta=\psi_0^{-1}\). Its projector
+and the projector onto good types are
+\[
+ e_P=\frac{1}{|P_0|}\sum_{h\in P_0}\eta(h)^{-1}\rho_j(h),
+ \qquad
+ e_G=\frac{1}{|G|}\sum_{g\in G}
+       \sum_{\chi\in X}\chi(1)\chi(g^{-1})\rho_j(g).
+\]
+In the first sum, reindexing by a group element shows that the image
+has character \(\eta\), and the sum acts by the identity on that
+character space. Inversion and unitarity give self-adjointness.
+Irreducible character orthogonality gives the second projector, which
+commutes with the first by centrality. Put \(G_j=\operatorname{im}(e_Pe_G)\).
+Let \(Z_j\) be the intersection in \(G_j\) with the selected rational
+lift subspace. In the complexification this is the intersection of
+\(G_j\) with the image of the adjoint of the normalized analytic lift.
+Indeed the rational tests identify the lift kernel over \(K\). Taking the
+orthogonal complement in the rational Gram matrix gives its adjoint
+image over \(K\), and the commuting type and level projectors give this
+intersection. The good-type metric is the pullback of the ambient
+metric with the positive factor \(|P_0|^{-1}\).
+
+Write \(i_P,i_G,i_Z\) for the inclusions of
+\(\operatorname{im}e_P,G_j,Z_j\) into \(V_j,V_j,G_j\), respectively,
+and use \(p_P,p_G,p_Z\) for their Hermitian retractions. For an
+inclusion with coordinate matrix \(U\) in a metric \(H\) the
+retraction has matrix \((U^*HU)^{-1}U^*H\). Since \(i_Pp_Pi_G=i_G\)
+and \(p_Gi_G=p_Zi_Z=1\), the smaller-level projection
+\[
+ \pi_j=p_Zp_Gi_P
+ \quad\text{satisfies}\quad
+ \pi_jp_Pi_Gi_Z=1 .
+\]
+Here \(p_Z\) uses the restricted good-type form. Its positive scaling
+cancels from the formula for the retraction. In particular
+\(i_Pp_Pi_Gi_Z\pi_j\) is the orthogonal projection of the level space
+onto the embedded \(Z_j\).
+
+Let \(L_j\) be the normalized analytic lift in the fitted real model and
+\(\mathcal W_j\) its smaller-level target weight space. The finite
+type comparison gives
+\(L_j(G_j)\subset\mathcal W_j\) and \(L_j^*(\mathcal W_j)\subset G_j\)
+after complexification. On the orthogonal summand of \(\mathcal W_j\)
+with spectral label \(c\), the indefinite period identity gives
+\[
+ L_jL_j^*w=\lambda_{j,c}w,\qquad \lambda_{j,c}>0
+ \quad\text{if the summand is nonzero}.
+\]
+For \(w=\sum_c w_c\) in this target, each
+\(\lambda_{j,c}^{-1}L_j^*w_c\) belongs to the complexification of
+\(Z_j\) when \(w_c\ne0\). Their sum maps to \(w\). The restriction is
+injective, since for \(z=L_j^* w'\) with \(L_jz=0\), adjunction
+gives \(\|z\|^2=0\). The prescribed weight frame spans
+\(\mathcal W_j\) and is independent by its Gram comparison. The
+rational lift tests on the fitted model separate \(\mathcal W_j\)
+and give values in \(K\) on its frame and on the rational lift vectors.
+The matrix of tests on the
+frame has full column rank, so solving on a nonzero square minor
+expresses the lift vectors in that frame over \(K\).
+The resulting coordinate matrix \(B_j\) is invertible because the two
+frames identify the same complex space. The base row has the same
+comparison, using its base frame and the base period scalar. At the
+untwisted tuple its coordinate isomorphism in its own frame is the
+identity.
+
+The smaller-level source chart is the given rational identification
+with the forms of the divisor, extended through the chosen complex
+embedding. Its coordinate vectors are a basis of the complex level
+space by the fitted forms comparison. On the target, let
+\(\iota_j\) send the weight coordinates
+to the prescribed basis of \(M_j\). The model of \(M_j\) in the real
+weight space is injective by its positive Gram comparison. In that
+model the divisor period of a level vector \(x\) equals \(L_jx\), with
+the phase of the normalized lift equal to \(1\). If the real comparison
+uses the conjugate embedding, conjugate the scalar actions in both
+charts before comparing their coordinates. On a smaller-level vector the good-type projector may be
+inserted before applying \(L_j\). In fact, \(L_j\) intertwines
+the two Hecke actions and its image at this level is fixed by
+the good-type projector on the target. Let \(x_0\) be the
+difference between \(x\) and the embedded vector with
+coordinates \(\pi_jx\). It is orthogonal to \(Z_j\).
+Now \(L_jx_0=L_j(e_Gx_0)\) belongs to \(\mathcal W_j\), so
+there is \(z\in Z_j\otimes_K\mathbf C\) with \(L_jz=L_jx_0\).
+Since \(z\) is in the adjoint image, \(L_j(z-x_0)=0\)
+implies \(\langle z,z-x_0\rangle=0\). As \(x_0\perp Z_j\),
+we obtain \(z=0\) and \(L_jx_0=0\).
+We may therefore compare the two realizations on each level
+coordinate vector, with the same scalar convention in both
+charts. Extending the rational equation complex linearly gives
+\[
+ \Theta_j=\iota_j B_j\pi_j .
+\]
+The image contains the complex basis of \(M_j\), and hence
+\(\Theta_j\) is surjective. For a zero target surjectivity is automatic.
+
+Let \(E_c\) be the \(K\)-space of base coordinates with spectral label
+\(c\), and let \(W_{j,c}\) be its counterpart in the weight coordinates.
+The untwisted base comparison transports the direct decomposition
+at the smaller level to the \(E_c\). The lift comparison transports
+the direct decomposition at stage \(j\) to the \(W_{j,c}\). These
+maps are the base and lift coordinate isomorphisms just proved.
+The matched dimensions \(\dim_K W_{j,c}=\dim_K E_c\) give
+\[
+ \dim_{\mathbf C}M_j=D_{\rm base}=\sum_c\dim_K E_c .
+\]
+Here \(D_{\rm base}\) is the dimension of the base coordinates. This
+calculation uses the prescribed stage basis furnished by the divisor
+identification.
+
+To count the base coordinates, take the spherical eigenvalues of each
+finite type \(\sigma\) on its unramified fixed vectors. The spherical
+operator at each allowed place acts there by a scalar. Transport of
+the finite frames identifies these scalar actions on the base and the
+lifts, with the dual Hecke labels on the base side. The base part of
+\(\sigma\) occurs at one of the two fitted levels. Each orthogonal spectral block is a sum of full spherical Hecke
+eigenspaces. A nonzero vector in the base part of the finite type,
+read in the base Hilbert space, has its full good-place eigensystem. If no spectral summand carried that eigenspace,
+adjoint-closedness of the spherical operators would make this vector
+orthogonal to each summand, since each different eigenspace is
+distinguished by one of the normal operators. Their sum at this
+level contains the vector. Thus its eigenspace is
+carried by some spectral label \(c(\sigma)\). The finite type
+identifications put the image of every base index of type \(\sigma\)
+in that summand. To check the dimension count, let
+\(\mathcal L\) be the smaller-level subspace in the real base Hilbert
+space, and write \(\mathcal L_c\) for its intersections with the
+orthogonal spectral summands. These are the complex spaces represented
+by \(E_c\), so \(\dim_{\mathbf C}\mathcal L_c=\dim_K E_c\).
+Write \(e_E\) for the injective base evaluation, \(T_{\mathrm{tens}}\)
+for the tensor-product identification from multilinear to linear
+forms in the ambient model, and \(J_0\) for the arithmetic base chart onto
+the smaller-level base space in that model. The definition of
+\(\mathcal L\) gives
+\(T_{\mathrm{tens}}e_E(\mathcal L)\subset\operatorname{im}J_0\).
+Thus \(J_0^{-1}T_{\mathrm{tens}}e_E|_{\mathcal L}\) is a linear
+injection into the arithmetic base space, whose prescribed basis has
+\(D_0\) vectors.
+
+Each arithmetic basis vector reads as the evaluation of a vector of
+\(\mathcal L\). Choose these preimages in their labeled summands
+\(\mathcal L_{c(\sigma)}\). They are linearly independent because their
+images are the original basis. For \(n(\sigma)\) the number of
+base indices with label \(\sigma\), this proves
+\[
+ \sum_{\sigma:c(\sigma)=c} n(\sigma)\le \dim_{\mathbf C}\mathcal L_c,
+ \qquad
+ \sum_c\dim_{\mathbf C}\mathcal L_c\le\dim_{\mathbf C}\mathcal L\le D_0.
+\]
+Every base index occurs once in the left-hand counts. Summing forces
+equality in each term, including empty fibers, and hence
+\(D_{\rm base}=D_0\).
+
+Surjectivity of \(\Theta_j\) implies injectivity of \(\Theta_j^*\).
+It follows that \(d_{Z,0}(j)=\dim_{\mathbf C}M_j=D_0\).
+All comparisons used the same selected member. After fixing the
+family, take the maximum of the cutoffs for its construction and
+comparisons and \(x_1+1\), where \(x_1\) is the family's initial scale.
+This choice precedes the scale, the selected index, and the stage.
+\end{proof}
+
+\subsection{Primitive sublattices of a definite Hermitian lattice}
+\label{primitive-hermitian-sublattice-mean}
+
+In this subsection \(E/E^+\) is unramified at all finite
+places. Put \(R=\mathcal O_E\), \(\ell=\log_2(2f)\), and
+write \(\mu_j\) for the mass of the standard definite
+self-dual genus of rank \(j\). For an integral lattice
+\(L\), let \(D(L)=L^\#/L\) and \(d(L)=|D(L)|\).
+The mass is the sum, over the indicated isometry classes, of the
+reciprocals of their automorphism group orders. In a finite
+fiber over a class with automorphism group \(G\), the
+sum over the fiber orbits of \(1/|\operatorname{Stab}_G|\)
+is the size of the fiber divided by \(|G|\).
+
+\textit{Integral lattices in a fixed space.}
+A rank-\(j\) projective \(R\)-lattice has at most
+\(a^{j+\ell}\) sublattices of index \(a\). At a prime
+with residue cardinality \(q\), triangular normal form
+counts the lattices of colength \(b\) by summing
+\(q^{\sum_{i=0}^{j-1}i b_i}\) over \(\sum_i b_i=b\).
+This sum is at most \((1+q+\cdots+q^{j-1})^b\le q^{jb}\).
+If \(p^c\) is the \(p\)-part of \(a\), distribute its
+\(c\) units of exponent among at most \(2f\) primes of
+\(E\). The possible colengths are then determined by
+the residue degrees. The extra factor \((2f)^c\) is
+at most \(p^{c\ell}\).
+
+At a split place a maximal integral lattice consists
+of mutually dual lattices in the two components. At
+an inert place a maximal integral lattice has all
+diagonal valuations zero, or one valuation one and the
+rest zero. Indeed, split off each vector of unit norm.
+A Hermitian form over the quadratic residue extension
+that is nonzero has a vector of nonzero norm, using
+surjectivity of the residue trace for the off-diagonal
+term. When the remaining form is divisible by the
+uniformizer \(\varpi\), its reduction after division by
+\(\varpi\) must be anisotropic. A nonzero vector in its
+zero locus would give an integral enlargement after
+division by \(\varpi\). Over the residue field an
+anisotropic Hermitian form has dimension at most one,
+by surjectivity of the residue norm. Unit diagonal
+entries are equivalent under the unramified local norm
+on units. This proves uniqueness of the maximal genus
+in a fixed definite space, with its local form determined
+by the determinant class at each inert place.
+
+If \(M\) is maximal in a definite space of rank \(j\),
+its discriminant order \(b_0\) is the product of \(q^2\)
+at the inert places where the valuation one occurs.
+Here \(q\) is the residue cardinality in \(E^+\).
+The maximal-lattice mass formula gives its mass as
+\(\mu_j\) times the product of the local factors
+\((q^j-(-1)^j)/(q+1)\) at those places. Each factor is
+at most \(q^j\), so the mass is at most
+\(\mu_j b_0^{j/2}\) \cite[Props.~4.4--4.5]{gan-hanke-yu}.
+Every integral lattice of discriminant order \(n\)
+lies in a maximal integral lattice, since any integral
+enlargement lies in its finite-index dual. Its index
+in a maximal enlargement is \(a\) with \(n=b_0a^2\).
+Apply the weighted fiber identity to pairs consisting
+of a lattice and a maximal enlargement. Projection
+onto the first lattice counts each class at least
+with its original weight. Projection onto the
+maximal enlargement bounds the same sum by
+\(\mu_j b_0^{j/2}a^{j+\ell}\le\mu_j n^{(j+\ell)/2}\).
+
+For fixed \(j,n\), consider rank-\(j\) subspaces of a
+definite ambient space that contain integral lattices
+of discriminant order \(n\). For each such subspace the
+product of the inert primes at which the maximal
+lattice is nonunimodular has norm \(b_0\mid n\). This
+ideal determines the finite determinant classes of
+the subspace. The archimedean signatures are all
+positive. Landherr's classification, followed by Witt
+extension in the ambient space, therefore gives at
+most one subspace orbit for each such ideal
+\cite[pp.~246--247]{landherr-hermitian}. The same
+rational-prime distribution used for the index count
+bounds the number of ideals of norm \(a\) by \(a^\ell\).
+Thus there are at most \(n^{1+\ell}\) subspace orbits.
+
+\textit{Gluings across a definite subspace.}
+Fix a rank-\(j\) subspace \(U\) and let
+\(W=U^\perp\) have rank \(s\ge1\). For an integral
+lattice \(L\) put \(A=L\cap U\) and \(B=L\cap W\).
+The two projections embed \(L/(A\oplus B)\) into
+each of \(D(A)\) and \(D(B)\), since a vector with
+one projection in the corresponding intersection is
+itself in \(A\oplus B\). If the subgroup has order
+\(c\), then \(d(A)d(B)=c^2 d(L)\).
+As \(c\le d(A)\), we have \(d(B)\le d(A)d(L)\).
+
+The projection of \(L^\#\) to \(U\) is \(A^\#\).
+Indeed, duality for the projected lattice gives
+\((\operatorname{pr}_U L^\#)^\#=L\cap U\).
+If \(D(L)\) is cyclic, \(A^\#/\operatorname{pr}_U L\)
+is a quotient of a cyclic module. Also
+\(\operatorname{pr}_U L/A\cong\operatorname{pr}_W L/B\),
+which is a submodule of \(D(B)\).
+The module \(D(B)\) and each of its submodules are
+generated by at most \(s\) elements, by the local
+elementary divisors and the Chinese remainder theorem.
+It follows that \(D(A)\) needs at most \(s+1\)
+generators. For fixed \(A,B\), an integral gluing is
+determined by its image in \(D(A)\oplus D(B)\), as
+the lattice is the inverse image of that submodule.
+Every submodule there can be generated by \(2s+1\)
+elements, allowing zero entries. There are thus at
+most \((n X)^{2s+1}\) gluings when \(d(A)=n\) and
+\(d(L)=N_0\), where \(X=nN_0\).
+
+In the mass-weighted count of primitive sublattices,
+first sum over the at most \(n^{1+\ell}\) orbits of
+the spans \(U\). A primitive sublattice with span \(U\)
+is the intersection \(L\cap U\). Its stabilizer in
+the rational unitary group acts by the product of the
+unitary groups of \(U\) and \(W\). For each such span
+apply the fiber identity to \(L\mapsto(A,B)\).
+The \(A\) mass sum is at most
+\(\mu_j n^{(j+\ell)/2}\), and the \(B\) mass sum over
+orders at most \(X\) is at most
+\(\mu_s X^{1+(s+\ell)/2}\). Multiply by the bound on
+gluings. Since \(n\le X\), the unnormalized primitive
+count, for any genus of cyclic discriminant order
+\(N_0\), is at most
+\[
+ \mu_j\mu_s n^{j/2}X^{(9s+8+4\ell)/2}.
+\]
+
+\textit{Normalization at the selected split prime.}
+In the self-dual quotient by the primitive isotropic
+flag of a row, the vector of norm \(-T_u\) is primitive.
+Its pairings take every value in \(R\), by self-duality
+and primitivity. If \(L_\Lambda\) is the orthogonal
+complement lattice, projection of the quotient lattice
+onto the complement gives \(L_\Lambda^\#\). Modulo
+\(L_\Lambda\) this is the pairing ideal modulo
+\((T_u)\), so \(D(L_\Lambda)\cong R/(T_u)\).
+The quotient by the isotropic flag here is unimodular:
+locally one extends a basis of the primitive isotropic
+sublattice to pairs whose mutual pairing is perfect.
+Subtracting a multiple of the Hermitian Gram matrix
+from the second frame makes it isotropic. The multiplier
+can be chosen with trace one, since the quadratic
+extension is unramified. The resulting hyperbolic
+summand is unimodular, so its orthogonal lattice is
+self-dual.
+
+At a conjugate pair of places over \(T_u\), keep one
+component of \(L_\Lambda\) fixed and enlarge the other
+to its dual. This is a specified self-dual enlargement.
+The component that was enlarged had index \(T_u\),
+since each component of \(D(L_\Lambda)\) has order
+\(T_u\). Conversely, in a self-dual lattice the
+choices of this sublattice are the hyperplanes in a
+space of dimension \(k\) over \(\mathbb F_{T_u}\).
+The construction leaves the lattice unchanged away
+from \(T_u\). The self-dual genus is the standard one,
+and the specified enlargement is unique once the
+conjugate places are ordered. Hence the fiber identity
+gives the mass of the row complement genus as
+\[
+ \mu_k\left(\frac{T_u^k-1}{T_u-1}\right)^f
+ \ \ge\ \mu_k N_T^{k-1}.
+\]
+
+\textit{The sharper mean in corank one.}
+Suppose \(A=L\cap U\) has rank \(j=k-1\) and determinant
+\(d\). In this genus \(T_u L^\#\subseteq L\). For the line
+lattice \(B=L\cap U^\perp\), put \(B'=\operatorname{pr}_{U^\perp}L\).
+Then \((B')^\#=L^\#\cap U^\perp\), and
+\(B\subseteq (B')^\#\subseteq T_u^{-1}B\).
+As \(T_u^{-1}B/B\cong R/(T_u)\), there are at most \(N_T^2\)
+choices for \((B')^\#\): at each prime of exponent \(e\)
+there are \(e+1\) intermediate ideals, at most the order of the
+local quotient. Once \(B'\) is given, fix a generator of the
+cyclic module \(B'/B\). A lift of this generator to \(L\), modulo
+\(A\oplus B\), is specified by a residue in \(A^\#/A\).
+The lift and \(A\oplus B\) generate \(L\). Thus there are at most
+\(N_T^2d^2\) gluings for each pair \(A,B\).
+
+The sum of the rank-\(j\) masses over the possible span orbits
+admits a sharper estimate than the product of the two separate
+bounds above. If the maximal discriminant order is \(d_0^2\),
+then \(d_0\mid d\) and the index in a maximal lattice is \(d/d_0\).
+The mass at that span is at most \(\mu_j d^j(d/d_0)^\ell\),
+by the maximal mass and index bounds. The inert places are
+specified by an ideal of norm \(d_0\) in \(E^+\), with at most
+\(d_0^\ell\) possibilities. Multiplying cancels \(d_0^{-\ell}\).
+Summing over \(d_0\le d\) gives at most \(\mu_j d^{j+\ell+1}\).
+On the complementary line the maximal mass factor
+\((q-(-1))/(q+1)\) is one at every inert place. For each maximal
+lattice, all sublattices of determinant at most \(dN_T\)
+are obtained by multiplying by integral ideals of norm at
+most \(dN_T\). Their count is at most \((dN_T)^{1+\ell}\).
+The weighted sum over line-lattice classes is therefore at
+most \(\mu_1(dN_T)^{1+\ell}\).
+
+Multiplying these estimates by \(N_T^2d^2\) and dividing by
+\(\mu_k N_T^{k-1}\) bounds the mean of the primitive lattices
+in the selected row genus by
+\[
+ (d/N_T)^{k-1}\frac{\mu_{k-1}\mu_1}{\mu_k}
+ d^{\ell+3}N_T^2(dN_T)^{\ell+1}.
+\]
+In the consecutive-rank mass formula of \S\,5.6, the last
+factor and Stirling's inequality give
+\[
+ \frac{\mu_{k-1}}{\mu_k}
+ \le\left(\frac{e\pi}{kv_E}\right)^{kf}
+     (2k\sqrt\Delta)^f .
+\]
+Indeed \(\zeta(k)\sqrt{k/(2\pi)}\le2k\) for \(k\ge3\).
+In a fixed fractional ideal class a self-dual line lattice
+is determined up to isometry by its totally positive scaling
+unit modulo norms of units. This quotient has order at most
+\(2^f\), since it contains the squares of the real units in its
+denominator. Hence \(\mu_1\le 2^f h_E\), where \(h_E\) is the
+class number. For \(H\ge\max(d,N_T)\) the desired primitive
+mean bound is
+\[
+ (d/N_T)^{k-1}\left(\frac{e\pi}{kv_E}\right)^{kf}
+ (2k\sqrt\Delta)^f\,2^f h_E\,H^{11+3\log_2 f}.
+\]
+Here \(d^{\ell+3}N_T^2(dN_T)^{\ell+1}
+\le H^{10+3\log_2 f}\le H^{11+3\log_2 f}\).
+
+\subsection{Counting frames above a fixed sublattice}
+\label{fixed-sublattice-frames}
+
+Keep a row lattice \(\Lambda\), its base frame \((e_1,\ldots,e_r,z)\)
+with \(r=r_S\) and \(h(z,z)=-T_u\), its definite complement
+\(L_0=L_\Lambda\), and a sublattice \(P\subseteq L_0\) of rank
+\(k-s\) and determinant at most \(\mathcal D\). We count the
+classes of partner frames \((f_1,\ldots,f_{r+1})\) that have last norm
+\(-T_v\), carry the given Gram label, and have an integral common
+orthogonal sublattice projecting onto a lattice containing \(P\).
+We use the equivalence on frames in \S\,5.6. Put
+\(X=\operatorname{span}_E(e_1,\ldots,e_r)\), and write
+\(\mathfrak d\) for the different of \(E^+\) extended to \(R\).
+The prescribed row has
+\(\Lambda\cap X=\bigoplus_i\mathfrak b_i^{-1}e_i\), where
+\(\mathfrak b_i=\mathfrak d^{r+1-i}\). The primitive last
+vector gives
+\(\Lambda\cap(X+Ez)=(\Lambda\cap X)\oplus Rz\).
+
+\textit{Choice of coordinates and Gram representative.}
+We may choose the rational hyperbolic coordinates so that
+\(\Lambda\cap X\) is part of a split hyperbolic direct
+summand of \(\Lambda\), with dual coefficient ideals
+\(\mathfrak b_i\). To do this, the saturated summand
+\(\Lambda\cap(X+Ez)\) has a projection from \(\Lambda\),
+since its quotient is projective over \(R\). Take the
+coordinate functionals of this projection along \(e_i\).
+Self-duality represents them by vectors \(g_i\) with
+\(h(g_i,e_j)=\delta_{ij}\), \(h(g_i,z)=0\), and
+\(\mathfrak b_i g_i\subseteq\Lambda\). Choose
+\(t\in R\) of trace one, and replace \(g_j\) by
+\(g_j-\sum_i t h(g_i,g_j)e_i\). The correction preserves
+\(\mathfrak b_jg_j\subseteq\Lambda\) by the integrality of
+pairings of the two fractional-ideal summands. The corrected
+vectors are mutually isotropic. Their hyperbolic lattice
+is self-dual and splits off. An isometry to the prescribed
+hyperbolic coordinates fixes the base frame and is the identity
+on \(X^\perp/X\): send the dual frame to the prescribed one,
+and identify the nondegenerate complements by their projections
+onto that quotient. This transports the equivalence as well as
+the sublattice \(P\). We denote the resulting isometric
+inclusion of the definite space in \(X^\perp\cap z^\perp\)
+by \(\iota\); now \(\iota(L_0)\subseteq\Lambda\).
+
+We will also use the following integral isometry. If \(w\) is
+isotropic, \(h(w,v)=0\), and \(v,w\in\Lambda\), it has the form
+\[
+ x\longmapsto x+h(v,x)w-h(w,x)v+t_v h(w,x)w,
+ \qquad t_v+\bar t_v=-h(v,v),\quad t_v\in R.
+\]
+The pairing identity follows from the displayed trace equation,
+and the inverse has parameters \(-v,w,\bar t_v\). Here and below
+\(h\) is linear in its second argument. For \(w\in X\) and
+\(v\in X^\perp\) the map fixes \(X\), acts trivially on
+\(X^\perp/X\), and fixes \(z\) if \(v\perp z\).
+
+Take the exact cross Gram matrix \(Z_1\) in the prescribed
+integral unitriangular equivalence class. Adjustments on the
+partner frame are integral column operations. Adjustments on
+the base frame are realized by integral flag-preserving
+isometries of the preceding form. Indeed, to add an earlier
+linear combination \(w\) to column \(b\) on that frame, write
+\(1=\sum_i c_i s_i\) with \(c_i\) in the coefficient ideal of
+column \(b\) and \(s_i\) in its inverse. The coefficient ideals
+of earlier columns contain that of column \(b\). The functional
+on \(\Lambda\cap(X+Ez)\) with value \(s_i\) on the \(b\)-th
+vector and zero on the others extends to \(\Lambda\) by
+projectivity. Let \(v_i\in\Lambda\) represent it by self-duality.
+The isometries with \((v_i,c_iw)\) add in succession
+\(s_ic_iw\) to that column and leave the others fixed. Acting on
+the partner by the inverse realizes the base operation while
+keeping the base frame fixed in the Gram pairing. These operations
+preserve \(P\) in the quotient.
+
+Let \(Y\) be the first \(r\) rows of \(Z_1\), and \(G_1\) the
+number \(\det Z_1\overline{\det Z_1}-T_uT_v d_r\bar d_r\), with
+\(d_r\) the penultimate leading minor. The regular Gram class
+has \(G_1\ne0\). Write \(Q=H_Z^2\). There is a deleted-column
+minor \(\delta\ne0\) of \(Y\) with
+\[
+ |N_{E/\mathbf Q}\delta|\le Q,
+ \qquad \prod_\tau|\tau(G_1)|\le Q,
+ \qquad (N\mathfrak d)^r\le Q.
+\]
+For the first bound, in the antidiagonal block presentation of
+the reduced class, delete the column used by the last row of the
+last block. The resulting minor uses the complete preceding
+blocks and all but one factor of the last block. Its modulus at
+each embedding is bounded by the maximum of the preceding
+complete leading minor and the full determinant. This remains
+true after reinstating the lower and upper unitriangular factors:
+the first \(r\) rows of the reduced matrix vanish on the discarded
+column, and the triangular factors on the retained indices have
+determinant one. For the second bound use the triangle inequality
+on \(G_1\). Explicitly, if \(S_\tau\) is the product of the
+truncated scaled leading-minor sizes at \(\tau\), each unscaled
+leading minor is bounded by \(b^{(C+1)m^2}S_\tau\) because the
+inverse-different scaling costs at most \(b^{m^2}\). The two
+products are therefore bounded by
+\(b^{2(C+1)m^2 f}(\prod_\tau S_\tau)^2\) and
+\(b^{[2(C+1)m^2+4|C_T|m]f}(\prod_\tau S_\tau)^2\), respectively.
+For the latter, use \(T_u,T_v\le b^{|C_T|m}\) and absorb the
+factor two using \(T_u,T_v\ge3\). Both bounds are at most the
+square of the height \(b^{C^2m^3 f}(\prod_\tau S_\tau)^4\)
+for \(C\ge 2|C_T|+3\). The different bound follows from
+\(N\mathfrak d=\Delta^{2f}\), \(\Delta\le b\), and \(2r\le m\).
+
+\textit{Lifts of the sublattice.}
+Each \(p\in P\) has a lift \(\iota(p)+\phi(p)\in\Lambda\)
+orthogonal to the partner frame, with \(\phi(p)\in X\).
+Pairing the difference of two lifts with the partner
+frame uses the matrix \(Y\). Full row rank of \(Y\) proves uniqueness, so \(\phi\)
+is linear over \(R\) and takes values in \(\Lambda\cap X\).
+Put \(A=L_0\cap EP\). The restrictions of pairings with
+\(L_0^\#\) give all of \(\operatorname{Hom}_R(A,R)\), since
+\(A\) is saturated and the pairing with \(L_0^\#\) is perfect.
+Using \(L_0\) instead costs index at most \(N_T^2\). Restriction
+from \(A\) to \(P\) costs a further \([A:P]\le\mathcal D\),
+by local elementary divisors and the determinant-index relation.
+For each coefficient of \(\phi\) the same index bound holds
+with its fractional ideal in place of \(R\). Indeed tensoring
+the pairings and the quotient with an invertible ideal preserves
+the cardinality of the finite quotient, as seen at each prime.
+The isometry above with \(v\in\iota(L_0)\), \(w\in\Lambda\cap X\)
+changes \(\phi(p)\) by \(h(v,\iota(p))w\). There are consequently
+at most \(N_T^{2r}\mathcal D^r\) possibilities for the lift
+modulo these isometries.
+
+\textit{Projections at a fixed lift.}
+Let \(W=(EP)^\perp\) in the definite space, and \(S=L_0\cap W\).
+If \(J\) annihilates \(A^\#/A\), then \(J\operatorname{pr}_{EP} L_0
+\subseteq A\), hence \(J\operatorname{pr}_W L_0\subseteq S\).
+Also \(\operatorname{pr}_W L_0^\#=S^\#\) by duality, and
+\((T_u)L_0^\#\subseteq L_0\). We take \(\mathfrak I=(T_u)J\)
+with \(N\mathfrak I\le M=\mathcal D^2N_T^2\), using the
+annihilator from the local elementary divisors of \(A^\#/A\).
+Thus \(\mathfrak I S^\#\subseteq S\).
+
+Represent the restriction of \(h(\iota(\sigma),f_b)\) to
+\(\sigma\in W\) by the unique vector \(w_b\in W\). Integrality
+for \(\sigma\in S\) gives \(w_b\in S^\#\). Write
+\(\kappa\) for the column of signed deleted-column minors of
+\(Y\). Then \(\Omega=\sum_b\kappa_b f_b\) lies in \(X^\perp\)
+and is orthogonal to \(\iota(EP)\) by the fixed lifts. Its
+component along \(z\) has squared modulus
+\(|\det Z_1/T_u|^2\), meaning the product with its conjugate
+over \(E\). Its norm in the partner frame is
+\(-T_v\kappa_{r+1}\bar\kappa_{r+1}\). Comparing these expressions gives
+\[
+ T_u h(y,y)=G_1,\qquad y=\sum_b\kappa_b w_b\in S^\#.
+\]
+For any nonzero difference \(a\) of two possible \(y\), the ideal
+\(h(a,a)\mathfrak I\) is integral. Thus
+\(\prod_\tau \tau(h(a,a))\ge M^{-1/2}\). Scale the Hermitian
+norm at \(\tau\) by \(|\tau(G_1)|^{-1/2}\). In the product of
+the resulting unit balls, distinct \(y\)'s have distance at
+least \((MQ)^{-1/(2f)}\) in the maximum norm. Packing products
+of balls of half that radius gives at most
+\(9^{sf}(MQ)^s\) values of \(y\).
+
+For a given \(y\), fix one tuple in its fiber, and subtract it
+from any other tuple. Reduce the \(r\) columns kept in the minor
+\(\delta\) modulo \(\delta\mathfrak I S^\#\). Two tuples with
+the same residues differ on the retained columns by \(vY_0\)
+with \(v\in S^r\), using the adjugate of the retained matrix
+\(Y_0\) and \(\mathfrak I S^\#\subseteq S\). They differ on
+the last column of this comparison by the same formula, since
+\(Y\kappa=0\) and the omitted cofactor is nonzero. The shift
+by \(vY\) is realized by the integral isometries with
+\(w=e_i\) and vector in \(\iota(S)\). These fix the chosen lift,
+and the projection of the changed frame differs by just the
+stated shift. There are at most \((MQ)^{sr}\) residue classes.
+
+\textit{Frames with the same projections.}
+Two frames over the same lift and the same tuple of projections
+have differences in \(X\): the pairings with \(X, z, \iota(W)\)
+and \(\iota(EP)\) agree. Let \(x\) be their difference matrix
+in the \(e_i\) coordinates, with entries in \(\mathfrak d^{-r}\).
+Their common intrinsic Gram matrix gives \(x^*Y+Y^*x=0\).
+Restricting to the retained columns shows that \(B=x_0Y_0^{-1}\)
+is skew-Hermitian. Using all columns now gives \(x=BY\).
+The entries of \(B\) lie in \((\delta\mathfrak d^r)^{-1}\).
+If two such matrices agree modulo integral entries, the
+corresponding frames differ by the central integral isometry
+\(x'\mapsto x'+\sum_{i,j} e_i B_{ij}h(e_j,x')\), with
+\(B\) there replaced by their skew-Hermitian difference.
+The number of residue classes is at most
+\(N(\delta\mathfrak d^r)^{r^2}\le Q^{2r^2}\).
+
+Multiplying the three counts proves the frame-class bound
+\[
+ N_T^{2r}\mathcal D^r 9^{sf}(\mathcal D^2N_T^2 Q)^{s+sr}
+ Q^{2r^2}.
+\]
+If \(N_T^2\le U^3\), \(\mathcal D\le(U^3)^3\), and
+\(Q\le(U^3)^2\), the powers of \(Q\) and of
+\(\mathcal D^2N_T^2 Q\) are bounded by
+\((U^3)^{16r^2+9s+9sr}\). This is the bound used in the
+mean pair count of \S\,5.6.
+
+\subsection{Determinants of the paired lattices}
+\label{paired-lattice-determinants}
+
+Use the fixed self-dual lattice \(\Lambda\) of \S\,5.6.
+Write \(X_0,X_1,X_2\) for the base isotropic space and the
+two partner isotropic spaces, and \(U_i=X_i+Ez_i\) for their
+marked spans, where the marked vectors have negative norm.
+The pair isometry \(\beta\) takes the first partner flag
+and mark to the second. All pairings below use the same
+Hermitian form. Both joint Gram determinants are nonzero,
+so \(U_0+U_i\) is a nondegenerate direct sum. Put
+\(H_i=(U_0+U_i)^\perp\), for \(i=1,2\). The quotient
+\(U_0^\perp/X_0\) is positive definite of rank \(k\).
+Each \(H_i\) embeds into it and has rank \(k-1\).
+
+\paragraph{The index of a single lift.}
+Let \(\mathcal L_i\subset H_i\) be the lattice of vectors
+\(x\) with representatives \(\ell\in\Lambda\cap X_0^\perp\)
+and \(\ell_i\in\Lambda\cap X_i^\perp\) such that
+\(x-\ell\in X_0\), \(x-\ell_i\in X_i\), and
+\[
+ \ell-\ell_i\in g\Lambda+(\Lambda\cap X_0)+(\Lambda\cap X_i).
+\]
+It contains \(L_i=\Lambda\cap H_i\). Put
+\(B_i=\Lambda\cap(U_0+U_i)\) and let \(S_i\) be the sum of
+the two integral marked spans, generated on each side by
+\(\Lambda\cap X_j\) and \(z_j\). The difference \(\ell-\ell_i\)
+gives a well-defined class in \(g(B_i/S_i)\), since changing
+the representatives changes it by an element of \(S_i\).
+The kernel is \(L_i\). Indeed, if the difference is in \(S_i\),
+it belongs to the sum of the two integral isotropic lattices,
+by directness of the two marked spans. Adjusting the two
+representatives by those isotropic vectors makes them equal.
+Since \(X_0\cap X_i=0\), that common integral vector is \(x\).
+Thus \(i_i=[\mathcal L_i:L_i]\le |g(B_i/S_i)|\).
+
+At each prime over \(g\), divide the differences between
+the partner frame columns and their congruent base
+combinations by \(g\). These vectors give \(r_S+1\)
+independent classes over the local ring modulo \(g\) in
+\((B_i/S_i)[g]\). Indeed, a relation in \(S_i\) would give,
+on projecting along the partner span, a vector of the base
+marked lattice. Its coordinates in the base marked level
+basis are the unitriangular congruence matrix times the
+relation coefficients divided by \(g\). Hence all the
+coefficients are divisible by \(g\). Over these primes
+the base isotropic frame is the prescribed basis, and
+the marked vector generates its marked summand. Multiplying
+the local cardinalities gives
+\[
+ |g(B_i/S_i)|\le |B_i/S_i|/g^{2f(r_S+1)}.
+\]
+
+The discriminant modules of \(B_i\) and \(L_i\) have equal
+orders. Projection of \(\Lambda\) onto the space of either
+lattice gives its full dual, since functionals on a saturated
+sublattice extend integrally and \(\Lambda\) is self-dual.
+The two dual quotients are therefore both identified with
+\(\Lambda/(B_i+L_i)\). Let \(\det L\) denote the product of
+the absolute Gram determinants at the \(f\) complex places,
+including the norms of the coefficient ideals of an integral
+pseudobasis. The same formula applies to fractional lattices.
+For an integral nondegenerate lattice it is the square root
+of the order of its discriminant module. It scales by the
+index under finite-index inclusion. Consequently
+\[
+ \det\mathcal L_i=\frac{\det S_i}{|B_i/S_i|\,i_i},\qquad
+ \det\mathcal L_i\,i_i^2\le G_i,
+ \qquad G_i=\frac{\det S_i}{g^{2f(r_S+1)}}.
+\]
+In the two flag frames the joint Gram determinant is, up
+to sign, the last squared minor minus \(T_uT_v\) times the
+penultimate squared minor. Indeed, the only nonzero entries
+in the two diagonal blocks are the two marked squares,
+and the joint determinant expansion uses either both or
+neither. With the local coefficient ideals included this
+is precisely the factor \(G_i=G(Z_i)\) of \S\,5.6.
+
+\paragraph{The common lattice and the relative pairing.}
+Let \(\Theta_i\) be the two projections of the space of
+pairs \((x,y)\in H_1\times H_2\) satisfying
+\(x-y\in X_0\) and \(\beta x-y\in X_2\). Both projections
+are injective on that pair space, by \(H_i\cap X_0=0\).
+The two lattices \(\mathcal L_i\cap\Theta_i\) agree under
+this identification. For example, for \(x\in\mathcal L_1\),
+the base representative for \(x\) is a representative for
+\(y\) modulo \(X_0\), and the image under \(\beta\) of its
+first partner representative represents \(y\) modulo \(X_2\).
+The pair congruence keeps the difference in
+\(g\Lambda+(\Lambda\cap X_0)+(\Lambda\cap X_2)\).
+The inverse argument uses \(\beta^{-1}\). This identification
+is an isometry because \(X_0\) is the radical of \(U_0^\perp\).
+Write \(M\) for the common lattice and \(P_i\) for the
+projection of \(\mathcal L_i\) onto the orthogonal complement
+of \(\Theta_i\) in \(H_i\). Taking lattice bases locally adapted
+to the projection, the block determinant gives
+\[
+ (\det M)^2\det P_1\det P_2=\det\mathcal L_1\det\mathcal L_2.
+\]
+
+The pairing \(b(x,y)=h(x,y)-h(\beta x,y)\) on
+\(H_1\times H_2\) vanishes on \(\Theta_1\) on the left and
+\(\Theta_2\) on the right. This follows by subtracting the
+partner in each of the two isotropic quotients. At every
+complex place Cauchy--Schwarz in \(U_0^\perp/X_0\) and in
+\(U_2^\perp/X_2\) gives \(|b(x,y)|\le2\|x\|\|y\|\), since
+\(\beta\) is an isometry. The values on
+\(\mathcal L_1\times\mathcal L_2\) lie in \(gR\), where
+\(R=\mathcal O_E\). To see this, represent the first vector
+modulo \(X_0,X_1\) and the second modulo \(X_0,X_2\).
+Denote the base representatives by \(\ell,m\) and the
+second-side representatives for \(\beta x,y\) by \(a,b_2\).
+Then \(b(x,y)=h(\ell,m)-h(a,b_2)\). The congruences express
+\(\ell-a\equiv\xi+\xi_2\) and \(m-b_2\equiv\eta+\eta_2\)
+modulo \(g\Lambda\), with \(\xi,\eta\in\Lambda\cap X_0\)
+and \(\xi_2,\eta_2\in\Lambda\cap X_2\). Since
+\(a,b_2\perp X_2\) and both \(X_0,X_2\) are isotropic,
+expanding the difference leaves
+\[
+ h(a,\eta)+h(\xi,b_2)+h(\xi,\eta_2)+h(\xi_2,\eta)
+ \pmod{gR}.
+\]
+Now \(h(\ell,\eta)=h(\xi,m)=0\) because
+\(\ell,m\perp X_0\). The first equality gives
+\(h(a,\eta)\equiv-h(\xi_2,\eta)\) and the second gives
+\(h(\xi,b_2)\equiv-h(\xi,\eta_2)\) modulo \(gR\).
+The four terms cancel, giving \(b(x,y)\in gR\).
+
+If the induced pairing on the two projections is
+nondegenerate, its rank is \(q=s-1\), where
+\(s=k-\dim\Theta_1\). In pseudobases of \(P_1,P_2\), the
+absolute norm of the pairing determinant times the norms
+of the two products of coefficient ideals is at least
+\(g^{2fq}\). Indeed the determinant times the two ideal
+products, conjugating one of them, is a nonzero ideal
+contained in \(g^qR\). In orthonormal frames the determinant
+at an archimedean place has modulus at most \(2^q\).
+Changing back to the pseudobases and taking absolute norms
+gives
+\[
+ g^{2fq}\le 2^{2fq}\det P_1\det P_2.
+\]
+Combining this with the determinant identity and the
+single-lift bounds proves
+\[
+ \det M\,i_1i_2\le(2/g)^{(s-1)f}\sqrt{G_1G_2}.
+\]
+
+In the degenerate case each radical is exactly one
+dimension larger than \(\Theta_i\). For the left radical,
+intersect it with \(H_2+X_0\), of codimension one in
+\(U_0^\perp\). Write a vector of this intersection as
+\(x=y+\xi\), \(y\in H_2\), \(\xi\in X_0\). As \(b(x,y)=0\),
+the vector \(\beta x-y\) in \(U_2^\perp\) has norm zero.
+It belongs to \(X_2\), since the quotient is positive
+definite. Thus \(x\in\Theta_1\). The right radical has the
+same dimension, since the pairing is between spaces of the
+same dimension. Orthogonally projecting further off the
+radical lines in \(P_i\) gives lattices \(Q_i\) of rank \(s-2\).
+The cross pairing vanishes on the two radical lines, so the
+pairing on \(Q_1,Q_2\) has the same values in \(g\mathcal O_E\)
+as on \(P_1,P_2\). The bound \(2\|x\|\|y\|\) holds on the
+orthogonal complements themselves. The determinant argument now gives
+\(g^{2f(s-2)}\le2^{2f(s-2)}\det Q_1\det Q_2\).
+This includes \(s=2\), where both determinants are one.
+
+\paragraph{The two exceptional lines.}
+Write \(\mathcal R_i\) for the intersection of \(P_i\) with
+its radical line. To estimate \(\det\mathcal R_1\), put
+\(W=U_0+U_2\). Let \(a_0\) be the coefficient of \(z_0\)
+in the decomposition of a vector in \(W\) along
+\(X_0,Ez_0,X_2,Ez_2\). For \(x\) in the left radical,
+\(x-\beta x\in W\), since the difference is perpendicular
+to \(H_2\). Define \(a(x)=a_0(x-\beta x)\). Orthogonally
+decompose \(x=h_0+y\) and \(\beta x=h_0+y'\), with the
+same \(h_0\in H_2\). Then \(y\in W\cap U_0^\perp\),
+\(y'\in W\cap U_2^\perp\), and at each complex place
+\(\|y\|^2=\|y'\|^2\le\|x\|^2\).
+If the two marked coefficients of \(y-y'\) are
+\(\alpha,\alpha'\), then
+\[
+ \|y\|^2-\|y'\|^2=T_u|\alpha|^2-T_v|\alpha'|^2.
+\]
+Indeed, subtract the base marked and isotropic terms
+from \(y\) and add the other terms to \(y'\). The two
+resulting vectors are equal, and each norm changes only
+by the negative squared length of its marked term.
+If \(a(x)=0\), this comparison forces both coefficients
+to vanish. Subtracting the isotropic terms then gives a
+common vector in \(W\cap H_2=0\). Hence \(x\in H_2+X_0\),
+so the preceding radical argument yields \(x\in\Theta_1\).
+Conversely \(a\) vanishes on \(\Theta_1\). In particular
+it is injective on the left radical line.
+
+We estimate the two contributions \(a_0(y)\) and
+\(a_0(-y')\) at a complex place. If the penultimate minor
+is nonzero, \(X_0+X_2\) is a nondegenerate hyperbolic
+space. Projecting \(z_0,z_2\) to its orthogonal complement
+in \(W\) changes each by a vector in its own isotropic
+space. The projected vectors, after division by
+\(\sqrt{T_u},\sqrt{T_v}\), are negative unit vectors in a
+plane of signature \((1,1)\). Their mutual pairing has
+modulus \(t=|\det Z_2/d_{r_S}|/\sqrt{T_uT_v}>1\), by the
+Schur complement of the leading block. The vector \(y\)
+projects to the orthogonal line of the first unit vector
+and \(y'\) to that of the second. These projections preserve
+the respective squared lengths, since the changes are
+in \(X_0,X_2\). In coordinates on the two unit vectors,
+a vector orthogonal to the first has first coefficient
+equal to the second times their mutual pairing, and
+squared length \((t^2-1)\) times the squared modulus of
+the second coefficient. For a vector orthogonal to the
+second the two roles are reversed. Thus the two moduli
+\(\sqrt{T_u}|a_0(y)|\) and \(\sqrt{T_u}|a_0(-y')|\) are
+\(t\|y\|/\sqrt{t^2-1}\) and \(\|y'\|/\sqrt{t^2-1}\).
+
+If the penultimate minor vanishes, the full cross
+matrix is invertible. A nonzero vector in \(X_2\)
+perpendicular to \(X_0\) pairs nontrivially with \(z_0\).
+Pairing with this vector shows that \(a_0(y')=0\).
+Interchanging the two sides shows that the \(z_2\)
+coefficient of \(y\) is zero. The norm comparison with
+\(y'=0\) gives \(\sqrt{T_u}|a_0(y)|=\|y\|\).
+In either case \(T_u|a(x)|^2\le\varkappa_{2,\tau}^2\|x\|^2\),
+where \(\varkappa_{2,\tau}\) is the local factor in \(\varkappa(Z_2)\).
+
+The residue of \(a_0\) defines a map \(B_2/S_2\to E/R\).
+Its restriction to \(g(B_2/S_2)\) kills the image of
+\(\mathcal L_2/L_2\), whose representatives lie in
+\(X_0+X_2\). A vector of \(\mathcal R_1\) lifts modulo
+\(\Theta_1\) to a vector \(x\) in \(\mathcal L_1\) in the
+left radical, with the same value of \(a\). If \(\ell,\ell_1\)
+are its representatives, \(\ell-\beta\ell_1\) belongs to
+\(B_2\), since it differs from \(x-\beta x\) by terms in
+\(X_0+X_2\). It represents a class in \(g(B_2/S_2)\) by
+pair compatibility. Its \(a_0\)-residue is \(a(x)\bmod R\).
+It follows that, with
+\(\mathcal R_1^0=\mathcal R_1\cap a^{-1}(R)\) and
+\(N_2=[\mathcal R_1:\mathcal R_1^0]\), we have
+\(i_2N_2\le |g(B_2/S_2)|\), from the kernel and image of
+this one map.
+
+For \(v\in\mathcal R_1^0\setminus\{0\}\), the injection
+by \(a\) bounds \([\mathcal R_1^0:Rv]\) by \(|N_{E/\mathbb Q}a(v)|\).
+The product of the real-place inequalities gives
+\(\det(Rv)\ge T_u^f |N_{E/\mathbb Q}a(v)|/\varkappa(Z_2)^2\).
+Dividing by the index in \(\mathcal R_1\) gives the left
+line bound. Apply the same argument to the reverse pair
+with \(\beta^{-1}\) to obtain the right line bound and
+the opposite finite index. Thus
+\[
+ \det\mathcal R_1\ge \frac{T_u^f}{N_2\varkappa(Z_2)^2},\qquad
+ \det\mathcal R_2\ge \frac{T_u^f}{N_1\varkappa(Z_1)^2},\qquad
+ \det\mathcal L_i\,i_i^2\le G_i/N_i.
+\]
+The last inequalities follow by using
+\(i_iN_i\le|g(B_i/S_i)|\) in the single-lift formula.
+Since \(\det P_i=\det\mathcal R_i\det Q_i\), the two
+factors \(N_i\) cancel in the squared determinant estimate.
+Taking its square root gives
+\[
+ \det M\,i_1i_2\le (2/g)^{(s-2)f}\sqrt{G_1G_2}\,
+        T_u^{-f}\varkappa(Z_1)\varkappa(Z_2).
+\]
+When \(s=k-1\), \(M\) has rank one. When \(s=k\), it is
+the zero lattice with determinant one, and both lift
+indices still occur. The calculation uses the same pair
+and applies in both endpoint ranks.
+
+\subsection{The mass in rank two}
+\label{rank-two-genus-mass}
+
+Let \(\mu_2\) be the mass of the standard positive definite
+self-dual Hermitian genus over \(E\), and let
+\(\Delta=|\operatorname{disc}E|^{1/(2f)}\). In any lattice
+\(M\) in the genus the trace norm has real dimension \(4f\)
+and lattice covolume \(\Delta^{2f}\). Indeed this is the
+covolume of \(\mathcal O_E^2\) for the trace norm, and the
+trace lattices are locally isometric at all finite primes,
+so their trace determinants have the same valuations.
+Minkowski's convex body theorem applied to the trace ball
+of squared radius \(4f\Delta\) gives a nonzero \(x\in M\).
+The ball has volume \(\pi^{2f}(4f\Delta)^{2f}/(2f)!\),
+which exceeds \(2^{4f}\Delta^{2f}\).
+In particular \(h(x,x)\) has absolute value at most
+\(B_1=4f\Delta\) at every embedding.
+
+In orthonormal coordinates on the underlying Hermitian plane,
+the vector \(y_0=(-\bar x_2,\bar x_1)\) is orthogonal to \(x\)
+and has the same norm. Put \(I=h(y_0,M)\), a nonzero fractional
+ideal. The two-dimensional Hermitian identity
+\[
+ h(y_0,u)\overline{h(y_0,v)}
+ =h(x,x)h(v,u)-h(x,u)h(v,x)
+\]
+shows that \(I\bar I\subseteq\mathcal O_E\). At least one of
+\(I,I^{-1}\) has norm at most one. A fractional ideal of norm
+at most one contains a nonzero \(a\) with
+\(|\tau(a)|\le\sqrt\Delta\) at every complex place. To find such an element, apply
+Minkowski's theorem to the product of discs of radius
+\(\sqrt\Delta\), whose volume \((\pi\Delta)^f\) exceeds
+\(2^{2f}\) times the ideal covolume
+\((\Delta/2)^fN(I)\), or the corresponding covolume for \(I^{-1}\).
+Take \(y=a y_0\) if \(a\in I\), and \(y=\bar a y_0\) if
+\(a\in I^{-1}\). In either case \(h(M,y)\) is integral, so
+self-duality puts \(y\in M\). Its nonzero norm is bounded by
+\(B_2=B_1\Delta\) at every embedding.
+
+For fixed diagonal entries \(a_1=h(x,x)\) and \(a_2=h(y,y)\),
+the coordinates given by \(x/a_1,y/a_2\) put \(M\) between
+\(a_1a_2\mathcal O_E^2\) and \(\mathcal O_E^2\).
+The lower inclusion follows from \(x,y\in M\), and the upper
+one from integrality of pairings with them. Equal coordinate
+modules for a fixed pair \(a_1,a_2\) give isometric lattices.
+Each submodule of the finite quotient is generated by at most
+two elements. Locally this follows by lifting to a submodule
+of a free module of rank two over a discrete valuation ring,
+and the local generators combine by the Chinese remainder
+theorem. Thus the number of possibilities is at most
+\(|N_{E/\mathbf Q}(a_1a_2)|^4\le(B_1B_2)^{8f}\).
+There are at most \((1+2B_j)^{4f}\) choices for \(a_j\):
+distinct algebraic integers differ by an element of absolute
+norm at least one, so products of discs of radius \(1/2\)
+centered at their complex embeddings have disjoint interiors.
+The number of classes bounds the mass, giving
+\[
+ \mu_2\le (1+2B_1)^{4f}(1+2B_2)^{4f}(B_1B_2)^{8f}.
+\]
+For the parameters of \secref{integral-columns-periods-and-the-reference-slope}, \(m\ge4,\ f\le k\le b\)
+and \(\Delta\le2b\). Taking logarithms in the last bound
+gives \(\mu_2\Delta^f\le b^{C_2m^2f}\) for an absolute \(C_2\).
+
+\subsection{Volume of the common unipotent stabilizer}
+\label{paired-stabilizer-volume}
+
+Use the two integral frames of the term in \secref{integral-columns-periods-and-the-reference-slope}, with
+\(r=r_S\), \(N=r+1\) and \(m=2N\). Write \(Z\) for their
+cross-pairing, \(d_j\) for its leading minors over \(E\),
+and \(G_F=d_N\bar d_N-T_uT_vd_{N-1}\bar d_{N-1}\).
+The combined Gram matrix \(Q\) has determinant
+\((-1)^N G_F\ne0\), so the two frames together are
+linearly independent. Use the Hermitian form with
+marked squares \(-T_u,-T_v\). At the definite place
+the orthogonal complement of the first frame span,
+modulo its isotropic span, is positive definite.
+A nonzero kernel vector of \(Z\) would give a nonzero
+vector in the second frame span orthogonal to the first.
+Its square is \(-T_v\) times the squared modulus of
+the last coordinate, hence nonpositive. Positivity
+puts the vector in the first isotropic span, contrary
+to the independence of the combined frames. Thus
+\(Z\) is nonsingular.
+
+Let \(I=(G_F^2d_N)\) in \(\mathcal O_E\). The rational
+unipotent stabilizer of the pairing consists of upper
+unitriangular \(a\) for which \(ZaZ^{-1}\) is lower
+unitriangular. Its actions on the second and first frames
+are respectively \(a\) and \(b_0=((ZaZ^{-1})^{-1})^*\).
+These are upper unitriangular, and \(b_0^*Za=Z\).
+The block matrix \(B_0=\operatorname{diag}(b_0,a)\)
+therefore preserves \(Q\) and defines an isometry by the
+identity on the complementary space. If \(a-I_N\) has
+entries in \(I\), the adjugate formula gives integral
+entries for \((B_0-I_{2N})/G_F\). In fact, for
+\(a-I_N=G_Fd_N M\) the first block difference is the
+negative adjoint of \(G_F Za^{-1}M\operatorname{adj}Z\).
+Pairings with the integral frame vectors are integral on
+the row lattice. Multiplication by \((B_0-I_{2N})Q^{-1}\)
+and recombination in the frames thus give an integral
+change on that lattice. Unimodularity and the isometry
+give preservation of the lattice in both directions.
+Upper unitriangular action on each frame acts trivially
+on the graded lines. For a vector orthogonal to the
+first isotropic span, let \((x_1,x_2)\) be its projection
+coordinates in the two frames. The first \(r\) entries
+of \(Zx_2\) vanish by orthogonality. A lower
+unitriangular matrix fixes such a column, so
+\(Za x_2=(ZaZ^{-1})(Zx_2)=Zx_2\). It follows that
+\(a x_2=x_2\), and \((b_0-I_N)x_1\) belongs to the
+first isotropic span. The other orthogonal complement
+is treated with \(Z^*\) and \(a^*\), using
+\(Z^*b_0=(a^*)^{-1}Z^*\). Thus the two flag quotients
+are fixed and the isometry belongs to both integral
+flag radicals. Conjugating by the diagonal sign matrix
+gives the same statement for the signed cross-pairing.
+
+For the chosen Bruhat cell factor the signed pairing as
+\(LwU\) with lower and upper unitriangular factors and a
+block-reversal monomial matrix \(w\). Conjugation by \(U\)
+identifies the stabilizer with the upper unitriangular
+root group on pairs \(i<j\) within the reversed blocks.
+Put \(P_Z=\prod_{\tau,j}\max(1,|\tau(d_j)|)\) and
+\(\rho=\sqrt{2f}\,\Delta\). The integral covering-radius
+bound permits reducing the entries of \(L,U\) to modulus
+at most \(\rho\) at all places by integral triangular row
+and column operations. Clear the entries in order of
+increasing distance from the diagonal by accumulating
+one operation at a time. The operations leave the
+leading minors fixed. In a reversed block of length \(h\)
+the modulus of a nonzero entry of \(w\) is a ratio of
+the leading minors at its two ends to the power \(1/h\).
+Cauchy--Binet bounds the minors of the reduced pairing
+at each place by \(4^N(N!)^2\rho^{2N}\) times the product
+of the larger of \(1,d,d^{-1}\) over the nonzero leading
+minor moduli \(d\) there. For each nonzero integral minor,
+the product of the moduli over the complex places is at
+least one. Thus the product of the resulting placewise
+minor bounds is at most
+\[ B=(4^N(N!)^2\rho^{2N})^fP_Z^2. \]
+
+For a strictly upper triangular matrix \(X\) in the Lie algebra of the
+stabilizer, \(ZXZ^{-1}\) is strictly lower triangular. Take the coordinates at the
+free roots and solve the remaining linear equations
+after multiplying by \(\det Z\). These equations are
+integral. The map on the free coordinates induced by
+conjugation by \(U\) is triangular with diagonal one,
+ordering entries by row and by reverse column within
+each row. Hence it has real determinant one. The map
+given by the remaining columns of the equations is
+injective, since an element with zero free coordinates
+vanishes. A nonsingular square minor on those columns
+bounds the index of the allowed integral free inputs by
+the absolute norm of its determinant. To see the index
+bound, take the quotient of the selected target coordinates
+by the image of that square matrix. Solving on these
+coordinates gives the unique rational solution, and
+membership in the image is precisely its integrality.
+There are at most \(N(N-1)/2\) remaining columns, and each
+coefficient is a product of an entry and a complementary
+minor of \(Z\). If \(B_\tau\ge1\) bounds these minors
+before taking their products, the Leibniz bound on the
+squared determinant of the square system is
+\((4N^2 B_\tau^4)^{N^2}\). Taking norms and multiplying
+by the lattice covolume for the free coordinates gives
+an additive fundamental domain of volume at most
+\([\sqrt{|\operatorname{disc}(E)|}(4N^2)^fB^4]^{N^2}\).
+Requiring every entry of \(X\) to lie in \((N!)I\) costs
+index at most \([(N!)^{2f}\operatorname{N}I]^{N^2}\)
+by entrywise reduction. The truncated exponential maps
+this smaller lattice into the congruence group modulo
+\(I\). Its image is closed under multiplication, as is
+seen by taking the truncated logarithm of a product.
+Every term of degree at least two still lies in \((N!)I\)
+after dividing by its exponential or logarithmic
+denominator.
+
+The corresponding multiplicative covering set has the
+same volume as the additive fundamental domain. Filter
+the strictly upper triangular root algebra by path length,
+so the product of degrees \(i,j\) lies in degree at least
+\(i+j\). The intersections of the additive lattice with
+these spaces are full lattices in the spaces, because the
+root conditions and the conjugation by \(U\) are rational
+over \(E\). Choose additive transversals in each successive
+quotient. Left multiplication by the exponential of a
+lattice vector of degree \(j\) adds that vector in the
+degree-\(j\) quotient and preserves the previous choices.
+Reducing in order of increasing degree therefore moves
+every orbit into the intersection of the transversal
+conditions. Additive reduction in the same order shows
+that this intersection is an additive fundamental domain.
+The integral triangular changes used to reduce \(L,U\)
+take the congruence group back by integral conjugation
+and give the same cover in the original root coordinates.
+
+Now use the representative of the real orbit of the
+term. Transport its stabilizer measure by the left
+element of the Bruhat factorization for that representative.
+In the resulting root coordinates its density per complex
+root is \(2/(g\Delta)\le1\). Passing to the rational
+coordinate of root \((i,j)\) multiplies the complex
+coordinate by \(\Delta^{-(j-i)}\). The inverse real
+Jacobian over the \(f\) places is at most
+\(\Delta^{2fN^3}\). The remaining conjugations by
+unitriangular matrices and diagonal signs preserve
+Lebesgue measure: the root entries change triangularly
+with diagonal entries of modulus one. This transfers the
+arithmetic cover to the real stabilizer of the same term.
+For a fundamental domain \(K\) of the integral stabilizer,
+intersect \(K\) with all translates of the cover. By subadditivity,
+the sum of the intersection measures bounds the measure of \(K\).
+After translation back their images partition the cover up
+to null sets, so the measure of \(K\) is bounded by that
+of the cover. Consequently the real volume satisfies
+\[
+ V(t)\le \Delta^{2fN^3}
+  \left[\sqrt{|\operatorname{disc}(E)|}(4N^2)^f B^4
+   (N!)^{2f}\operatorname{N}I\right]^{N^2}.
+\]
+The leading minors and the height are unchanged by replacing
+the transported frame by the recorded double coset representative.
+
+To bound this expression put \(c_T=\lceil C_T\rceil_+\),
+where \(T_u,T_v\le b^{C_T m}\), and take \(c_V=c_T+20\).
+Let \(S^{(c_V)}_Z\) denote the size of \secref{integral-columns-periods-and-the-reference-slope} using threshold
+\(b^{c_Vm^2}\). The last two raw minors give
+\(\operatorname{N}I\le (1+T_uT_v)^{4f}P_Z^{10}\).
+The different scaling of the minors gives
+\(P_Z\le b^{(2+4c_V)N^3 f} S^{(c_V)}_Z\).
+Also \(\Delta\le b\), \(\sqrt{|\operatorname{disc}(E)|}\le b^f\)
+and \(\rho\le b^{2N}\), since \(b\ge2\) and \(f\le b^r\).
+Substitute \(N!\le b^{N^2}\) and
+\(1+T_uT_v\le b^{(1+4c_T)N}\) in the volume bound.
+The powers of \(b\) and \(S^{(c_V)}_Z\) are bounded by
+\(8c_V^3r^2fN^3\) and \(4c_Vr^2\), respectively.
+Indeed, the former is at most
+\((318+352c_V)r^2 f N^3\) and the latter is
+\(18N^2\le4c_Vr^2\), using \(N\le2r\).
+Thus
+\[
+ V(t)\le H_{c_V,Z}^{c_V r^2},\qquad
+ H_{c_V,Z}=b^{c_V^2m^3 f}(S^{(c_V)}_Z)^4.
+\]
+The reduced height in \secref{integral-columns-periods-and-the-reference-slope} may be taken to dominate
+\(H_{c_V,Z}\), with its own fixed threshold in the size
+factor. The inequalities hold for every relevant nonzero
+Gram term on the chosen row. The constant \(c_V\) precedes
+the field, both words and the term.
+
+\subsection{The bundle used in the common-family estimate}
+
+\label{d.7.-the-bundle-used-in-the-common-family-estimate}
+
+Existence gives some linked bundle at each admitted point and parameter. The estimate on the chosen levels used in selection must hold on \textbf{every} bundle satisfying that linkage in their common eventual range. Take their intersection first; at \(t=C_{\rm sz}\) choose the bundle once and apply that universal implication to it. The chosen bundle may vary with the index. The common lower bounds of \secref{sec-2} put this selection in the domain of \propref{prop-3}. At each occupied field the finite sums are bounded by \(\sqrt b\), giving summability and total \(\le b\). Small-level equality supplies the normalized \(\eta\) estimate for division. Fullness and positive rank give the slope comparison on the same lattices. The uniform cutoff and constants precede \(y\). For each \(y\) choose \(Z\ge\max(y,X_*,2)\) with the whole \([Z,Z^{3/2}]\) in the family's windows. At each scale there, each translate uses its covering representative with the same weights and frame. The existence of these windows uses the field estimate with twist cutoff \(401\).

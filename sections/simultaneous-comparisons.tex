@@ -1,0 +1,394 @@
+\section{Simultaneous estimates on one arithmetic family}
+
+\label{simultaneous-estimates-on-one-arithmetic-family}
+
+\label{sec-2}
+
+The signed prime-power estimate is obtained on period lattices with
+compatible markings at every translate of a finite reciprocity group.
+The compatibility keeps the marked weights and the period comparisons
+on the same family.
+
+\begin{definition}[Family of marked levels]
+\label{marked-level-family}
+Fix a primitive character \(\psi\). A family is indexed by a set
+\(\mathcal W\) of real scales. At each \(x\in\mathcal W\) its
+members form a finite set \(I_x\). A member specifies a field, its
+compatible levels and markings, and the lattices and period maps
+at each sequence of local choices, called a \emph{word}.
+The finite abelian translation group is \(A\), and \(A_0\) is the
+kernel of its character induced by \(\psi\). The two quadratic
+characters associated to \(q,d\) give the other coordinates of
+\((\mathbb Z/2)^2\times A\). The corresponding fixed field \(E\)
+is defined in \secref{sec-3}. The sets \(T\subset A\) and
+\(T_2\subset A_0\) index the distinguished weights and their
+larger-weight partners, respectively.
+
+A choice compatible with translations consists of a reference member
+\(i_0\), two integral arrays of weights on its marked indices, and
+a map \(i\colon A\to I_x\). Each \(i(\tau)\) has the same
+frame, number of stages and real places, and base and marking primes
+as \(i_0\). Its translate is \(\tau\), with top labels identified
+bijectively with \(T\) and larger-weight partner labels identified
+with \(T_2\). All translated weights come from the same two arrays,
+which are zero off the marked indices. Reciprocity identifies the
+place weights and primitive character values in the Fourier sum.
+In particular the character estimate at the reference member uses
+precisely this \(T\). The common truncation is \(\lceil2a\rceil\).
+\end{definition}
+
+The parameters used at \(x\) are
+\[
+\begin{gathered}
+L=x^\varepsilon,\quad b=e^L,\quad a=xb,\quad
+ X'=\exp(x^{\varepsilon/3}),\quad b'=a/X',\\
+w''(n)=\frac{b'}{xn},\quad X''(n)=\frac{a}{w''(n)},\quad
+ p_0(k)=k^2 x^{26},\quad \delta_1=x^{-\varepsilon/8}.
+\end{gathered}
+\]
+Here \(n=|A|\) in the Fourier comparison, \(m\) is the number
+of stages, and \(k\) is the size parameter in the level
+construction.
+
+\begin{proposition}[{Simultaneous choice of field and lattices}]
+
+\label{prop-3}
+
+For each primitive character \(\psi\) there exists
+\(\varepsilon_1>0\) such that for every
+\(0<\varepsilon<\varepsilon_1\) one can choose a family with the
+following properties.
+\begin{enumerate}
+\item \(\mathcal W\) contains arbitrarily late intervals
+\([Z,Z^{3/2}]\). Beyond an initial scale \(x_1\), each \(i\in I_x\)
+has the character estimate with constant \(4\) on its marked set
+and the cohomological length bound \(\sqrt b\) on its field.
+\item There are constants \(K,c_{HH},e_K,C_L,x_T\), fixed
+for the family. For every \(x\in\mathcal W\) with \(x\ge x_T\)
+the comparisons below hold on a reference member and on
+its corresponding member for every translate.
+\end{enumerate}
+The constants in the division and loss estimates can be taken
+to be
+\[
+(C_{\rm abs},C_0,e_D,e_L)=(2,3,2,0).
+\]
+In particular the exponents \(e_D,e_L\) are independent of
+\(\varepsilon\).
+
+\end{proposition}
+
+\begin{proof}
+We first require the character bound with constant \(4\) on the marked
+set and the strict cohomology bound \(\sqrt b\) up to the rank cutoff.
+Rescaling by \lemref{rescaled-window} keeps both bounds on the same
+field and localizations at each scale in the interval. The pair \(q,d\)
+is chosen before the interval. The dyadic exponent and field may vary
+with the scale, and we choose the ranks, weight arrays and levels at
+that scale using its field and reciprocity map. The table records
+where the resulting data enter the comparisons.
+
+\begin{center}
+\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{.31\linewidth}
+                    >{\raggedright\arraybackslash}p{.63\linewidth}@{}}
+\toprule
+Data & Construction and identifications \\
+\midrule
+Field, marks and strict lengths &
+\propref{prop-4}, \propref{prop-f4}, \lemref{rescaled-window}
+and \lemref{itemone-strict-field}. The field and its marks are
+fixed before the level and carried through the two passes. \\
+Ordinary forms and Galois realizations &
+\secref{app-h}, \propref{weak-cm-attachment} and
+\lemref{lemma-c0}. The coefficient maps, lifts and normalized
+local representations are read on the original Hecke point. \\
+Prescribed level and theta grid &
+\propref{itemone-m2-17}, \propref{itemone-bare-level-tests}
+and \propref{itemone-m2-12}. The two passes retain the level,
+marked places, local parameters and test measures. \\
+Integral columns, ranks and period metrics &
+\propref{small-level-rank}, \propref{normalized-columns} and
+\lemref{period-map-height}. Use the divisor of the untwisted
+realization and the same \(B_u:N'_u\otimes K\to RR^\vee\otimes K\)
+for the finite inclusions and the infinite-place means. \\
+Measured spectrum and real periods &
+\propref{discarded-fraction}, \propref{indefinite-period} and
+\secref{app-g}. Use the same normalized spectral projections and
+the actual pair of columns, characters and Haar measures. \\
+Finite gains, denominator and covolumes &
+\propref{served-gain}, \propref{hecke-denominator} and
+\propref{itemone-m2-16}. The
+\hyperref[audit-split-three-reduction]{comparison at three}
+uses the original localizations in both conductor cases. \\
+Reference slope and signed comparison &
+\propref{itemone-m2-18} and \secref{family-comparison}.
+The fit uses the denominator of that member. The signed
+comparison uses its original \(RR\) and both level lattices. \\
+Reciprocity and averaging &
+Definition~\ref{marked-level-family} and \propref{prop-5}.
+Identify the top and partner labels from the same two weight arrays
+before applying the bound to each translate. \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\phantomsection\label{audit-common-refinement}
+\paragraph{Selection on the full windows.}
+Restrict \(\varepsilon\) by the tolerances of the field, grid and
+comparison theorems, and take \(\varepsilon\le 1/53\).
+Fix the \(J\) of \propref{prop-f4} for this \(\psi\) and \(\varepsilon\).
+In the order of \propref{order-of-level-choices}, choose \(C_8\) to
+dominate the conductor, class and prime bounds of \secref{sec-3}.
+Use \(C_5=4\), \(c_6=1/2\) and the positive \(C_b\) of
+\lemref{marked-subsets} for this \(J\).
+
+Fix the family height \(H=C_F\) and the common linkage parameter
+before the windows and rows. The grid threshold \(C_1\) and fit
+threshold \(C_0\) in \propref{itemone-m2-18} are lower bounds on
+\(C_F\). Require also \(C_F\ge 6577\), which includes the grid's
+bound \(6510\). In the fitted size calculation the choice
+\(C_t=401\) gives exponent \(16(402+9)=6576\).
+In \secref{family-comparison}, the other terms are \(O(P^9b)\)
+with \(P=1+x+f+m+k+t+N_m+L\le x^{401}\) eventually, by
+\(t\le x^{400}\) and \(m=O(x^{1/2})\). Neither exponent depends
+on the subsequent choices of the two gap parameters.
+
+Fix \(C_{\rm mark}\) in the range of \propref{marked-prop-d}.
+Take the marked-comparison thresholds of \secref{sec-4}
+for \(T_2(C_{\rm mark})\) and \(C(C_{\rm mark})\) before
+selecting the row. Choose the remaining standard parameters, then
+\(c_D\ge805\) and \(c_h\ge\max(1000,7c_D)\) in the stated order,
+enlarging them for the preceding thresholds. Use the rank proviso
+with constant \(3\). The bounds on level and stabilizer size are
+those of \secref{d2} and \secref{d6}.
+
+For these fixed choices, let \(X\) run through successively larger
+inputs to the prime-pair construction of \secref{sub-3-1} with the
+\(J\) of \propref{prop-f4}. Choose \(q,d\) first. Then
+\propref{prop-f4} gives \([Y,Y^2]\) with the estimates for these
+primes, and \lemref{rescaled-window} gives \([Z,Z^{3/2}]\),
+\(Z=k_0Y\), with the same pair throughout. Since \(Z\ge X^{1/J}\),
+we can take each new left endpoint greater than the preceding right
+endpoint plus one. Let \(\mathcal W\) be the union of these full
+intervals, discarding the finitely many initial ones below the
+preliminary cutoff. For every \(x\in\mathcal W\) use the field
+and prescribed localizations of \lemref{rescaled-window} in its
+interval. The rank bound \(t\le x^{400}\) gives
+\lemref{itemone-strict-field} on this field, and the prime-pair
+bound gives the character estimate on the same marked set.
+
+At each such \(x\), choose the admissible host, frame, ranks and
+the marked sets \(T,T_2\) in \secref{sub-3-4}. Use its provisional
+integer arrays and fixed word code, its \(q_0\) and its diagonal
+spaces of \secref{d4}. The frame also has the thin-weight and
+small-share conditions of \secref{sub-3-4} and \secref{sec-4}.
+The infinity weights and tame characters are
+those on this frame. The mass formulas and the short ray-class
+interval in \secref{d2} supply a compatible external level for
+any pair in the prescribed boxes, including the provisional pair.
+Keep the prescribed level throughout both passes of each member.
+The fine start has the actual level and character spaces on the
+original frame. The trace calculation of \secref{d4} supplies
+an occurring good type on the untwisted row using its two reference
+levels. \hyperref[trace-multiplicity-comparison]{The multiplicity comparison}
+on these levels then identifies the corresponding stage readings, so
+the initial nonzero theta comparison is on this row before the first
+specialization.
+
+Apply \propref{itemone-m2-17} at the provisional arrays on the
+reference label and then on every label of the frame. Its cutoff
+is uniform in the arrays and the prescribed compatible levels.
+The offsets and all the numerical arguments of the wall estimate
+agree across the provisional members as in \secref{sub-3-4}.
+Apply the successive averaging in \eqref{eq-marked-weight-residual}
+to obtain the actual two arrays. Transfer them to every label on
+the same frame. Recompute the row and column masses at the final
+weights. For each word the ray-class count gives its level prime in
+\((W_u,(1+1/(fk))W_u]\), with \(W_u\) formed from these masses
+as in \secref{d2}. For this choice the rank ratio
+\(\Gamma^2d_u^S/D_*\) belongs to \([1/3,3]\).
+Use \propref{itemone-m2-17} at those final levels. This fills \(I_x\)
+with the reference member and the chosen member for every
+translate in \(A\), and gives the label maps of
+Definition~\ref{marked-level-family}. The field, reciprocity data,
+place prolongations, marks and word code at this scale have not
+changed. The indices of the walls and their loss bounds are those
+on this same full frame.
+
+In each final pair the second core is over the first core's
+Henselian origin. The union of finite requests on this origin keeps
+its marked types, strict local conditions, coefficient embeddings and
+Frobenius polynomials. The first-core ray works for all powers prime
+to its residue characteristic by \propref{itemone-m2-08}; the
+second-pass identifications carry that ray on its actual side. Choose
+\(L_0\) with the precursor requests, then include the corner roots
+from its actual localizations and stages, including the live places
+above \(3\), in the request for \(L_1\).
+Keep the resulting original Hecke lattices, ordered point readings
+and both projected lattices. On this integral datum
+\propref{itemone-m2-13} and \propref{itemone-m2-14} give the linked
+period record, and \propref{itemone-m2-12} gives the full grid with
+the marked key of its starting grid. These are structural
+constructions on the chosen member. The denominator estimate is used
+later, in the fit of \propref{itemone-m2-18}.
+
+On each linked record use the lower projection of its untwisted
+divisor in \propref{small-level-rank}. The measured and
+wordwise comparisons of \propref{discarded-fraction} and
+\propref{indefinite-period} then use its own normalized test and
+Haar measure. The fractional ideal shift of the source of \(B_u\)
+keeps its rational space and its specified forms by
+\lemref{itemone-same-period-map}. The finite inclusions in
+\propref{normalized-columns} use the shifted lattice itself; every
+infinite comparison uses its prescribed source metric and the same
+reference dual metric. The reference and negative recursions meet
+on this period system by \lemref{itemone-same-period-system}.
+
+Once the family has been chosen, take the maximum of the eventual
+cutoffs of the comparisons on this family. Choose the full windows
+used in the conclusion with left endpoint above this maximum.
+They contain every scale up to their right endpoint, and at each
+such scale the choices above include all translates. In particular,
+the average in \secref{sec-6} uses the prescribed partner labels
+over \(A_0\).
+
+Let \(t\) denote the twist cutoff determined by the ranks of one
+such member. For each rational prime \(\ell\), its field \(E\)
+and the prescribed localizations give the nonnegative term
+\[
+ v_\ell=(\log\ell)\sum_{1\le j<t}s_{\ell,j}(E).
+\]
+The bound \eqref{eq-6} applies to every finite subsum because
+\(t\) is at most the field cutoff. Taking increasing finite
+sets of primes gives \(\sum_\ell v_\ell\le\sqrt b\). The same
+bound holds for the places used in the division.
+At a lift index \(j\), let \(\eta_j\) denote the weighted place sum
+in the \hyperref[hecke-denominator]{denominator estimate}. The
+rank equality at the smaller level gives \(d_{Z,0}(j)=D_0\). Using
+\((\log x)^2\le x^\varepsilon\) eventually and
+\(\sqrt b\le b\le B_0\), the denominator bound gives
+\[
+ \eta_j\le D_0(|C_N|+1)x^\varepsilon(B_0+N_c),
+ \qquad B_0=fmbx^\varepsilon .
+\]
+Here \(\eta_j\) sums the original local lengths over the nonbase
+coefficient places with their norm and ramification weights. At
+unmarked places the denominator uses the ordinary, exceptional,
+host and \(q,d\) comparisons at the selected depths. At the two
+marks use the signed good-point comparison on the same lattice.
+The calculation at \(3\) uses \propref{itemone-m3-syn} or
+\propref{itemone-host-small-prime-cost} according to \(Q_S\),
+and in both cases returns to the original period quotient as in
+\hyperref[audit-split-three-reduction]{the local comparison at three}.
+These bounds give a single \(C_{\rm den}=|C_N|+1\) for all
+members and stages. We can therefore apply \propref{itemone-m2-18}
+to this full grid, with the metric correction of the same reference
+lattice \(RR\). The negative comparison of \propref{itemone-m2-16}
+uses the original admitted cover, and
+\lemref{itemone-same-period-system} identifies its outer period
+system with the one used in the fit. The sharp comparison in
+\secref{family-comparison} uses both original level lattices on
+this system and the same signed comparison of \secref{sec-5}. The choice of the two weight arrays is
+successive, first the vector array and then the dual array.
+Their transport fixes the prime classes and labels, and hence the
+candidate primes and the sets \(\Sigma_p\) in
+\eqref{eq-marked-weight-residual}. With \(U=|T|mb\),
+that estimate and the local gain comparison give exceptional allowance
+and signed loss \(O(U)\) with a single family constant. Thus
+the loss bound has exponent \(e_L=0\).
+
+Fix a translate. For each of its words \(u\), let \(N'_u\) be the
+shifted numerator lattice, \(r_u\) its rank, \(h_u\) the height allowance
+of \lemref{period-map-height}, and \(T_u\) the level prime.
+The numerator has positive total rank, and its height-adjusted mean
+slope on this translate is
+\[
+ s_{\rm frame}=\frac{\sum_u r_u\bigl(\mu(N'_u)-h_u\bigr)}
+                         {\sum_u r_u}.
+\]
+We write \(\mu,\mu_{\max},\mu_{\min}\) for the mean, greatest
+and least Harder--Narasimhan slopes in the adopted metric
+normalization. The reference lattice \(RR\) is the lattice of the
+residual Gram comparison in \secref{integral-columns-periods-and-the-reference-slope}.
+Its metric dual is \(C=RR^\vee\), so
+\(\mu_{\min}(C)=-\mu_{\max}(RR)\) and
+\(\mu_{\rm dual}(RR)=\mu(C)\).
+Let \(F_o=2\sum_{j,w}\lambda_w e_w F_{jw}\) be the scalar offset
+on this translate, independent of the word. Here \(F_{jw}\)
+is the scalar correction at stage \(j\) and place \(w\) in
+\hyperref[ideal-slope-shift]{the slope comparison}, and
+\(\mathcal L=\log(a\,\operatorname{rd}(E))\) is the loss
+parameter, where \(\operatorname{rd}(E)=|\operatorname{disc}(E)|^{1/[E:\mathbb Q]}\)
+is the root discriminant of \(E\).
+For the marking primes \(g_0,g_1\), use the volume normalization
+\(v>0\) and put
+\[
+ A_T=\sum_{t\in T}a_t,\qquad
+ \omega=\gamma+\log(\pi/v)-\Re\ell_{\xi_d},\qquad
+ D_u=m\sum_{t\in T}a_t(\log a_t-1-\omega)-A_T\log T_u .
+\]
+The subscript \(w\) in \(E_{ujw}\) now denotes a finite place,
+and \(j\) a stage. This is the column exponent in the local
+integral comparison, and \(\mathrm{sz}_w(E_{ujw})\) is its
+size in the normalized logarithmic valuation at \(w\).
+For \(K\) the coefficient field, \(e_w=v_w(p)\) at
+\(w\mid p\), and \(\lambda_w=\log Nw/[K:\mathbb Q]\),
+this normalization is \(\mathrm{sz}_w(y)=2\lambda_w e_w y\).
+Write \(s_2=|T_2|\). The finite size comparisons give
+\begin{equation}
+\label{denominator-size-bounds}
+ B_0=fmbx^\varepsilon\le2nmbx^\varepsilon,\qquad
+ N_c=\frac{s_2kb x^{2\varepsilon}}{n^2}.
+\end{equation}
+Here \(N_c\) is the allowance for the number of marked partners.
+With one constant \(C_{\mathrm{ar}}\), the bounds obtained in
+\secref{family-comparison} take the form
+\[
+\begin{aligned}
+ s_{\rm frame}+\mu_{\max}(RR)&\le x^H b,\\
+ \mu(C)+h_u-F_o&\le D_u+
+ C_{\mathrm{ar}}\bigl(|T|a\mathcal L+m(B_0+N_c)x^{C_{\rm abs}\varepsilon}\bigr),\\
+ \left|\sum_w\mathrm{sz}_w(E_{ujw})-A_T\log(g_0g_1)\right|&\le C_{\mathrm{ar}} B_0,\\
+ |(h_u+A_T\log T_u)-(h_v+A_T\log T_v)|&\le C_{\mathrm{ar}}(|T|a\mathcal L+mB_0).
+\end{aligned}
+\]
+The third estimate holds for every admitted stage. The
+\hyperref[ideal-slope-shift]{fractional-ideal calculation}
+compares the shifted numerator slope with the model slope
+plus the local shifts, with error at most \(C_{\mathrm{ar}}X''(n)\) on
+every word. It uses the actual index of the integral column
+lattice and the two rank comparisons.
+
+The mass and volume formulas, degree and column-valuation
+bounds, and the two standard-lattice slope bounds are used
+on the same levels. The integral and ramified Hecke bounds
+and the second-branch length bound apply to the numerators
+on these levels. The height bound gives \(H\ge1\).
+The constants from division, counting, standard and shifted
+slopes, and the lost terms can be combined as
+\[
+ K=\max(C_d,0)+C_c+C_s+C_1+C_l+6,\qquad
+ c_{HH}=H,\qquad C_L=C_5 .
+\]
+The size bound for the partners of larger weight gives \(e_K=5\).
+
+Take the family cutoff \(x_T\) after the selection just made.
+The identical marked labels, weights and field on the reference
+and its translates allow these estimates to be used in the finite
+Fourier calculation for every \(\tau\in A_0\).
+\end{proof}
+
+For later reference, the required order of choices is
+\[
+\begin{gathered}
+\forall\psi\quad\exists\varepsilon_1>0\quad
+\forall\,0<\varepsilon<\varepsilon_1\quad
+\exists(\mathcal F,C_H,X_*)\quad
+\forall y\quad\exists Z\ge\max(1,y,X_*)\quad
+\forall x\in[Z,Z^{3/2}],\\
+G_\psi(x)\le x^{1/2+9\varepsilon}.
+\end{gathered}
+\]
+The cyclic level of \(\psi\) stays fixed. The auxiliary primes
+may be chosen anew on another interval.

@@ -1,0 +1,28 @@
+\section{A prime-only formulation of the analytic window}
+
+\label{appendix-b.-a-prime-only-formulation-of-the-analytic-window}
+
+\label{app-b}
+
+The signed statistic in \secref{sec-1} includes prime powers. The equivalent formulation below uses primes away from the conductor and reverses the direction of the inequality when the centered sum is expressed as a tail integral.
+
+The window required of arithmetic has a useful equivalent formulation. Put \(\nu=3o+1\) and
+
+\[
+ \Theta_\psi(v)=\sum_{\substack{p\le v\\p\nmid M}}
+    (3o+o\,\mathbf1_{\psi(p)=1})\log p .
+\]
+
+Then for \(x\ge2\),
+
+\begin{equation*}
+ \nu G_\psi(x)=-x\int_x^\infty
+       \frac{\Theta_\psi(v)-\nu v}{v^2}\,dv+O_\psi(\sqrt x).
+\tag{12}
+\label{eq-12}\end{equation*}
+
+In particular the corresponding prime estimate is a \emph{lower} bound for this integral, \(-C_{\psi,\eta}x^{-1/2+\eta}\), throughout arbitrarily distant \(3/2\)-windows, for every \(\eta>0\). Fixed constants can be absorbed by first using \(\eta/2\).
+
+\emph{Proof.} Form \(P=\zeta^{3o}\prod_{\chi\in I_\psi} L_\chi\). At \(p^j\) the logarithmic derivative coefficient after division by \(\log p\) is \(a_j(p)=3o+\sum_\chi\chi(p)^j\), real and bounded by \(4o\). At unramified primes, \(a_1\) is exactly the displayed weight by cyclic orthogonality. Let \(\mathcal R\) contain \(j\ge2\) and the omitted ramified \(j=1\) terms. Their total absolute unweighted mass up to \(v\) is \(O_\psi(\sqrt v)\) by Chebyshev's bound applied to prime powers. Their ramp consequently contributes \(xC_{\mathcal R}+O_\psi(\sqrt x)\), where \(C_{\mathcal R}=\sum_{\mathcal R}a_j(p)\log p/p^j\). The retained ramp contributes \(x\int_1^x\Theta_\psi(v)v^{-2}\,dv\).
+
+Write \(D_P(1+h)=-\nu/h+\gamma_P+O_\psi(h)\) for the logarithmic derivative. The fixed-modulus prime number theorem with its classical error makes \((\Theta_\psi(v)-\nu v)/v^2\) absolutely integrable. Integrating with weight \(v^{-2-h}\) and then taking \(h\downarrow0\) gives \(\int_1^\infty(\Theta_\psi-\nu v)v^{-2}\,dv=-\nu-\gamma_P-C_{\mathcal R}\). Inserting the centerings in (2) cancels this constant and proves (12). For the fixed-modulus analytic input see T. Tao, \emph{254A, Notes 2}, Exercise 55(i)--(iii). Its error alone is too large for the required window \cite[{Exercise 55(i)--(iii)}]{tao-ant}.

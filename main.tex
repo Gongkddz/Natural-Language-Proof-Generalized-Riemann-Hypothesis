@@ -1,0 +1,128 @@
+\documentclass[11pt,a4paper]{amsart}
+
+\usepackage[top=25mm,bottom=27mm,left=23mm,right=23mm]{geometry}
+\usepackage{mathtools,amssymb}
+\usepackage{unicode-math}
+\usepackage{microtype}
+\usepackage{array,booktabs,longtable,calc}
+\usepackage{etoolbox,xspace}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+\usepackage{xcolor}
+\usepackage[unicode]{hyperref}
+\usepackage{bookmark}
+\usepackage{xurl}
+\usepackage{footnotehyper}
+\makesavenoteenv{longtable}
+
+\definecolor{referenceblue}{HTML}{184667}
+\hypersetup{colorlinks,linkcolor=referenceblue,citecolor=referenceblue,
+  urlcolor=referenceblue,bookmarksdepth=3,pdflang=en,
+  pdfauthor={Levent Alpöge and Claude},
+  pdftitle={The Dirichlet generalized Riemann hypothesis: An exposition of Alpöge's argument}}
+\urlstyle{same}
+\setlength{\emergencystretch}{3em}
+\renewcommand{\thepart}{\Roman{part}}
+\setcounter{tocdepth}{2}
+\setcounter{secnumdepth}{2}
+\allowdisplaybreaks[2]
+\raggedbottom
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\providecommand{\Sha}{\mathop{\mathrm{Sha}}}
+
+\newtheoremstyle{statement}{.65\baselineskip}{.65\baselineskip}{\normalfont}
+  {0pt}{\bfseries}{.}{.55em}{}
+\theoremstyle{statement}
+\newtheorem*{mainresult}{Theorem}
+\newcommand{\secref}[1]{Section~\ref{#1}\xspace}
+\newcommand{\lemref}[1]{Lemma~\ref{#1}\xspace}
+\newcommand{\propref}[1]{Proposition~\ref{#1}\xspace}
+\newcommand{\thmref}[1]{Theorem~\ref{#1}\xspace}
+\newtheorem*{resultbody}{\resultname}
+\newtheorem{numberedresult}{\resultname}[section]
+\newtheorem{proposition}[numberedresult]{Proposition}
+\newtheorem{definition}[numberedresult]{Definition}
+\numberwithin{equation}{section}
+\newenvironment{result}[2]{%
+  \def\resultname{#1}%
+  \ifboolexpr{test {\ifstrequal{#1}{Proposition}} or
+              test {\ifstrequal{#1}{Lemma}} or
+              test {\ifstrequal{#1}{Corollary}} or
+              test {\ifstrequal{#1}{Theorem}}}{%
+    \def\endresultname{\end{numberedresult}}%
+    \ifstrempty{#2}{\begin{numberedresult}}{\begin{numberedresult}[{#2}]}%
+  }{%
+    \def\endresultname{\end{resultbody}}%
+    \ifstrempty{#2}{\begin{resultbody}}{\begin{resultbody}[{#2}]}%
+  }%
+}{\endresultname}
+
+\title[The Dirichlet generalized Riemann hypothesis]{%
+  The Dirichlet generalized Riemann hypothesis\\
+  An exposition of Alpöge's argument}
+\author[Levent Alpöge and Claude]{Levent Alpöge and Claude}
+\thanks{Lean translator: Kaiwen Jin
+  (\href{mailto:yui.ui.siki@gmail.com}{\nolinkurl{yui.ui.siki@gmail.com}}).}
+\keywords{Dirichlet \(L\)-functions, generalized Riemann hypothesis,
+  smoothed prime sums, theta periods, arithmetic covolumes}
+\subjclass[2020]{11M26, 11M06, 11F80, 11G18}
+
+\begin{document}
+\begin{abstract}
+We prove the Dirichlet generalized Riemann hypothesis using
+Levent Alpöge's comparison of arithmetic lattices and theta periods.
+A zero to the right of the critical line produces a pole in the
+transform of a real, positively weighted sum of smoothed prime-power
+counts. A one-sided bound on arbitrarily late intervals
+\([Z,Z^{3/2}]\) excludes such poles. The arithmetic argument bounds
+strict cohomology lengths uniformly over the fields in a real
+interval, then compares integral lattices and theta periods at
+prescribed levels. The covolume comparison uses two independent shifts
+of the flag weights. The orbital comparison uses decay of real flag
+integrals and arithmetic counts on the same lattices. Together the
+comparisons bound a signed arithmetic difference at every translate
+indexed by a finite reciprocity group. Finite Fourier inversion gives
+the required bound on the weighted prime-power sum, and the functional
+equation gives the conclusion throughout the critical strip.
+\end{abstract}
+\maketitle
+\tableofcontents
+\clearpage
+
+\input{sections/introduction}
+
+\part{The analytic reduction and the arithmetic estimates}
+\input{sections/signed-criterion}
+\input{sections/simultaneous-comparisons}
+\input{sections/field-window}
+\input{sections/marked-divisibility}
+\input{sections/integral-division}
+\input{sections/fourier-comparison}
+
+\part{Field estimates and arithmetic level constructions}
+\input{sections/f-field-estimate}
+\input{sections/h-ordinary-support}
+\input{sections/c-galois-attachment}
+\input{sections/d-prescribed-level}
+
+\part{Period comparisons, covolumes and trace estimates}
+\input{sections/e-period-comparisons}
+\input{sections/g-real-restriction}
+\input{sections/i-multiplicity}
+\input{sections/j-arithmetic-covolume}
+\input{sections/k-gain-comparison}
+\input{sections/l-trace-comparison}
+
+\part{Additional arithmetic comparisons}
+\input{sections/item01-field}
+\input{sections/item01-level}
+\input{sections/item01-three}
+
+\appendix
+\input{sections/a-numerical-domain}
+\input{sections/b-prime-formulation}
+
+\bibliographystyle{amsplain}
+\bibliography{references}
+\end{document}
