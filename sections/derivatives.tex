@@ -1,0 +1,603 @@
+\section{Coupled theta derivatives}
+\label{app:coupled-derivatives}
+
+At a prime \(p\) inert or ramified in \(K\), the reduction
+of the formal theta parameter pairs different complex
+embeddings. The pair attached to an exponent \(p^j\) is
+determined by the class of \(-p^j\) in \(\Phi\). We give the
+calculation that cancels these pairings in products of
+theta functions.
+
+\subsection{The normalized CM theta function}
+\label{sec:cm-theta}
+
+Let \(\Lambda\) be a homothety of \(\OO_K\), and choose
+\(t_0\) whose class in \(\tfrac12\Lambda/\Lambda\) is nonzero on
+both factors of \(\OO_K/2\OO_K\). Scale \(\Lambda\) and \(t_0\)
+so that \(\wp''(t_0)=2\). This is possible because
+\(\wp(t_0)\) is a simple root of the Weierstrass cubic.
+Use the sigma function \(\sigma\) with the Appell--Humbert
+normalization for \(\pi z\overline w/\operatorname{area}(\Lambda)\),
+and let \(\theta\) be its translate with zero at \(t_0\),
+normalized by \(\theta(0)=1\). Write \(U_y\) for translation
+on functions of degree one with the factor
+\(\exp(-\pi(z\overline y+|y|^2/2)/\operatorname{area}(\Lambda))\).
+With \(\xi=\wp(z+t_0)-\wp(t_0)\), put
+\(\phi=(\xi'-a_1\xi)/2\), where \(a_1^2=12\wp(t_0)\). Then
+\begin{equation}\label{eq:cm-cubic}
+ \phi^2+a_1\xi\phi=\xi^3+\xi,\qquad
+ \xi'=2\phi+a_1\xi,\qquad \phi'=1+3\xi^2-a_1\phi .
+\end{equation}
+This follows by shifting the Weierstrass equation by
+\(\wp(t_0)\) and using \(\wp''(t_0)=2\).
+In particular \(\xi=z^2+O(z^4)\) and \(\phi=z+O(z^2)\).
+
+\begin{lemma}\label{lem:cm-integral-algebra}
+At every embedding \(\iota\colon \C\hookrightarrow\C_p\), the
+cubic \eqref{eq:cm-cubic} is integral with unit discriminant.
+Put \(R=\OO_{\C_p}\) and regard the Taylor series at zero
+as series over \(\C_p\) via \(\iota\). The ring
+\(\mathcal A=R[[\phi]]\) is stable under \(d/dz\).
+For \(\delta\in\OO_K\setminus\{0\}\), \(D=\delta\bar\delta\), and
+\(\delta y\in\Lambda\),
+\begin{equation}\label{eq:cm-translate-integrality}
+ (U_y\theta)(\bar\delta z)=\theta(z)^D V_y(z),
+ \qquad V_y\in\mathcal A .
+\end{equation}
+Writing \(\theta=\exp(-L)\), one has
+\(L(0)=L'(0)=0\), \(L''=L_2+\xi\), and
+\(\sqrt{-d}\,L_2\in R\).
+\end{lemma}
+
+\begin{proof}
+The complex curve has algebraic integral \(j\)-invariant
+and hence potentially good reduction
+\cite[Theorem~II.6.1]{SilvermanAdvanced}.
+Over a finite extension giving good reduction and defining the
+endomorphisms, these endomorphisms act on the smooth model.
+The marked two-torsion point has nonzero reduction. At odd
+primes this follows from the étaleness of the two-torsion.
+At \(2\), the two idempotents of \(\OO_K/2\OO_K\) split the
+finite flat two-torsion into rank-two groups. At least one
+is étale. Two connected factors would each have a nonzero
+tangent space in the special fiber, contrary to the
+one-dimensional tangent space of the elliptic curve.
+The marked point has nonzero component in the étale factor.
+Move it to \((0,0)\) in an integral Weierstrass equation.
+Then \(a_3=a_6=0\), and smoothness at that point gives
+\(a_4\in R^\times\). A Weierstrass scaling by a fourth root
+of \(a_4\) makes \(a_4=1\), and the shear of the second
+coordinate by \(s\) times the first removes \(a_2\), with
+\(s^2+a_1s=a_2\) in the scaled equation. These changes are
+integral after extension. Two such normalized equations
+with the same marked point have no coordinate translations,
+and their scaling satisfies \(u^4=1\) by comparison of
+the \(a_4\)'s. It follows that the particular equation
+\eqref{eq:cm-cubic} has integral coefficients and unit
+discriminant \(a_1^4-64\). At the origin \(\xi\) is a series
+over \(R\) in \(\phi\), by the equation and its unit partial
+derivative in \(\xi\). The last identity in \eqref{eq:cm-cubic}
+now proves stability under differentiation.
+
+For the integral estimate set
+\(h(z)=\max(|\sigma(z)|_p,|\theta(z)|_p)\), evaluating absolute
+values through \(\iota\). The two sections have disjoint
+zero sets. The sigma addition formula gives
+\(\sigma^2/\theta^2=\xi\) and
+\(\theta^2/\sigma^2=\wp(z)-\wp(t_0)\). The duplication formula
+for \(\sigma\) gives \(\sigma(2z)^2=\wp'(z)^2\sigma(z)^8\).
+Using the shifted cubic and \(\wp(z)-\wp(t_0)=1/\xi\),
+and then the duplication formula for the first coordinate,
+gives
+\[
+ \begin{split}
+ \sigma(2z)^2&=\sigma^2\theta^2
+         (4\theta^4+a_1^2\sigma^2\theta^2+4\sigma^4),\\
+ \theta(2z)^2&=(\theta^4-\sigma^4)^2 .
+ \end{split}
+\]
+All factors on the right are at \(z\). These homogeneous
+polynomials of degree eight have no common zero at a
+nonzero reduction of \((\sigma,\theta)/h\), where division
+means rescaling by an element of absolute value \(h\).
+Indeed where the second polynomial vanishes both normalized
+coordinates are units and \(\xi=\pm1\) in the residue field.
+The remaining factor is \(a_1^2\pm8\) up to a unit.
+Both are units since their product is the discriminant.
+Thus \(h(2z)=h(z)^4\). By the monic equation for
+\(\phi\theta^3\) obtained from \eqref{eq:cm-cubic},
+\(|\phi\theta^3|_p\le h^3\) on the entire curve.
+Sections of degree \(u\) are spanned by
+\(\theta^{u-2i-3j}(\sigma^2)^i(\phi\theta^3)^j\)
+with \(j=0,1\) and \(2i+3j\le u\), by the pole orders at
+\(t_0\). Every such section is bounded by a constant times
+\(h^u\).
+
+For an endomorphism \(a\ne0\) of degree \(D=a\bar a\),
+write
+\[
+ R_{a,y}(z)=
+   \frac{|\exp(-\pi(az\bar y+|y|^2/2)/
+                     \operatorname{area}(\Lambda))|_p\,h(az+y)}
+        {h(z)^D}.
+\]
+If \(y\) is torsion, this has finite supremum. In fact,
+raising each translated section in its numerator to
+twice the torsion order makes it a section of the
+corresponding power of the degree-\(D\) bundle. This
+follows from the multiplier law for torsion translations
+and the degree formula for pullback. For the latter,
+the sign multiplier at \(\lambda\in\Lambda\) is
+\(\exp(\pi i E(\bar\omega\lambda,\lambda))\), where
+\(E\) is the integral alternating form of the lattice
+and \(\omega=(1+\sqrt{-d})/2\). Both the Hermitian form
+and \(E\) are multiplied by \(D\) under \(a\).
+The section bound just proved applies. The duplication
+identity and the translation exponent give
+\[
+ R_{a,y}(z)^4=R_{a,y}(2z) R_{1,y}(2az+y).
+\]
+Taking suprema first at \(a=1\) and then at arbitrary \(a\)
+gives \(R_{a,y}\le1\).
+
+For \(a=\bar\delta\) and \(\delta y\in\Lambda\), the translated
+pullback itself is a section of degree \(D\). Its multiplier
+differs from that of the untranslated pullback by the
+character at \(D(y/\bar\delta)=\delta y\), which is trivial
+on \(\Lambda\). Hence the quotient in
+\eqref{eq:cm-translate-integrality} is \(P(\xi)+\phi Q(\xi)\)
+for polynomials \(P,Q\). At integral values of \(\xi\),
+one has \(h=|\theta|_p\), so the quotient has absolute
+value at most one at both points above \(\xi\).
+For each residual \(\xi\) outside the zeros of
+\(4\xi^3+a_1^2\xi^2+4\xi\), their \(\phi\)-coordinates
+differ by a unit. The polynomial excluded here is nonzero
+in every characteristic, since \(a_1\) is a unit at \(2\).
+Subtracting the two evaluations bounds \(Q\), and then
+\(P\), by one on these fibers. The residue field is infinite,
+so the Gauss norm of each polynomial is at most one.
+This proves \eqref{eq:cm-translate-integrality}.
+
+The theta addition identity is
+\[
+ \theta(z+w)\theta(z-w)
+  =\theta(z)^2\bigl(\theta(w)^2-\xi(z)\sigma(w)^2\bigr).
+\]
+Taking the coefficient of \(w^2\) gives \(L''=L_2+\xi\).
+For \(a\in\OO_K\), \eqref{eq:cm-translate-integrality}
+with \(y=0\) proves that
+\(\exp(a\bar a L(z)-L(az))\) is an \(\mathcal A\)-unit
+with constant coefficient one. Its logarithmic derivative
+is in \(\mathcal A\). The difference of these derivatives
+for \(\omega\) and \(\bar\omega\) has linear coefficient
+\(\pm\sqrt{-d}\,L_2\), since their norms coincide and
+\(\omega^2-\bar\omega^2=\sqrt{-d}\).
+The linear coefficient of an element of \(\mathcal A\)
+is integral since \(\phi'(0)=1\). This proves the last bound.
+\end{proof}
+
+One consequence used at the split primes is the following
+ordinary integral jet calculation. For torsion \(y_i\) with
+\(\delta y_i\in\Lambda\), consider a product of
+\(U_{y_i}\theta\) at linear forms \(\sum_j c_{ij}z_j\)
+with \(c_{ij}/(\bar\delta d)\in R\).
+All of its derivatives at zero are integral. In fact the
+algebra generated by \(\mathcal A,L'\) and \(\theta\) is stable
+under \(d\,d/dz\), by \(dL_2\in R\), and all its elements
+have integral constant terms. The assertion follows from
+\eqref{eq:cm-translate-integrality} and the chain rule, using
+a copy of that algebra at each linear form divided by
+\(\bar\delta\).
+
+\begin{lemma}\label{lem:cm-nonsplit-parameter}
+Let \(p\ge13\) be nonsplit in \(K\). Put \(q=p^e\), where
+\(e=2\) for an inert prime and \(e=1\) for \(p=d\), and
+write \(\nu=e/2\), \(Q=q-1\). There are \(\varpi,\pi\in R\)
+of valuations \(\nu/Q,\nu\), respectively, and
+\(S,\psi\in XR[[X]]\) with
+\begin{equation}\label{eq:cm-parameter-congruence}
+ S-S^q\equiv X,\qquad
+ \psi\equiv u_0X^2+u_1S^{p+1}+u_2S^{p+q}\pmod{\pi}.
+\end{equation}
+In the inert case \(u_0=0\) and \(u_1\in R^\times\).
+For each positive \(n\) prime to \(p\), there are
+\(N_p\in R^\times\) and \(\kappa\) of valuation
+\(1/(p-1)-\nu\) such that for every \(ny\in\Lambda\)
+the expansion at \(\varpi X\) is
+\begin{equation}\label{eq:cm-normal-form}
+ (U_y\theta)(\varpi X)
+       =\exp(\kappa\psi(N_pX))V_y(N_pX),
+       \qquad V_y\in R[[X]] .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+The endomorphisms of the good model act on its completed
+local ring at the identity. In the coordinate \(\phi(z)\)
+on the parameter curve, they act by \(z\mapsto az\).
+This coordinate vanishes at \(z=0\), which corresponds to
+the marked point in \eqref{eq:cm-cubic}; translation by
+that point identifies the two completed local rings.
+The same stability holds for limits \(a\in\OO_{K,p}\).
+The exponential \(\exp((a\bar a)L(z)-L(az))\) belongs
+to \(\mathcal A\) for these limits, since each coefficient
+is continuous in \(a\) and \(a\bar a\). In particular for
+\(\zeta^Q=1\) the norm in this exponent is \(\zeta^{p+1}\).
+In the inert case this is the unramified norm. In the
+ramified case \(\zeta\) lies in \(\Q_p\) and
+\(\zeta^{p+1}=\zeta^2\).
+
+Take \(T=Q^{-1}\sum_{\zeta^Q=1}\zeta^{-1}\phi(\zeta z)\).
+It generates \(\mathcal A\), since its linear term in
+\(\phi\) is \(\phi\). Its inverse \(Z\) has the form
+\[
+ Z(T)=T+\sum_{j\ge1} z_{1+jQ}T^{1+jQ},\qquad Z'\in R[[T]].
+\]
+The powers occur by \(\mu_Q\)-equivariance, and the
+derivative is integral since \(dT/dz\) is an
+\(\mathcal A\)-unit. Let \(\alpha=p\) in the inert case
+and \(\alpha=\sqrt{-d}\) in the ramified case.
+Its reduction is a purely inseparable isogeny of degree
+\(q\). In the ramified case its tangent map is zero and
+its degree is \(p\). In the inert case an étale
+\(p\)-torsion component would give a unital action of
+\(\F_{p^2}\) on a cyclic group of order \(p\); thus the
+reduction of \([p]\) has no separable part.
+If \(F_\alpha(T)\) is the integral endomorphism in the
+\(T\) coordinate, its coefficient at \(T^q\) is a unit.
+Comparing this degree in \(Z(F_\alpha(T))=\alpha Z(T)\)
+gives \(v_p(z_q)=-\nu\).
+Choose \(\varpi^Q=-1/z_q=\pi\).
+For \(j\ge2\) one has \(v_p(1+jQ)\le(j-1)\nu\).
+For \(e=2\) this follows for \(j\ge3\) from
+\(1+jQ<p^j\), with \(j=2\) a unit. For \(e=1\),
+the cases \(j=2,3\) are units, and for \(j\ge4\)
+\(1+jQ<p^{1+\lfloor(j-1)/2\rfloor}\).
+It follows from the integral derivative that
+\(\varpi^{-1}Z(\varpi X)\) is integral and congruent to
+\(X-X^q\) modulo \(\pi\). Its inverse is \(S\).
+
+Set \(\kappa_0=\varpi^{p+1}/p\), and let \(\mathcal P\) retain
+only degrees \(p+1\bmod Q\). We claim that
+\(\psi=\kappa_0^{-1}(\mathcal P L)(\varpi X)\) has
+\eqref{eq:cm-parameter-congruence}.
+To check the two possible nonquadratic terms, put
+\(M=(L-L_2 z^2/2)\circ Z\). Then \(M'=A Z'\), with
+\(A(0)=0\) and \(A'=(\xi\circ Z)Z'\) integral.
+For \(D_j=p+1+jQ\), a term in the coefficient of \(M'\)
+in degree \(D_j-1\) uses the coefficient of \(A\) in
+degree \(i=p+(j-h)Q>0\) and that of \(Z'\) in degree \(hQ\).
+Its contribution to \([T^{D_j}]\kappa_0^{-1}M(\varpi T)\)
+has valuation at least
+\[
+ 1+j\nu-v_p(D_j)-v_p(i)+v_p([T^{hQ}]Z').
+\]
+Here the last term is nonnegative and is \(\nu\) at \(h=1\).
+For \(j=0\) the bound is nonnegative. For \(j=1\),
+\(v_p(D_j)=1\) and \(i\) is divisible by \(p\) only
+at \(h=1\), when \(i=p\). The bound is again nonnegative.
+For \(2\le j\le7\), \(D_j\) is prime to \(p\), and
+\(i=p\) is the only possibility with positive valuation.
+For \(j\ge8\), both indices are at most \((j+2)q\), and
+\(1+j\nu-2\log_p((j+2)q)\ge\nu\) for \(p\ge13\) and
+\(e=1,2\). Thus all terms with \(j\ge2\) vanish modulo \(\pi\).
+The series \(M\) starts in degree at least four. The
+quadratic term is retained only if \(e=1\), when
+\(v_p(\kappa_0^{-1}\varpi^2L_2/2)\ge0\).
+The equivariance of \(Z\) makes the projection commute
+with the substitution by \(Z\); substituting \(S\) after
+rescaling therefore proves \eqref{eq:cm-parameter-congruence}.
+
+In the inert case the \(T^{p+1}\) coefficient gives
+\[
+ u_1=\frac{[z^{p-1}]\xi}{p+1}.
+\]
+To see it is a unit, for \(f\in\mathcal A\) the reduction
+of \([z^{p-1}]f'\) is zero. Indeed in degrees at most \(p\),
+\(Z=T\) and \(f\circ Z\) has integral coefficients,
+so the derivative introduces a factor \(p\).
+The cubic gives, for \(a\ge0\),
+\[
+  (\xi^a\xi')'=(4a+6)\xi^{a+2}
+                +(a+1)a_1^2\xi^{a+1}+(4a+2)\xi^a .
+\]
+All the functions differentiated here are in \(\mathcal A\).
+If \([z^{p-1}]\xi\) were zero in the residue field,
+induction using \(0\le a\le(p-5)/2\) would give the same
+for \(\xi^{(p-1)/2}\), whose coefficient there is one.
+This proves the assertion about \(u_1\).
+
+Finally put \(n_0=nQ\), and take \(N_p=n_0^{-1}\),
+\(\kappa=-n_0^2\kappa_0\).
+The product
+\[
+ \prod_{\zeta^Q=1}
+     \exp\bigl(\zeta^{-(p+1)}L(\zeta z)-L(z)\bigr)
+       =\exp\bigl(Q(\mathcal P L-L)(z)\bigr)
+\]
+is an \(\mathcal A\)-unit. For each factor use the integral
+exponential for the endomorphism \(\zeta^{-1}\), evaluated
+at \(\zeta z\). Apply \eqref{eq:cm-translate-integrality}
+to \(\delta=n_0\) and raise the product to \(n_0^2/Q\)
+to replace \(\theta(z)^{n_0^2}\) by
+\(\exp(-n_0^2(\mathcal P L)(z))\) times an element of
+\(\mathcal A\). Elements of \(\mathcal A\) become integral
+series at \(z=\varpi X\), since \(T(\varpi X)=\varpi S(X)\).
+This gives \eqref{eq:cm-normal-form}, with the same
+\(N_p,\kappa\) for all the translates. The valuation of
+\(\kappa_0\) is \((p+1)\nu/(q-1)-1=1/(p-1)-\nu\).
+\end{proof}
+
+\subsection{Coupling the places}
+
+Write \(R=\OO_{\C_p}\), let \(\iota\colon \C\hookrightarrow\C_p\),
+and normalize \(v_p(p)=1\). We use
+\[
+ (e,\nu)=
+ \begin{cases}
+ (2,1),&p\ \text{inert in }K,\\
+ (1,\tfrac12),&p=d.
+ \end{cases}
+\]
+Choose \(\pi\in R\) of valuation \(\nu\).
+Let \(u_a\in E\) be finitely many vectors with
+\(N_1u_a\in\OO_E\) and
+\[
+ \sum_a v(u_a)\overline{v'(u_a)}=M\,\mathbf 1_{v=v'},
+ \qquad M\in\Z_{>0},\quad p\nmid M .
+\]
+For \(\beta\in R\) put \(z_{v,a}=\beta\iota(\overline{v(u_a)})\).
+These lie in \(R\) since \(p\nmid N_1\).
+
+\begin{lemma}\label{lem:coupling}
+In \(R/(\pi)\), for \(j\) odd in the inert case and \(j\ge0\)
+in the ramified case, one has
+\begin{equation}\label{eq:frame-coupling}
+ \sum_a z_{v,a}^{p^j}z_{v',a}
+   =\beta^{p^j+1}M\,\mathbf 1_{v'=[-p^j]v}.
+\end{equation}
+Suppose \(S,\psi\in R[[X]]\) vanish at zero and satisfy
+\[
+ S-S^{p^e}\equiv X,\qquad
+ \psi\equiv u_0X^2+u_1S^{p+1}+u_2S^{p+p^e}\pmod{\pi},
+\]
+where \(u_0=0\) and \(u_1\in R^\times\) in the inert case.
+For finitely many indices \(c\) write
+\(L_{a,c}(X)=\sum_v z_{v,a}X_{v,c}\) and
+\(\Psi(X)=\sum_{a,c}\psi(L_{a,c}(X))\).
+Let \(Z_{v,c}\) be power series over \(R\) with zero constant
+term and \(B\ge1\). Suppose the relations
+\begin{equation}\label{eq:null-couplings}
+ \sum_{v,c}Z_{v,c}^{p^j}Z_{[-p^j]v,c}=0
+\end{equation}
+hold modulo \(\pi\) and terms of degree \(>B\), for the
+indicated exponents with \(p^j\le B\).
+If \(v_p(\kappa)=1/(p-1)-\nu\), then
+\(\exp(\kappa\Psi(Z))\) is integral through degree \(B\).
+For inert \(p\) and unit \(\beta\), the reduction of
+\(\partial_{X_{v',c}}\Psi\) modulo the maximal ideal of
+\(R\) has nonzero coefficients precisely at
+\(X_{v,c}^{p^j}\) for \(j\) odd and \(v'=[-p^j]v\).
+\end{lemma}
+
+\begin{proof}
+On \(\overline{v(u_a)}\), applying Frobenius \(j\) times
+amounts modulo \(\pi\) to applying the embedding
+\([-p^j]v\) to \(u_a\). On the cyclotomic generator
+this is the identity \((\zeta^{-s})^{p^j}
+=\zeta^{-sp^j}\) for the class \(s=v\).
+On \(\OO_K\), Frobenius is conjugation modulo \(p\)
+when \(p\) is inert, so its odd powers cancel the conjugation.
+When \(p=d\), conjugation is already trivial modulo \(\pi\)
+on \(\OO_K\), whose image is the prime field. The two
+identities extend to \(\OO_K[\zeta]\) and to the denominators
+\(N_1\), which are units. The frame pairing gives
+\eqref{eq:frame-coupling}.
+
+In the truncated ring of characteristic \(p\) the series of
+positive order are nilpotent. With \(L=L_{a,c}(Z)\) one has
+\(S(L)=\sum_{i\ge0}L^{p^{ei}}\) there, by iterating
+\(S(L)-S(L)^{p^e}=L\). This sum is finite in the truncated
+ring. By \eqref{eq:frame-coupling} and \eqref{eq:null-couplings},
+\(\sum_{a,c}L_{a,c}(Z)^{p^j+1}=0\) for every indicated \(j\);
+for larger \(j\) the terms have degree \(>B\).
+In \(\sum_{a,c}S(L_{a,c}(Z))^{p+1}\), each term with
+Frobenius exponents \(b,b'\) is a Frobenius power of
+\(\sum_{a,c} L_{a,c}(Z)^{p^{|b-b'|}+1}\).
+Here \(b-b'\) is odd if \(e=2\), because the two exponents
+come from \(ei+1\) and \(ei'\). In the expression with
+power \(p+p^e\) the two exponents are \(ei+1\) and
+\(ei'+e\), with the same parity property. Both sums vanish.
+When \(e=1\), the expression with power \(2\) vanishes by
+the \(j=0\) relation; when \(e=2\) its coefficient \(u_0\)
+is zero. Thus the coefficients of \(\Psi(Z)\) through
+degree \(B\) belong to \(\pi R\). In degree at most \(B\)
+the \(n\)-th exponential term has valuation at least
+\(n/(p-1)-v_p(n!)\ge0\), since \(\kappa\pi\) has valuation
+\(1/(p-1)\). Only finitely many terms contribute
+to each degree.
+
+In the inert case, differentiation after reduction to the
+residue field kills \(u_2 S^{p+p^2}\), and \(S'=1\) follows
+from \(S-S^{p^2}=X\). The derivative is consequently
+\[
+ u_1\sum_a z_{v',a}S(L_{a,c}(X))^p
+   =u_1\sum_{\substack{j\ge1,\ j\ {\rm odd}\\v\in\Phi}}
+       \left(\sum_a z_{v',a}z_{v,a}^{p^j}\right)X_{v,c}^{p^j}.
+\]
+The monomials here are distinct. The coefficient for
+\(v'=[-p^j]v\) is a unit by \eqref{eq:frame-coupling},
+since \(\beta,u_1,M\) are units. All other coefficients
+are zero.
+\end{proof}
+
+Apply Lemma~\ref{lem:cm-nonsplit-parameter} with a common
+prime-to-\(p\) torsion order and absorb \(N_p\) in \(\beta\).
+After substituting the linear forms, the product of the
+translated theta functions has exponential part
+\(\exp(\kappa\Psi)\) and an integral power series factor.
+It is therefore integral on the substitutions of
+Lemma~\ref{lem:coupling} in the scaled variables.
+
+\subsection{Divisibility of Schur derivatives}
+
+Fix a list of Frobenius exponents \(J\) as in
+Lemma~\ref{lem:coupling}. At \(v\in\Phi\) let \(\kappa_{v,h}\)
+be the number of columns of height \(h<n'\) in a Young diagram,
+and let \(B=\sum_{v,h} h\kappa_{v,h}\) be its total number of
+boxes, summed over \(v\). For a set of places \(V_0\) define
+\[
+ t_v=\mathbf 1_{v\notin V_0}\kappa_{v,1},\qquad
+ r_v=\sum_{h\ge2}\kappa_{v,h},\qquad
+ B_v=\sum_{h\ge2}h\kappa_{v,h}.
+\]
+The set \(V_0\) marks the height-one columns for which
+divisibility will be supplied by a scalar on the indicated rows.
+The cost of cancelling all other pairings is
+\begin{equation}\label{eq:coupling-cost}
+ C=\sum_{\substack{j\in J,\ v\in\Phi\\v'=[-p^j]v}}
+ \left\{\min\left(\frac{t_v}{p^j},r_{v'}+t_{v'}\right)
+       +\frac{r_v}{p^j}
+       +\min\left(\frac{B_v}{p^j},B_{v'}\right)\right\}.
+\end{equation}
+
+To see this, let \(Y_{v,a,i}\in R\) be arbitrary, with
+\(a\) a row index and \(0\le i<n'\). At each \(v,h\), we
+may replace the length-\(h\) column of coordinates
+\((Y_{v,a,i})_{i<h}\) by its product with a single
+\(h\times h\) matrix \(M_{v,h}\) over \(R\). Write \(m_a\)
+for a coordinate of this product and \(m'_a\) for a
+coordinate at \(v',h'\). We impose
+\(\sum_a m_a^{p^j}m'_a=0\bmod\pi\) except when \(h=1\)
+and either \(v\in V_0\) or \(h'=1,\ v'\in V_0\).
+
+An \(R\)-linear functional on the allowed rows of a matrix
+can be made divisible by \(c\in R\setminus\{0\}\) at a
+determinant cost \(v_p(c)\). Indeed, after any previously
+imposed conditions the vector of its values on the chosen
+rows has entries in \(R\). A unimodular row operation
+concentrates all its values in one entry, by choosing a
+nonzero entry of least valuation and eliminating the
+others. Multiply that row by \(c\). If the vector is zero
+the restriction is vacuous. The resulting rows remain
+\(R\)-linear combinations of the previous ones.
+
+For one pair \(v,v'\) and exponent \(j\), write
+\(P=p^j\) and choose \(\pi_j^P=\pi\).
+There are three restrictions.
+\begin{enumerate}
+\item For height one at \(v\) with \(v\notin V_0\), we may
+multiply the source coordinate by \(\pi_j\).
+Alternatively, at every height at \(v'\) other than
+height one in \(V_0\), require the linear functional with
+coefficients \(Y_{v,a,0}^P\) to take values in \(\pi R\)
+on the transformed coordinates. The costs, counted over
+the determinant factors for all columns, are respectively
+\(\nu t_v/P\) and \(\nu(r_{v'}+t_{v'})\). Choose the smaller.
+\item For height at least two at \(v\) paired with height
+one at \(v'\), use the functional whose coefficients
+are \(P\)-th roots of \(Y_{v',a,0}\). Impose divisibility
+by \(\pi_j\) at each height \(h\ge2\) at \(v\).
+Its \(P\)-th power modulo \(\pi\) gives the desired pairing
+with the original coordinate at \(v'\). Any change of the
+height-one coordinate at \(v'\) is a scalar, so this
+also kills the pairing with the changed coordinate.
+The cost is at most \(\nu r_v/P\).
+\item For heights at least two at both places, multiply
+every coordinate on the cheaper side, by \(\pi_j\) on
+the source or by \(\pi\) on the target. The cost is
+\(\nu\min(B_v/P,B_{v'})\).
+\end{enumerate}
+These computations use Frobenius in \(R/(\pi)\), which
+has characteristic \(p\). Every constraint survives
+further integral row operations. They can thus be
+imposed for all the pairs with
+\begin{equation}\label{eq:tilt-determinant}
+ \sum_{v,h}\kappa_{v,h}\,v_p(\det M_{v,h})\le\nu C .
+\end{equation}
+
+Now let \(\Theta\) be a series in matrix variables
+\(z_{v,b,a}\), with \(1\le b\le n'\) and \(1\le a\le n\).
+Suppose \(\Theta(\varpi_p Z)\) is integral through degree
+\(B\) for substitutions satisfying \eqref{eq:null-couplings}
+for \(j\in J\), where \(v_p(\varpi_p)=\rho_p\). This is
+the conclusion of Lemma~\ref{lem:coupling} for the rescaled
+theta product. Choose a product of minors \(F_T\) at the
+target, indexed by a tableau \(T\). Each column of height
+\(h\) uses its listed \(h\) rows and the first \(h\)
+auxiliary columns. For each target row \(b\) and height \(h\)
+assign a nonnegative integer \(g_{v,h,b}\).
+Require a positive charge at one end of every exempt
+pair of heights, with the same row index \(b\) at \(v,v'\).
+Let \(m_T\) be the sum of the charges over the boxes of \(T\).
+
+For \(B\ge1\), the derivatives of the entries of the
+Schur matrix in this target row have valuation at least
+\begin{equation}\label{eq:schur-derivative-val}
+ \left(\frac{1}{p-1}-\rho_p\right)B
+    -\nu C - f(n')^3(1+\lfloor\log_p B\rfloor)-m_T .
+\end{equation}
+Here the diagrams have height at most \(n\) in the source,
+with height \(n\) included as a determinant factor.
+
+For the calculation, fix \(Y\) and use variables \(X_{v,b,h,i}\)
+for \(i<h<n'\). Set
+\[
+ Z_{v,b,a}
+   =\sum_{h,\,i<h}X_{v,b,h,i}\,
+        p^{g_{v,h,b}}(M_{v,h}Y_{v,a,\bullet})_i .
+\]
+The sum of \(Z_{v,b,a}^{p^j} Z_{v',b,a}\) over \(v,b,a\)
+is zero modulo \(\pi\). Each coefficient is either a
+cancelled pairing or is divisible by \(p\) by the charge
+condition. Thus the substituted series
+\(\Theta(\varpi_p Z)\) is integral to the required degree.
+On the \(X\)'s take the product of minors in \(T\), with
+the \(h\)-th family of variables used for columns of
+height \(h\), and apply its differential operator.
+For a monomial of degree \(B\) the jet multiplies its
+series coefficient by \(\prod_u d_u!\), where
+\(\sum_u d_u=B\). The number of variables is at most
+\(f(n')^3\), and the digit-sum formula for \(v_p(d_u!)\)
+gives
+\[
+ \sum_u v_p(d_u!)\ge
+ \frac{B}{p-1}-f(n')^3(1+\lfloor\log_p B\rfloor).
+\]
+Expansion of the determinants uses integral coefficients,
+so the same lower bound holds for the differential
+operator of the product of minors.
+
+By the chain rule this jet is the jet of \(F_T(zY)\)
+against \(\Theta\) times
+\[
+ \varpi_p^B p^{m_T}
+       \prod_{v,h}(\det M_{v,h})^{\kappa_{v,h}} .
+\]
+Indeed for each column the change among its first \(h\)
+coordinates is \(M_{v,h}\), and each chosen row contributes
+one \(p^{g_{v,h,b}}\). This identity holds even if several
+columns use the same auxiliary variables, since constant
+coefficient differential operators commute. Division by
+the displayed factor and \eqref{eq:tilt-determinant} prove
+the bound for the jet of \(F_T(zY)\) for every integral \(Y\).
+
+The coefficients of a polynomial in \(Y\) satisfy the
+same valuation bound if all of its evaluations on \(R\)
+do. Otherwise, divide by a coefficient of least
+valuation, and the nonzero reduction is nonvanishing
+at some point over the infinite residue field.
+In the expansion of \(F_T(zY)\) in standard tableau
+polynomials in \(Y\), the coefficients are the indicated
+entries of the Schur matrix in \(z\). Passing from
+monomial coefficients to them costs no valuation.
+For the term order taking the diagonal of every minor,
+the standard tableau products have distinct leading
+monomials of coefficient one. Their row entries are
+weakly increasing along each row of the tableau, so
+the multiplicities in each auxiliary column of a
+leading monomial recover that row. Successive
+subtraction of leading terms then gives the claim for
+the coefficients of the individual Schur derivatives.
+
+

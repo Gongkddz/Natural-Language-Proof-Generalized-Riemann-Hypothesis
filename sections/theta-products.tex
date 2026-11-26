@@ -1,0 +1,424 @@
+\subsection{The period of the standard theta functions}
+\label{sec:theta-period}
+
+Write \(\Lambda=\Omega_0\OO_K\) for the normalized lattice of
+Section~\ref{sec:cm-theta}. For an automorphism \(\sigma\) fixing
+\(K\), let \(\Lambda^\sigma\) denote the lattice of the conjugate
+cubic, with the conjugate invariant differential and marked
+two-torsion. Its \(\OO_K\)-action is the conjugate action. The
+differential of each endomorphism \(a\in\OO_K\) is still \(a\),
+so this lattice is a homothety of a fractional \(\OO_K\)-ideal.
+
+There is a scalar \(u\) which is a unit at every finite
+embedding and satisfies
+\begin{equation}\label{eq:cm-period}
+ |\sigma u|^2\operatorname{area}(\Lambda^\sigma)
+   =\frac{2\pi^2}{\sqrt d}
+        \exp\!\left(\gamma-\frac{L'(1,\chi_d)}{L(1,\chi_d)}\right).
+\end{equation}
+The class group of \(K\) has odd order. A class equal to its conjugate has a conjugation
+invariant representative, by Hilbert's Theorem 90 applied to
+the scalar relating an ideal to its conjugate. Each such
+ideal is principal. Split factors occur in conjugate pairs,
+inert factors are rational, and the sole ramified prime
+is \((\sqrt{-d})\). Thus the squares \(I_c^2\) of ideals
+\(I_c\) representing the classes represent all classes, and
+\(\prod_c I_c^2=(a_0)\) is principal. Put
+\(\Lambda_c=u_c I_c^2\Lambda\) in the same normalized cubic
+form, and denote its discriminant by \(\Delta_c\).
+Both \(u_c I_c^2\) and \(u_c^{-1}I_c^{-2}\) consist of
+isogeny differentials between these two curves, in the
+respective directions. Such differentials are integral
+on the good models of Lemma~\ref{lem:cm-integral-algebra}.
+It follows at each finite embedding that \(v_p(u_c)\)
+is the negative of the value of \(I_c^2\). Thus
+\(a_0\prod_c u_c\) and every \(\Delta_c\) are units at every
+finite embedding.
+
+Let \(h_K\) be the number of ideal classes. Choose \(u\) by
+\[
+ u^{12h_K}=(a_0\textstyle\prod_c u_c)^{12}\prod_c\Delta_c.
+\]
+Conjugating the isogenies in both directions gives
+\(\Lambda_c^\sigma=\sigma(u_c)I_c^2\Lambda^\sigma\).
+Writing \(A_c=\operatorname{area}(\Lambda_c^\sigma)\),
+multiplication of these areas gives
+\[
+ (|\sigma u|^2\operatorname{area}(\Lambda^\sigma))^{6h_K}
+  = \prod_c A_c^6|\sigma\Delta_c|.
+\]
+To evaluate the product, sum the lattice zeta functions
+\(\sum_{z\in\Lambda_c^\sigma\setminus\{0\}}(A_c/|z|^2)^s\).
+By matching nonzero elements of an ideal with the integral
+ideals in its inverse class, the sum is
+\(2(\sqrt d/2)^s\zeta(s)L(s,\chi_d)\). The factor \(2\)
+counts the units of \(K\).
+For a lattice of area \(A_c\) the residue at \(s=1\) is
+\(\pi\) and the constant term is
+\(\pi(2\gamma-\log(A_c/\pi^2)-\tfrac16\log|\sigma\Delta_c|)\).
+This is Kronecker's limit formula
+\cite[Proposition~1]{ChamizoLimit}, with quadratic form
+\(|z|^2/A_c\) and discriminant \(4\).
+Equating residues gives \(\sqrt d L(1,\chi_d)=\pi h_K\).
+Equating constant terms gives \eqref{eq:cm-period}.
+
+Write \(\chi_f(z)=\upsilon(z)|z|_{\A_f}^{-1/2}\) on the finite
+ideles, using the character of Section~\ref{sec:hermitian-spaces}.
+An \(h\)-th power of a finite idele \(z\) has the valuations
+of a principal idele \(a\) for some \(h\ge1\). Since
+\(\upsilon\) is unramified at the finite places and trivial
+on principal ideles,
+\[
+ \chi_f(z)^h=\prod_{v\in\Phi}v(\bar a).
+\]
+Consequently \(|\sigma(\chi_f(z))|^2=|z|_{\A_f}^{-1}\)
+for \(\sigma\) fixing \(K\), and its \(p\)-adic size is the
+product of the sizes of the components of \(z\) at the
+embeddings \(\iota\circ\bar v\).
+Let \(s_0\) be the principal \(f\)-th root of
+\(\chi_f(\alpha)^{-1}\). Set \(s_1=s_0/u\) and put
+\[
+ A_*=(2\pi/\sqrt d)^{1/2},\qquad
+ c_{\rm jet}=s_1 A_*/\Omega_0 .
+\]
+The components of \(\alpha\bar\alpha\) generate the inverse
+relative different, so
+\(|\sigma(s_0)|^2=\operatorname{rd}_E/\sqrt d\).
+The \(p\)-adic size of \(s_1\) is the inverse of that of
+\(\alpha\) at any \(\iota\circ\bar v\). These sizes of
+\(\alpha\) are independent of \(v\), since \(\alpha\)
+is \(1\) or has the valuation of the inverse cyclotomic
+different on the entire half above the induced \(K\)-place.
+
+\subsection{Products, the vacuum, and finite derivatives}
+\label{sec:standard-theta-products}
+
+Let \(I=E\cap\alpha\widehat{\OO}_E\).
+The absolute trace pairing on \(I\), with alternating factor
+\(1/\sqrt{-d}\), is perfect because
+\(I\bar I=\mathfrak D_{E/K}^{-1}\).
+We use finite families \(w_a\in I\) satisfying
+\[
+ \sum_a v(w_a)\overline{v'(w_a)}=M^2\mathbf 1_{v=v'} .
+\]
+Such a family exists with \(p\nmid M\) at any given prime.
+If \(p\nmid N_1\), take the powers of \(\zeta\), each
+repeated \(N_1\) times, so \(M=N_1\). For the other
+primes the following modification removes the factor
+of \(p\) in the squared frame size.
+
+Put \(L_0=N_1\), \(n_0=(d+1)/4\), and take
+\(0\le z<L_0\) with \(n_0z^2+z+1=0\bmod L_0\).
+Indeed, \(z\mapsto n_0z^2+z\) is a permutation modulo
+\(L_0\), since \(n_0\) is divisible by every prime
+dividing \(L_0\). Set \(t_0'=1-C_0+n_0z\),
+so \(t_0'\bar t_0'=n_0(1+z+n_0z^2)\).
+For \(\ell^e\Vert L_0\), write \(m_\ell=L_0/\ell^e\),
+\(r_\ell=L_0/\ell\), \(\eta_\ell=\zeta^{r_\ell}\),
+and \(\tau_\ell=t_0'/\ell^e\). Use the vectors
+\[
+ \zeta^j
+   \bigl(\mathbf 1_{k=0}\eta_\ell^i+
+           \tau_\ell(\eta_\ell^i-\eta_\ell^k)\bigr),
+ \quad 0\le j<r_\ell,\quad 0\le k,i<\ell .
+\]
+They belong to \(I\). At the primes over \(\ell\)
+where \(C_0\) is a unit, \(v_\ell(t_0')\ge e\)
+by the displayed norm of \(t_0'\). Over the other
+prime of \(K\), multiplication of
+\((\eta_\ell^i-\eta_\ell^k)/\ell^e\) by the relative
+different makes it integral. The valuations used
+here are \(v_\ell(\eta_\ell-1)=1/(\ell-1)\) and
+\(v_\ell(\Phi'_{L_0}(\zeta))=e-1/(\ell-1)\).
+The latter follows by taking the derivative for
+\(\ell^e\)-th roots in the totally ramified extension,
+with the prime-to-\(\ell\) roots in an unramified extension.
+
+For two embeddings the sum over \(i,k\) vanishes unless
+their images of \(\eta_\ell\) coincide. In the latter
+case the sum is
+\(\ell(1+\tau_\ell+\bar\tau_\ell+2\ell\tau_\ell\bar\tau_\ell)\),
+by summing the powers of \(\eta_\ell\).
+The sum over \(j\) now vanishes unless the embeddings
+coincide. The contribution for each embedding on the
+diagonal is the positive integer
+\[
+ C_\ell=L_0+m_\ell\bigl(1+2n_0(z+\ell m_\ell D_0)\bigr),
+ \qquad D_0=(1+z+n_0z^2)/L_0 .
+\]
+For \(p\mid L_0\), take just this family for \(\ell=p\).
+Its diagonal weight \(C_p\) is prime to \(p\), since
+\(C_p\equiv m_p\bmod p\). Repeating it \(C_p\) times
+gives squared weight \(M^2\) with \(M=C_p\).
+
+For a standard positive space of rank \(h'\), use the
+real coordinates \(z_{vc}\), \(v\in\Phi\), \(1\le c\le h'\),
+with Hermitian form \(\sum|z_{vc}|^2\).
+For a finite vector \(F\) in the oscillator with real
+Gaussian, let \(\Theta_F(z)\) be its theta evaluation at
+the real vector \(z\), divided by \(e^{-\|z\|^2/2}\).
+This is entire by the Gaussian reproducing integral.
+The map is injective by the adelic translation law and
+density of the rational finite coordinates.
+For \(\gamma\in E^{h'}\), let \(x_\gamma=\alpha^{-1}\gamma\)
+in the finite coordinates. Translation \(\rho_f(x_\gamma)\)
+corresponds under this map to the normalized theta shift
+by \(-A_* (v(\gamma_c))_{vc}\).
+In fact the real and finite Heisenberg translations by the
+two parts of a rational point cancel on theta evaluation.
+The finite lattice uses the semicharacter
+\(\psi_0(C_0 x^*x/2)\) for the self-dual additive pairing
+\(\psi_0\); in real coordinates the product formula
+identifies its inverse with the canonical multiplier
+at the same shift. Equivalently the lattice character
+is the exponential of \(\pi i E(\overline{C_0}\lambda,\lambda)\)
+with \(E\) the integral alternating form. This follows by
+pairing \(\lambda\) with \(\overline{C_0}\lambda\), using
+\(C_0+\overline{C_0}=1\). Scalar phase factors in translations
+are roots of unity.
+
+For the family of size parameter \(M\) put
+\[
+ S(z)=\prod_{a,c}
+   \theta\!\left(\frac{\Omega_0}{M A_*}
+                     \sum_v\overline{v(w_a)}z_{vc}\right).
+\]
+Its Hermitian multipliers multiply to those of the
+given real Hermitian form by the frame identity.
+For \(\gamma\in I^{h'}\), the shift by
+\(MA_*(v(\gamma_c))_{vc}\) in each theta argument is in
+\(\Lambda\), since \(\operatorname{Tr}_{E/K}(\gamma_c\bar w_a)
+\in\OO_K\). The sign multiplier also multiplies correctly
+because the pullbacks commute with \(\overline{C_0}\).
+Thus \(S\) belongs to the space of theta functions of the
+finite lattice level \(M\), with the multiplier of the
+standard vacuum at that level. The real lattice is \(M\)
+times the original lattice, and its dual is \(M^{-1}\)
+times the original lattice. The quotient of dual by
+lattice has order \(M^{4fh'}\).
+The finite theta group acts irreducibly on these theta
+functions by the translation and multiplication
+representations for two dual maximal isotropic subgroups
+\cite[Section~1, Theorems~1 and~2]{MumfordTheta}.
+In particular the translates of the standard vacuum
+span the space, so \(S=\Theta_F\) for a finite
+oscillator vector \(F\). Its value at zero is one.
+For any rational translation the translated function is
+the same product with the factors \(U_{y_{ac}}\theta\),
+where \(y_{ac}=-\Omega_0\operatorname{Tr}_{E/K}(\gamma_c\bar w_a)/M\).
+
+Write \(T_c(F)\) for the Taylor series of
+\(\Theta_F(cz)\). If \(\delta x\) is integral above \(p\)
+for a finite shift \(x\) and \(\delta\in\OO_K\setminus\{0\}\),
+the Taylor series of the translate by \(x\) of \(F\)
+can be evaluated at \(x=x_\gamma\) by density and local
+constancy. The approximation may be made with
+\(\delta\gamma\in I\) locally above \(p\).
+Thus the corresponding torsion points are annihilated
+modulo \(\Lambda\) by \(n\delta\) with \(p\nmid n\):
+clear the other denominators and include the factor
+\(M\) in \(n\). Terms from a shift by the further
+finite theta-group indices, with denominators dividing
+\(M\), have the same property. At scale \(c\,c_{\rm jet}\)
+the linear coefficients in this product are
+\(c s_1\overline{v(w_a)}/M\).
+
+For completeness the passage from \(F\) to the vacuum
+uses a finite orthogonality identity. Let \(A\) run over
+the \(M^{4fh'}\) dual-lattice translation classes, and
+write \(D=M^{2fh'}\). For any linear functional \(\lambda\)
+on this finite space,
+\[
+ D\sum_{a\in A}\lambda(\rho_f(a)\phi^0)\rho_f(-a)F
+     = |A|\lambda(F)\phi^0 .
+\]
+Average the rank-one operator \(u\mapsto\lambda(u)F\) over
+conjugation by the translations. Translating the indices cancels
+the opposite phases, so the sum of conjugates is scalar by
+irreducibility. Its trace is \(|A|\lambda(F)\). Evaluating on
+\(\phi^0\) gives the displayed identity. Choose first the
+power-of-\(\zeta\) frame at rank one. There is a translate
+of \(\phi^0\) with nonzero inner product with \(F\), since
+those translates span. Use its matrix coefficient as
+\(\lambda\); the coefficients \(\lambda(\rho_f(a)\phi^0)\)
+are zero or roots of unity. Then
+\(\kappa_0=|A|\lambda(F)/D\) is nonzero and
+\(\kappa_0\phi^0\) has integral theta values on finite
+vectors at every embedding. To see integrality, evaluate
+the right and left sides at those vectors. Every such
+value of \(F\) is a product of \((U_y\theta)(0)\) at
+torsion \(y\), by the rational translation formula and
+local constancy. Its integrality follows from the estimate
+\(R_{1,y}\le1\) in Lemma~\ref{lem:cm-integral-algebra}.
+In rank \(h'\) use \(\kappa_0^{h'}\phi^0\) by taking
+products. Now for any prime \(p\) use a frame with
+\(p\nmid M\) in the same orthogonality identity, with
+\(\lambda(F)=\Theta_F(0)=1\). The resulting expression
+of the scaled vacuum as translated copies of \(F\)
+has integral coefficients at \(p\).
+
+This proves two consequences for the translated
+vacuum jets in Section~\ref{sec:short-integral-columns}.
+First at scale \(\bar\delta d\,c_{\rm jet}\), the jets
+of every finite linear combination of the indicated
+translated scaled vacua with integral coefficients
+are integral. In each product the ordinary integral
+jet calculation applies, because \(s_1\overline{v(w_a)}\)
+is integral and \(M,n\) are units. Second at a nonsplit
+prime, with shifts integral above \(p\), scale by
+\(c\,c_{\rm jet}\) for a \(p\)-adic unit \(c\).
+The common residue linear coefficients of each
+product are as in Lemma~\ref{lem:coupling}, with a
+unit multiplier \(\beta=c s_1N_p/M\).
+Here \(p\nmid N_1\) and the torsion annihilator is
+prime to \(p\). The exact hypotheses for the
+conditional substitutions in that lemma therefore
+hold for these actual jets.
+
+\subsection{Conjugating the theta derivatives}
+\label{sec:arch-theta-conjugates}
+
+We first track torsion translates of the CM theta
+function. The formal coordinates \(\xi,\phi\) in
+\eqref{eq:cm-cubic} conjugate coefficientwise to the
+coordinates at the conjugate marked point, by their
+differential equations. The function
+\(\theta(az)/\theta(z)^{a\bar a}\), \(a\in\OO_K\setminus\{0\}\),
+is a rational function on the elliptic curve. Its
+divisor is prescribed by the isogeny \([a]\) and \(t_0\),
+and its value at zero is one. Those two conditions
+identify its conjugate on \(\Lambda^\sigma\).
+If the ratio of \(\sigma\theta\) to the theta series on
+\(\Lambda^\sigma\) had a first nonconstant term in
+degree \(h\), this identity would give
+\(a^h=a\bar a\) for every \(a\in\OO_K\).
+The value \(a=2\) forces \(h=2\) and \(a=C_0\) excludes
+that degree. Thus the two theta series agree.
+
+For a finite subset of \(K\), take \(n\) clearing its
+denominators, and choose \(v_\sigma\in\Lambda^\sigma\)
+representing the image of the torsion point
+\(\Omega_0/(2n^2)\) as \(v_\sigma/(2n^2)\).
+For \(y=x\Omega_0\) in the subset of translates and
+\(y'=xv_\sigma\), the elliptic function
+\((U_y\theta)(nz)/\theta(nz)\) has divisor
+\([n]^*([t_0-y]-[t_0])\).
+Its conjugate has the same divisor as the corresponding
+quotient for \(y'\). The constants agree by evaluating
+at \(-y/(2n)\) and its conjugate torsion point. Both
+values are one, using the evenness of \(\theta\) and
+the translation exponent. If \(y/2=t_0\bmod\Lambda\),
+the two translated evaluations at zero are \(-1\)
+by the sign character, so the quotients still agree.
+It follows that the translated theta series conjugate
+exactly. Since the class group has odd order, write
+\(\Lambda^\sigma=\Omega_\sigma J^2/\operatorname{N}J\)
+for a fractional ideal \(J\), so that its area is
+\(|\Omega_\sigma|^2\sqrt d/2\). The scalars
+\(v_\sigma/\Omega_\sigma\) for the varying finite subsets
+lie in a fixed fractional ideal. Order the finite subsets by
+inclusion and take a convergent subnet in its compact adelic closure,
+with limit \(b_\sigma\). Every fixed finite subset is contained in
+the indices of the subnet from some point onward.
+
+Use the power-of-\(\zeta\) frame \(M=N_1\) on \(\Lambda\).
+On \(\Lambda^\sigma\) the same product with
+\(\Omega_\sigma\) in place of \(\Omega_0\) is associated
+to a finite vector \(F^\sigma\). Indeed, multiply \(M\)
+and the lattice element \(\Omega_\sigma\) by an integer
+that puts the latter in \(\Lambda^\sigma\) and apply
+the same theta-group construction.
+For each finite shift, the translated series of \(F\)
+under \(\sigma\) are the translated series of \(F^\sigma\)
+with shift multiplied by \(b_\sigma\). For rational
+shifts this follows from the equality on the finite set
+of trace values in the products, taking the cluster
+point in the locally constant translate of \(F^\sigma\).
+Density then gives the identity for all shifts.
+The variables are permuted by the action of \(\sigma\)
+on \(\Phi\), and the scale on \(F^\sigma\) in the series
+conjugate to \(T_{c_{\rm jet}}(F)\) is
+\[
+ t_\sigma=\sigma(s_1)A_*/\Omega_\sigma,\qquad
+ |t_\sigma|^2=1/\Omega .
+\]
+The last identity is \eqref{eq:cm-period} and
+\(|\sigma(s_0)|^2=\operatorname{rd}_E/\sqrt d\).
+
+Finite Heisenberg translates of a nonzero finite vector
+span the finite oscillator. The identities on translates
+therefore define a \(\sigma\)-semilinear map \(L_\sigma\)
+with \(T_{t_\sigma}(L_\sigma F)\) equal to the permuted
+conjugate of \(T_{c_{\rm jet}}(F)\).
+The injectivity of the Taylor series ensures that
+relations between translates are respected.
+Taking commutators of the translations shows that the
+central additive character is conjugated by multiplication
+of its argument by \(b_\sigma\bar b_\sigma\).
+It follows from its conductor that this norm is a unit
+at every place. Write \(b_\sigma=zu\) with
+\(z\bar z=1\), \(u\in\widehat{\OO}_E^\times\), using
+the surjectivity of the norm on local units.
+Then \(L_\sigma\phi^0=c_\sigma\omega(z)\phi^0\) for a
+scalar \(c_\sigma\), by the one-dimensional vacuum
+line for the integral Heisenberg lattice.
+
+If \(\Delta(g_f)\) is the finite Weil multiplier of
+an isometry \(g_f\), the intertwining relation is
+\[
+ L_\sigma\omega(g_f)=
+    \frac{\sigma(\Delta(g_f))}{\Delta(g_f)}\omega(g_f)L_\sigma .
+\]
+Both sides before the scalar intertwine the same translations.
+To determine the scalar, use the vacuum matrix coefficient
+\(\langle\phi^0,\omega(g_f)\phi^0\rangle
+=1/\overline{\Delta(g_f)}\). The pairing with the
+translated vacuum is conjugated by \(\sigma\) on the
+roots of unity in the integral lattice, and is zero
+off that lattice. The scalar \(z\) commutes with \(g_f\).
+This proves the ratio, since \(|\Delta(g_f)|^2\) is rational.
+In detail \(\Delta(g_f)=\chi_f(\det U)\), where \(U\)
+is a basis matrix of \(\widehat{\OO}_E^{h'}\cap
+g_f^{-1}\widehat{\OO}_E^{h'}\) in \(\A_f^{h'}\).
+Projection onto the vacuum line gives the reciprocal
+matrix coefficient, and the squared size of \(\Delta\)
+is its lattice index. The principal-power description
+of \(\chi_f\) above shows
+\(|\sigma(\Delta(g_f))/\Delta(g_f)|=1\).
+
+These identities give a bound uniform in the
+finite translates and the isometry \(g_f\):
+\begin{equation}\label{eq:conjugate-vacuum-bound}
+ \bigl|(L_\sigma\rho_f(x)\omega(g_f)
+                  (\kappa_0^{h'}\phi^0))(y)\bigr|
+       \le \exp\!\bigl(C_d(N_1h'+1)^2\bigr).
+\end{equation}
+To prove it, the absolute value
+\(e^{-\pi|z'|^2/(2\operatorname{area}(\Lambda^\sigma))}
+|\theta_{\Lambda^\sigma}(z')|\) is bounded on the
+compact CM torus by a constant depending only on \(d\).
+The finitely many possibilities for the conjugate
+normalized curve make this constant uniform.
+The same bound holds for every shift of the section.
+The product frame and the Gaussian give this constant
+to the power \(N_1^2h'\) for \(F^\sigma\), at all adelic
+points. The orthogonality sum defining the scaled
+vacuum uses at most \(N_1^{4fh'}\) terms of unit
+absolute coefficient, so the Hilbert norm of
+\(L_\sigma(\kappa_0^{h'}\phi^0)\) is bounded by
+\(\exp(O_d((N_1h'+1)^2))\).
+This bounds its scalar on the unit translated vacuum.
+For a moved vacuum its absolute evaluation is bounded
+by the Gaussian sum on the rational points in the
+translated finite lattice. Distinct points there
+have real distance at least \(c_d/N_1\). Indeed their
+differences lie in a lattice with
+\(N_1\) times the Hermitian square integral, by
+unitarity of the finite frame. A nonzero integral
+Hermitian square has some real conjugate of absolute
+value at least one. Packing disjoint balls of radius
+\(c_d/(2N_1)\) in real dimension \(2fh'\) and summing
+the Gaussian on integer shells bounds the sum by
+\((C_d N_1(2fh'+1))^{C(2fh'+1)}\).
+This is \(\exp(O_d((N_1h'+1)^2))\), proving
+\eqref{eq:conjugate-vacuum-bound}.

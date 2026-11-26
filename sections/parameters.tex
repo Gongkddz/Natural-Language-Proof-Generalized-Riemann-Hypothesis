@@ -1,0 +1,169 @@
+\section{Choice of the comparison data}
+\label{sec:parameter-choice}
+
+Fix \(q_0,d,\varepsilon\) as in Proposition~\ref{prop:data}. All
+thresholds for \(x\) in this section may depend on these three numbers.
+Set \(\log b=x^\varepsilon\) and \(\log x_1=x^{\varepsilon/6}\).
+Take \(m\) and \(r\) to be the least powers of \(2\) and \(3\) at
+least \(x^{1/2}\) and \(x^5\), respectively. For large \(x\) these
+choices satisfy \eqref{eq:scales}, \((10^6\log x)^2\le\log x_1\),
+and \(6\log\log x_1=\log\log b\). The last quantity grows beyond
+any constant depending only on \(q_0,d\). With \(s=22\log_2 m\)
+and \(c=\lfloor\log_3 s\rfloor+5\), we have
+\[
+ s\le32\log x,\qquad x^{11}\le2^s\le 2^{22}x^{11},\qquad
+ |A|=2^s3^c\le243s\,2^s .
+\]
+The formula for \(|A|\) is the quotient of the two totients,
+using that \(2,3\mid q_0\).
+
+\subsection{The set of places of larger order}
+
+Write \(\phi\colon (\Z/N_1\Z)^\times\to(\Z/2^s\Z)^\times\) for reduction.
+We choose \(B\) in the class \(-1\bmod q_0 3^c\), with
+\(|B|\ge |A|/\log b\) and the following property. For
+\(\sigma,\tau,\rho\in B\) and \(0<i<j\le324s\),
+\begin{equation}\label{eq:three-place}
+ \phi(\tau/\sigma)^j=\phi(\rho/\sigma)^i
+     \quad\Longrightarrow\quad \phi(\tau/\sigma)=1 .
+\end{equation}
+Put \(u=1+q_0 3^c\), a unit modulo \(N_1\). If \(v=v_2(q_0)\),
+then \(v\ge2\) and \(v_2(u^{2^h}-1)=v+h\) for \(h\ge0\).
+At each squaring the factor \(u^{2^h}+1\) has valuation one.
+Since the order of \(\phi(u)\) is a power of two, it is
+\(2^{s-v}\) for large \(x\).
+
+Choose an integer \(n>264/\varepsilon\), put \(J_0=324s\),
+and take the largest power of \(2\), say \(M\), with
+\(M^n\le 2^s/\log x_1\). For large \(x\), \(M\ge2\) and
+\[
+ \frac{2^s}{2^n\log x_1}<M^n\le\frac{2^s}{\log x_1},\qquad
+ (J_0M)^n\le2^{s-v}.
+\]
+Indeed, \(2^v J_0^n/\log x_1\to0\).
+Among the \(M^n\) vectors of digits \(0,\ldots,M-1\) in
+\(n\) positions there is a set \(\mathcal S\) of at least
+\(M^n/(nM^2)\) vectors with a common squared Euclidean norm, since
+the norm squared takes integer values from \(0\) to \(n(M-1)^2\).
+Associate to \(a\in\mathcal S\) the class \(-u^{[a]}\), where
+\([a]=\sum_{h=0}^{n-1}a_h(J_0M)^h\). Let \(B\) consist of these
+classes. Their exponents are below the order of \(\phi(u)\), so
+the classes are distinct and \(\phi\) is injective on \(B\).
+
+For three vectors \(a,b',c'\in\mathcal S\), equality in
+\eqref{eq:three-place} gives
+\(j[b']\equiv i[c']+(j-i)[a]\pmod{2^{s-v}}\).
+Both sides are below \((J_0M)^n\), and their digits are less
+than \(J_0M\). Thus \(b'=(i/j)c'+(1-i/j)a\). Strict convexity
+of squared Euclidean norm gives \(a=b'=c'\). Finally,
+\[
+ |B|\ge\frac{M^n}{nM^2}
+      >\frac{2^s}{2^n n\,x^{\varepsilon/6}(2^{22}x^{11})^{2/n}}.
+\]
+The exponent \(\varepsilon/6+22/n\) is less than
+\(\varepsilon/4\). Comparing with \(|A|\le243s\,2^s\) proves
+the required cardinality for large \(x\).
+
+\subsection{The marked primes and the level}
+
+Set \(M_\omega=(q_0d)^{s+6}\) and \(Q=M_\omega^2\).
+We have \(N_1d\mid M_\omega\) because \(2,3\mid q_0\) and
+\(c\le s+5\). For large \(x\) every interval \((e^U,e^{U+1}]\)
+with \(U\ge10\log b\) contains a prime congruent to \(1\bmod Q\).
+Indeed \(Q=x^{O_{q_0,d}(1)}\), and one can fix \(A_0\) with
+\(Q\le U^{A_0}\) throughout this range. Subtracting the two
+Siegel--Walfisz estimates \cite[Corollary~11.19]{MV} gives the
+weighted prime-power sum in the interval as
+\[
+ \frac{(e-1)e^U}{\varphi(Q)}
+     +O_{A_0}\bigl(e^U e^{-c_0\sqrt U}\bigr),\qquad c_0>0 .
+\]
+The weight of the proper prime powers is
+\(O(e^{(U+1)/2}(1+U)^2)\), by counting the possible bases
+separately for each exponent. Both errors are
+\(o(e^U/\varphi(Q))\) uniformly for \(U\ge10\log b\).
+
+Take \(|\operatorname{Cl}(K)|+1\) such primes in the disjoint
+intervals with left endpoints \(10\log b+2i\) on the logarithmic
+scale, \(0\le i\le|\operatorname{Cl}(K)|\). For large \(x\) they
+lie in \([b^{10},b^{11}]\). They split completely in \(E\).
+Indeed \(E\subset\Q(\zeta_{N_1d})\) and their class modulo
+\(N_1d\) is \(1\). For the field inclusion, the quadratic Gauss
+sum \(\tau=\sum_{a\bmod d}\chi_d(a)\zeta_d^a\) satisfies
+\(\overline\tau=-\tau\) and \(|\tau|^2=d\); the first identity
+follows by replacing \(a\) by \(-a\), and the second by summing
+over the ratio of two nonzero residues.
+
+Choose one prime ideal of \(K\) above each prime. Two, say
+\(\mathfrak p_0,\mathfrak p_1\) above \(g_0,g_1\), have the same
+ideal class. Thus \(\mathfrak p_0\overline{\mathfrak p_1}=(\pi_g)\)
+for an integer \(\pi_g\) of \(K\), and
+\(\pi_g\overline{\pi_g}=g_0g_1\). The primes of \(E\) dividing
+\(\overline{\pi_g}\) above \(g_i\) give one prime in each conjugate
+pair. There are \(f\) such primes for each \(i\), with residue field
+of cardinality \(g_i\).
+
+The root discriminant of \(\Q(\zeta_{N_1d})\) is at most
+\(N_1d\). In fact, differentiating the cyclotomic factorization
+of \(T^{N_1d}-1\) at a primitive root shows that
+\(\Phi_{N_1d}'(\zeta_{N_1d})\) divides \(N_1d\) in the
+cyclotomic order. Taking norms bounds the discriminant of the
+order. The discriminant tower formula gives
+\(\log\operatorname{rd}_E=O_{q_0,d}(\log x)\).
+Since \(a=xb+O(N_1)\) and \(\log x_1=o(\log b)\), we have
+\(\log w(\sigma)=(1+o(1))\log b\) uniformly in \(\sigma\). Also
+\[
+ (20-o(1))\log b\le G\le(22+o(1))\log b .
+\]
+Consequently \(m\log b\le\lambda\le29m\log b\) for large \(x\).
+The prime estimate gives \(N\equiv1\bmod Q\) with
+\(\lambda<\log N\le\lambda+1\), and hence
+\[
+ \lambda\le\log N\le\lambda+\sqrt{\log b},\qquad
+ \log N\le30m\log b .
+\]
+This prime is distinct from \(g_0,g_1\). Since \(N\equiv1\bmod4\),
+\(N\) is a sum of two integer squares. This follows by taking the
+greatest common divisor in \(\Z[\sqrt{-1}]\) of \(N\) and
+\(u+\sqrt{-1}\), where \(u^2\equiv-1\bmod N\). Thus
+\(\pi_N\in\OO_E\) can be chosen with \(\pi_N\overline{\pi_N}=N\).
+At each prime of \(E\) above \(N\) one of the two factors has
+valuation one and the other valuation zero, with the valuation
+taking the value one on \(N\).
+
+\subsection{The archimedean size at the chosen level}
+\label{sec:archimedean-size}
+
+The elementary bounds give \(f=O_{q_0}(x^{12})\), \(a\le2xb\)
+and \(w_0(\sigma)\le2b\) for large \(x\). For \(0<u\le a\),
+\[
+ 0\le P(u,\tau)\le2u\sum_{n\le a}\frac{\Lambda(n)}n
+                   \le2u\log a(1+\log a).
+\]
+As \(\log(\Omega/g)=O_{q_0,d}(\log b)\), we also have
+\(|J(w_0(\sigma))|=O_{q_0,d}(b\log b)\). In particular
+\[
+ |H|=O_{q_0,d}(mkfb(\log b)^2),\qquad
+ m|\mathcal R|=O_{q_0,d}(mfa(\log b)^2).
+\]
+Both together are \(o(b^2)\), since \(m,k,f\) and \(\log b\)
+are bounded by powers of \(x\).
+
+The archimedean sizes of the long jets and the gain from the
+level enter in the combination
+\[
+ H_N= H+m\sum_{\tau\in A}(J(a)-P(a,\tau))-|A|a\log N.
+\]
+The Laurent expansion of \(\zeta\) at \(1\) in
+\eqref{eq:mean} gives \(c_1=-1-\gamma+L'(1,\chi_d)/L(1,\chi_d)\),
+which is \(-1-\log(\Omega\operatorname{rd}_E/(2\pi))\). Thus
+\(J(a)-P_*=\log(a!)-a\log a+a(1+\overline w+G)\).
+Concavity gives \(\log(a!)-\tfrac12\log a\le\int_1^a\log t\,dt\).
+Since \(\log N\ge\lambda\), we obtain
+\[
+ H_N\le H-m\mathcal R+
+ |A|\bigl(m(1+\tfrac12\log a)+a(G+\tfrac{15}2\log b)\bigr)
+ \le H-m\mathcal R+\calB .
+\]
+In the last step the middle error term is \(O_{q_0,d}(fa\log b)\)
+and \(\calB=fa(\log b)^3\).

@@ -1,128 +1,136 @@
-\documentclass[11pt,a4paper]{amsart}
-
-\usepackage[top=25mm,bottom=27mm,left=23mm,right=23mm]{geometry}
-\usepackage{mathtools,amssymb}
-\usepackage{unicode-math}
-\usepackage{microtype}
-\usepackage{array,booktabs,longtable,calc}
-\usepackage{etoolbox,xspace}
-\makeatletter
-\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
-\makeatother
-\usepackage{xcolor}
-\usepackage[unicode]{hyperref}
-\usepackage{bookmark}
-\usepackage{xurl}
-\usepackage{footnotehyper}
-\makesavenoteenv{longtable}
-
-\definecolor{referenceblue}{HTML}{184667}
-\hypersetup{colorlinks,linkcolor=referenceblue,citecolor=referenceblue,
-  urlcolor=referenceblue,bookmarksdepth=3,pdflang=en,
-  pdfauthor={Levent Alpöge and Claude},
-  pdftitle={The Dirichlet generalized Riemann hypothesis: An exposition of Alpöge's argument}}
-\urlstyle{same}
-\setlength{\emergencystretch}{3em}
-\renewcommand{\thepart}{\Roman{part}}
-\setcounter{tocdepth}{2}
-\setcounter{secnumdepth}{2}
-\allowdisplaybreaks[2]
+\documentclass[11pt]{amsart}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage[hidelinks]{hyperref}
+\DeclareMathOperator{\End}{End}
+\DeclareMathOperator{\Gal}{Gal}
+\DeclareMathOperator{\im}{im}
+\DeclareMathOperator{\ord}{ord}
+\DeclareMathOperator{\rank}{rank}
+\DeclareMathOperator{\tr}{tr}
+\DeclareMathOperator{\vol}{vol}
+\DeclareMathOperator{\Res}{Res}
+\DeclareMathOperator{\codim}{codim}
+\DeclareMathOperator{\diag}{diag}
+\DeclareMathOperator{\Mass}{mass}
+\DeclareMathOperator{\length}{length}
+\newcommand{\C}{\mathbf C}
+\newcommand{\Q}{\mathbf Q}
+\newcommand{\Z}{\mathbf Z}
+\newcommand{\R}{\mathbf R}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\A}{\mathbb A}
+\newcommand{\F}{\mathbf F}
+\newcommand{\GG}{\mathsf G}
+\newcommand{\calB}{\mathcal B}
+\newcommand{\pa}[2]{\langle #1,#2\rangle}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
 \raggedbottom
-\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
-\providecommand{\Sha}{\mathop{\mathrm{Sha}}}
 
-\newtheoremstyle{statement}{.65\baselineskip}{.65\baselineskip}{\normalfont}
-  {0pt}{\bfseries}{.}{.55em}{}
-\theoremstyle{statement}
-\newtheorem*{mainresult}{Theorem}
-\newcommand{\secref}[1]{Section~\ref{#1}\xspace}
-\newcommand{\lemref}[1]{Lemma~\ref{#1}\xspace}
-\newcommand{\propref}[1]{Proposition~\ref{#1}\xspace}
-\newcommand{\thmref}[1]{Theorem~\ref{#1}\xspace}
-\newtheorem*{resultbody}{\resultname}
-\newtheorem{numberedresult}{\resultname}[section]
-\newtheorem{proposition}[numberedresult]{Proposition}
-\newtheorem{definition}[numberedresult]{Definition}
-\numberwithin{equation}{section}
-\newenvironment{result}[2]{%
-  \def\resultname{#1}%
-  \ifboolexpr{test {\ifstrequal{#1}{Proposition}} or
-              test {\ifstrequal{#1}{Lemma}} or
-              test {\ifstrequal{#1}{Corollary}} or
-              test {\ifstrequal{#1}{Theorem}}}{%
-    \def\endresultname{\end{numberedresult}}%
-    \ifstrempty{#2}{\begin{numberedresult}}{\begin{numberedresult}[{#2}]}%
-  }{%
-    \def\endresultname{\end{resultbody}}%
-    \ifstrempty{#2}{\begin{resultbody}}{\begin{resultbody}[{#2}]}%
-  }%
-}{\endresultname}
+\makeatletter
+\newcommand*{\ps@bottomnumbers}{%
+  \ps@headings
+  \let\grh@oddhead\@oddhead
+  \let\grh@evenhead\@evenhead
+  \def\@oddhead{{\let\thepage\@empty\grh@oddhead}}%
+  \def\@evenhead{{\let\thepage\@empty\grh@evenhead}}%
+  \def\@oddfoot{\normalfont\scriptsize\hfil\thepage\hfil}%
+  \let\@evenfoot\@oddfoot
+}
+\makeatother
 
-\title[The Dirichlet generalized Riemann hypothesis]{%
-  The Dirichlet generalized Riemann hypothesis\\
-  An exposition of Alpöge's argument}
-\author[Levent Alpöge and Claude]{Levent Alpöge and Claude}
-\thanks{Lean translator: Kaiwen Jin
-  (\href{mailto:yui.ui.siki@gmail.com}{\nolinkurl{yui.ui.siki@gmail.com}}).}
-\keywords{Dirichlet \(L\)-functions, generalized Riemann hypothesis,
-  smoothed prime sums, theta periods, arithmetic covolumes}
-\subjclass[2020]{11M26, 11M06, 11F80, 11G18}
-
+\title[The Dirichlet Generalized Riemann Hypothesis]{%
+  A Proof of the Generalized Riemann Hypothesis for Dirichlet \(L\)-Functions}
+\author{Levent Alp\"oge}
+\author{Claude}
+\thanks{Exposition by Kaiwen Jin (\texttt{yui.ui.siki@gmail.com}) from
+  \texttt{grh-compact} (Lean~4).}
+\hypersetup{
+  pdftitle={A Proof of the Generalized Riemann Hypothesis for Dirichlet L-Functions},
+  pdfauthor={Levent Alpöge and Claude}
+}
+\date{}
 \begin{document}
+\pagestyle{bottomnumbers}
 \begin{abstract}
-We prove the Dirichlet generalized Riemann hypothesis using
-Levent Alpöge's comparison of arithmetic lattices and theta periods.
-A zero to the right of the critical line produces a pole in the
-transform of a real, positively weighted sum of smoothed prime-power
-counts. A one-sided bound on arbitrarily late intervals
-\([Z,Z^{3/2}]\) excludes such poles. The arithmetic argument bounds
-strict cohomology lengths uniformly over the fields in a real
-interval, then compares integral lattices and theta periods at
-prescribed levels. The covolume comparison uses two independent shifts
-of the flag weights. The orbital comparison uses decay of real flag
-integrals and arithmetic counts on the same lattices. Together the
-comparisons bound a signed arithmetic difference at every translate
-indexed by a finite reciprocity group. Finite Fourier inversion gives
-the required bound on the weighted prime-power sum, and the functional
-equation gives the conclusion throughout the critical strip.
+A comparison of two bounds for the covolume of theta lifts gives a
+one-sided estimate for a smoothed sum over prime powers, from
+which the Dirichlet generalized Riemann hypothesis follows.
+The upper bound uses the divisibility of a nearly spanning family
+of lifts. For the lower bound we choose a twist at each finite
+embedding whose first powers satisfy both Selmer and Hecke value
+bounds, and compare the resulting determinants on the original
+lattices. The product formula compares the two bounds on the same
+family, and the prime number theorem for a fixed modulus gives
+the estimate needed for the zero criterion.
 \end{abstract}
 \maketitle
+\setcounter{tocdepth}{2}
+\makeatletter
+\renewcommand{\l@section}{\@tocline{1}{4pt}{0pt}{}{\small\bfseries}}
+\renewcommand{\l@subsection}{\@tocline{2}{0pt}{1.4em}{30pt}{\small}}
+\renewcommand{\tocsubsection}[3]{%
+  \indentlabel{\@ifnotempty{#2}{\makebox[30pt][l]{#2.}}}#3}
+\makeatother
 \tableofcontents
 \clearpage
-
-\input{sections/introduction}
-
-\part{The analytic reduction and the arithmetic estimates}
-\input{sections/signed-criterion}
-\input{sections/simultaneous-comparisons}
-\input{sections/field-window}
-\input{sections/marked-divisibility}
-\input{sections/integral-division}
-\input{sections/fourier-comparison}
-
-\part{Field estimates and arithmetic level constructions}
-\input{sections/f-field-estimate}
-\input{sections/h-ordinary-support}
-\input{sections/c-galois-attachment}
-\input{sections/d-prescribed-level}
-
-\part{Period comparisons, covolumes and trace estimates}
-\input{sections/e-period-comparisons}
-\input{sections/g-real-restriction}
-\input{sections/i-multiplicity}
-\input{sections/j-arithmetic-covolume}
-\input{sections/k-gain-comparison}
-\input{sections/l-trace-comparison}
-
-\part{Additional arithmetic comparisons}
-\input{sections/item01-field}
-\input{sections/item01-level}
-\input{sections/item01-three}
-
+\input{sections/opening}
+\clearpage
+\label{page:parameters}
+\input{sections/parameters}
+\label{page:spaces}
+\input{sections/spaces}
+\clearpage
+\label{page:spanning}
+\input{sections/spanning}
+\input{sections/seesaw}
+\clearpage
+\label{page:short}
+\input{sections/short-comparison}
+\clearpage
+\label{page:fit-twists}
+\input{sections/fit-twists}
+\clearpage
+\label{page:denominators}
+\input{sections/denominators}
+\clearpage
+\label{page:volumes}
+\input{sections/volumes}
+\clearpage
 \appendix
-\input{sections/a-numerical-domain}
-\input{sections/b-prime-formulation}
-
+\label{page:derivatives}
+\input{sections/derivatives}
+\label{page:theta-products}
+\input{sections/theta-products}
+\clearpage
+\label{page:sieve}
+\input{sections/sieve}
+\label{page:finite-cell}
+\input{sections/finite-cell}
+\label{page:real-cell}
+\input{sections/real-cell}
+\clearpage
+\label{page:local}
+\input{sections/local}
+\clearpage
+\label{page:crystalline-defect}
+\input{sections/crystalline-defect}
+\clearpage
+\label{page:first-order-return}
+\input{sections/first-order-return}
+\clearpage
+\label{page:galois-rows}
+\input{sections/galois-rows}
 \bibliographystyle{amsplain}
+\begingroup
+\makeatletter
+\let\amsbibliographytitle\@bibtitlestyle
+\renewcommand{\@bibtitlestyle}{\amsbibliographytitle\label{page:bibliography}}
+\makeatother
 \bibliography{references}
+\endgroup
 \end{document}
