@@ -8,10 +8,21 @@
 
 </div>
 
-> [!NOTE]
-> **贡献署名**　[Gongkddz](https://github.com/Gongkddz) 对手稿的贡献限于英文 Markdown 转排与简体中文翻译。中文稿采用机器初译，摘要、引言和主要命题经过校订。两份全文阅读版目前均保存在本地。本文的中文导读供读者定位原稿中的论证。
->
-> **原稿署名**　Levent Alpöge 与 Claude。Kaiwen Jin 基于 Lean 形式化版本整理英文自然语言稿。
+## 我做了什么
+
+我把英文手稿转排成了 Markdown，也整理了一份简体中文译稿。Markdown 保留了章节目录、原稿公式、定理编号和交叉引用，方便按章节阅读，也方便 AI 工具按定理或公式定位原文。我还把中文译稿排成 A4 版和 Acrobat 小册子裁边版。
+
+中文稿使用机器辅助翻译。我整理了译稿，并校订了摘要、引言和主要命题。
+
+**原稿署名**　Levent Alpöge 与 Claude。Kaiwen Jin 基于 Lean 形式化版本整理英文自然语言稿。我负责 Markdown 转排和中文译稿整理。
+
+## 阅读和下载
+
+| 版本 | 入口 |
+| --- | --- |
+| 英文全文 | [阅读 Markdown](docs/editions/proof-of-GRH-EN.md) · [下载 Markdown](https://raw.githubusercontent.com/Gongkddz/Natural-Language-Proof-Generalized-Riemann-Hypothesis/main/docs/editions/proof-of-GRH-EN.md) · [原稿 PDF](proof-of-GRH.pdf) |
+| 简体中文全文 | [阅读 Markdown](docs/editions/proof-of-GRH-ZH.md) · [下载 Markdown](https://raw.githubusercontent.com/Gongkddz/Natural-Language-Proof-Generalized-Riemann-Hypothesis/main/docs/editions/proof-of-GRH-ZH.md) |
+| 中文打印版 | [A4 PDF](https://github.com/Gongkddz/Natural-Language-Proof-Generalized-Riemann-Hypothesis/releases/download/reading-edition-v1/proof-of-GRH-ZH-A4.pdf) · [Acrobat 小册子裁边 PDF](https://github.com/Gongkddz/Natural-Language-Proof-Generalized-Riemann-Hypothesis/releases/download/reading-edition-v1/proof-of-GRH-ZH-booklet.pdf) |
 
 ## 一眼看懂证明主线
 
